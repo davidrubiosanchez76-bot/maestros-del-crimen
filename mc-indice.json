@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-08-jean-vautrin-v1",
+  "version": "2026-12-08-adg-v1",
   "descripcion": "MAESTROS DEL CRIMEN · índice con señas de identidad verificables, filtro por aficiones, particularidades y criterios de relevancia editorial. La ausencia de etiqueta no descarta un rasgo por documentar.",
   "fichas": {
     "chandler": "fichas/chandler.json",
@@ -63,7 +63,8 @@
     "auguste-le-breton": "fichas/auguste-le-breton.json",
     "albert-simonin": "fichas/albert-simonin.json",
     "pierre-siniac": "fichas/pierre-siniac.json",
-    "jean-vautrin": "fichas/jean-vautrin.json"
+    "jean-vautrin": "fichas/jean-vautrin.json",
+    "adg": "fichas/adg.json"
   },
   "autores": [
     {
@@ -3212,6 +3213,62 @@
         "vautrin-cher-boro",
         "vautrin-la-fete-a-boro",
         "vautrin-la-dame-de-jerusalem"
+      ]
+    },
+    {
+      "id": "adg",
+      "nombre": "A.D.G.",
+      "nombreCompleto": "Alain Fournier (posteriormente Alain Camille)",
+      "nacimiento": "1947",
+      "fallecimiento": "2004",
+      "origen": "Francia",
+      "pais": "Francia",
+      "lugar": "Tours, Indre-et-Loire, Francia",
+      "fin": "París, Francia",
+      "debutNegro": 1971,
+      "seudonimos": [
+        "Alain Dreux-Gallou",
+        "Alain Camille"
+      ],
+      "generos": [
+        "crime thriller",
+        "crook story",
+        "rural noir",
+        "hardboiled",
+        "psychological thriller"
+      ],
+      "imagen": "",
+      "resumen": "Novelista y periodista francés de la Série noire, figura del néopolar de los años setenta y creador del periodista Sergueï «Machin» Djerbitskine y del abogado Pascal Delcroix. Su narrativa mezcla argot, juegos verbales, sátira social y violencia criminal.",
+      "alcanceBibliografia": "Se incluyen 20 novelas criminales publicadas originalmente entre 1971 y 2007: 19 obras de la Série noire o La Noire de Gallimard y una novela póstuma editada por Le Dilettante. Las nueve novelas de Sergueï «Machin» Djerbitskine forman una sola serie, aunque algunas son protagonizadas conjuntamente por el abogado Pascal Delcroix. Les Trois Badours (1972) apareció inicialmente con la firma Alain Camille, no constituye otro autor. La Nuit des grands chiens malades (1972) fue reeditada con el título Quelques messieurs trop tranquilles, que es también el de su adaptación cinematográfica; no se cuenta como segunda novela. Se excluyen del recuento La Nuit myope (1981, relato no propiamente criminal), Le Grand Sud (1987, novela histórica), Les Enquêtes de l'inspecteur Alfred Beaugat (1980, historieta), Papiers gommés (2008, crónicas) y reediciones. J'ai déjà donné… fue escrita a partir de 1984, terminada poco antes de la muerte del escritor en 2004 y publicada póstumamente en mayo de 2007.",
+      "articulos": [],
+      "personajes": [
+        "adg-machin-personaje",
+        "adg-pascal-delcroix"
+      ],
+      "series": [
+        "adg-machin"
+      ],
+      "obras": [
+        "adg-la-divine-surprise",
+        "adg-les-panadeux",
+        "adg-la-marche-truque",
+        "adg-la-nuit-des-grands-chiens-malades",
+        "adg-cradoques-band",
+        "adg-les-trois-badours",
+        "adg-berry-story",
+        "adg-notre-frere-qui-etes-odieux",
+        "adg-je-suis-un-roman-noir",
+        "adg-lotage-est-sans-pitie",
+        "adg-le-grand-mome",
+        "adg-juste-un-rigolo",
+        "adg-pour-venger-pepere",
+        "adg-balles-negres",
+        "adg-on-nest-pas-des-chiens",
+        "adg-joujoux-sur-le-caillou",
+        "adg-les-billets-nickeles",
+        "adg-cest-le-bagne",
+        "adg-kangouroad-movie",
+        "adg-jai-deja-donne"
       ]
     }
   ],
@@ -11208,6 +11265,76 @@
       "senasIdentidad": [],
       "nivelArchivo": "principal",
       "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "adg-machin-personaje",
+      "nombre": "Sergueï Djerbitskine («Machin»)",
+      "autor": "adg",
+      "ocupacion": "Periodista",
+      "ocupacionDetalle": "Periodista francés de origen ruso; corresponsal y protagonista de relatos criminales situados en Touraine y Nueva Caledonia",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "adg-machin",
+      "obras": [
+        "adg-le-grand-mome",
+        "adg-juste-un-rigolo",
+        "adg-pour-venger-pepere",
+        "adg-balles-negres",
+        "adg-on-nest-pas-des-chiens",
+        "adg-joujoux-sur-le-caillou",
+        "adg-les-billets-nickeles",
+        "adg-cest-le-bagne",
+        "adg-jai-deja-donne"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "manias",
+          "tema": "Conductas, manías y rituales",
+          "etiqueta": "Alcohol",
+          "descripcion": "Su afición a la bebida es una seña de identidad recurrente, destacada expresamente por la crítica."
+        },
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Ironía y provocación",
+          "descripcion": "Se expresa con humor abrasivo, chistes y comentarios deliberadamente provocadores."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "adg-pascal-delcroix",
+      "nombre": "Pascal Delcroix",
+      "autor": "adg",
+      "ocupacion": "Abogado / justicia",
+      "ocupacionDetalle": "Abogado de Tours y compañero de investigaciones de Sergueï «Machin» Djerbitskine",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista",
+        "Aliado / colaborador"
+      ],
+      "perfiles": [
+        "Héroe desencantado"
+      ],
+      "serie": "adg-machin",
+      "obras": [
+        "adg-pour-venger-pepere",
+        "adg-balles-negres",
+        "adg-on-nest-pas-des-chiens",
+        "adg-les-billets-nickeles",
+        "adg-jai-deja-donne"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
     }
   ],
   "series": [
@@ -11696,6 +11823,12 @@
       "nombre": "Las aventuras de Boro, reportero fotógrafo",
       "autor": "jean-vautrin",
       "descripcion": "Ocho novelas coescritas por Jean Vautrin y Dan Franck entre 1987 y 2009, del ascenso del nazismo a la posguerra. La saga continuó con el noveno volumen Boro, Est-Ouest (2022), publicado después de la muerte de Vautrin y acreditado por la editorial exclusivamente a Dan Franck: no se cuenta como obra de Jean Vautrin."
+    },
+    {
+      "id": "adg-machin",
+      "nombre": "Sergueï «Machin» Djerbitskine",
+      "autor": "adg",
+      "descripcion": "Nueve novelas con el periodista Machin desde Le Grand Môme (1977) hasta J'ai déjà donné… (2007, póstuma). Incluye Juste un rigolo, Pour venger pépère, Balles nègres, On n'est pas des chiens, Joujoux sur le Caillou, Les Billets nickelés y C'est le bagne !. Pascal Delcroix es otro protagonista recurrente, pero no se crea una segunda serie superpuesta."
     }
   ],
   "obras": [
@@ -25306,6 +25439,260 @@
         "crime thriller"
       ],
       "coautor": "Dan Franck"
+    },
+    {
+      "id": "adg-la-divine-surprise",
+      "titulo": "La Divine Surprise",
+      "original": "La Divine Surprise",
+      "anio": 1971,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-les-panadeux",
+      "titulo": "Les Panadeux",
+      "original": "Les Panadeux",
+      "anio": 1971,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-la-marche-truque",
+      "titulo": "La Marche truque…",
+      "original": "La Marche truque…",
+      "anio": 1972,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-la-nuit-des-grands-chiens-malades",
+      "titulo": "La Nuit des grands chiens malades",
+      "original": "La Nuit des grands chiens malades",
+      "anio": 1972,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "rural noir",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-cradoques-band",
+      "titulo": "Cradoque's band",
+      "original": "Cradoque's band",
+      "anio": 1972,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-les-trois-badours",
+      "titulo": "Les Trois Badours",
+      "original": "Les Trois Badours",
+      "anio": 1972,
+      "autor": "adg",
+      "seudonimo": "Alain Camille",
+      "serie": "",
+      "generos": [
+        "heist fiction",
+        "crook story"
+      ]
+    },
+    {
+      "id": "adg-berry-story",
+      "titulo": "Berry Story",
+      "original": "Berry Story",
+      "anio": 1973,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "rural noir",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-notre-frere-qui-etes-odieux",
+      "titulo": "Notre frère qui êtes odieux…",
+      "original": "Notre frère qui êtes odieux…",
+      "anio": 1974,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-je-suis-un-roman-noir",
+      "titulo": "Je suis un roman noir",
+      "original": "Je suis un roman noir",
+      "anio": 1974,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-lotage-est-sans-pitie",
+      "titulo": "L'otage est sans pitié",
+      "original": "L'otage est sans pitié",
+      "anio": 1976,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-le-grand-mome",
+      "titulo": "Le Grand Môme",
+      "original": "Le Grand Môme",
+      "anio": 1977,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller",
+        "rural noir"
+      ]
+    },
+    {
+      "id": "adg-juste-un-rigolo",
+      "titulo": "Juste un rigolo",
+      "original": "Juste un rigolo",
+      "anio": 1977,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ]
+    },
+    {
+      "id": "adg-pour-venger-pepere",
+      "titulo": "Pour venger pépère",
+      "original": "Pour venger pépère",
+      "anio": 1980,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller",
+        "hardboiled"
+      ]
+    },
+    {
+      "id": "adg-balles-negres",
+      "titulo": "Balles nègres",
+      "original": "Balles nègres",
+      "anio": 1981,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller",
+        "hardboiled"
+      ]
+    },
+    {
+      "id": "adg-on-nest-pas-des-chiens",
+      "titulo": "On n'est pas des chiens",
+      "original": "On n'est pas des chiens",
+      "anio": 1982,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-joujoux-sur-le-caillou",
+      "titulo": "Joujoux sur le Caillou",
+      "original": "Joujoux sur le Caillou",
+      "anio": 1987,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-les-billets-nickeles",
+      "titulo": "Les Billets nickelés",
+      "original": "Les Billets nickelés",
+      "anio": 1988,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-cest-le-bagne",
+      "titulo": "C'est le bagne !",
+      "original": "C'est le bagne !",
+      "anio": 1988,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "adg-kangouroad-movie",
+      "titulo": "Kangouroad movie",
+      "original": "Kangouroad movie",
+      "anio": 2003,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ]
+    },
+    {
+      "id": "adg-jai-deja-donne",
+      "titulo": "J'ai déjà donné…",
+      "original": "J'ai déjà donné…",
+      "anio": 2007,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller",
+        "psychological thriller"
+      ]
     }
   ],
   "destacados": {
@@ -25611,12 +25998,17 @@
       "vautrin-billy-ze-kick",
       "vautrin-bloody-mary",
       "vautrin-canicule"
+    ],
+    "adg": [
+      "adg-la-nuit-des-grands-chiens-malades",
+      "adg-pour-venger-pepere",
+      "adg-la-divine-surprise"
     ]
   },
   "totales": {
-    "autores": 61,
-    "personajes": 246,
-    "series": 81,
-    "obras": 1079
+    "autores": 62,
+    "personajes": 248,
+    "series": 82,
+    "obras": 1099
   }
 }
