@@ -1,0 +1,439 @@
+{
+  "tipo": "expediente",
+  "autor": {
+    "id": "adg",
+    "nombre": "A.D.G.",
+    "nombreCompleto": "Alain Fournier (posteriormente Alain Camille)",
+    "nacimiento": "1947",
+    "fallecimiento": "2004",
+    "origen": "Francia",
+    "pais": "Francia",
+    "lugar": "Tours, Indre-et-Loire, Francia",
+    "fin": "París, Francia",
+    "debutNegro": 1971,
+    "seudonimos": [
+      "Alain Dreux-Gallou",
+      "Alain Camille"
+    ],
+    "generos": [
+      "crime thriller",
+      "crook story",
+      "rural noir",
+      "hardboiled",
+      "psychological thriller"
+    ],
+    "imagen": "",
+    "resumen": "Novelista y periodista francés de la Série noire, figura del néopolar de los años setenta y creador del periodista Sergueï «Machin» Djerbitskine y del abogado Pascal Delcroix. Su narrativa mezcla argot, juegos verbales, sátira social y violencia criminal.",
+    "alcanceBibliografia": "Se incluyen 20 novelas criminales publicadas originalmente entre 1971 y 2007: 19 obras de la Série noire o La Noire de Gallimard y una novela póstuma editada por Le Dilettante. Las nueve novelas de Sergueï «Machin» Djerbitskine forman una sola serie, aunque algunas son protagonizadas conjuntamente por el abogado Pascal Delcroix. Les Trois Badours (1972) apareció inicialmente con la firma Alain Camille, no constituye otro autor. La Nuit des grands chiens malades (1972) fue reeditada con el título Quelques messieurs trop tranquilles, que es también el de su adaptación cinematográfica; no se cuenta como segunda novela. Se excluyen del recuento La Nuit myope (1981, relato no propiamente criminal), Le Grand Sud (1987, novela histórica), Les Enquêtes de l'inspecteur Alfred Beaugat (1980, historieta), Papiers gommés (2008, crónicas) y reediciones. J'ai déjà donné… fue escrita a partir de 1984, terminada poco antes de la muerte del escritor en 2004 y publicada póstumamente en mayo de 2007.",
+    "articulos": [],
+    "personajes": [
+      "adg-machin-personaje",
+      "adg-pascal-delcroix"
+    ],
+    "series": [
+      "adg-machin"
+    ],
+    "obras": [
+      "adg-la-divine-surprise",
+      "adg-les-panadeux",
+      "adg-la-marche-truque",
+      "adg-la-nuit-des-grands-chiens-malades",
+      "adg-cradoques-band",
+      "adg-les-trois-badours",
+      "adg-berry-story",
+      "adg-notre-frere-qui-etes-odieux",
+      "adg-je-suis-un-roman-noir",
+      "adg-lotage-est-sans-pitie",
+      "adg-le-grand-mome",
+      "adg-juste-un-rigolo",
+      "adg-pour-venger-pepere",
+      "adg-balles-negres",
+      "adg-on-nest-pas-des-chiens",
+      "adg-joujoux-sur-le-caillou",
+      "adg-les-billets-nickeles",
+      "adg-cest-le-bagne",
+      "adg-kangouroad-movie",
+      "adg-jai-deja-donne"
+    ],
+    "bio": [
+      "A.D.G. nació como Alain Fournier en Tours el 19 de diciembre de 1947 y murió en París el 1 de noviembre de 2004. Para evitar la homonimia con el autor de Le Grand Meaulnes, adoptó la firma de Alain Dreux-Gallou y después sus iniciales, A.D.G.; también utilizó el nombre Alain Camille.",
+      "Tras dejar los estudios, trabajó como empleado de banca, librero de ocasión y anticuario. Su acercamiento a delincuentes reales y a la cultura popular alimentó una escritura que satirizaba la mitificación del hampa. Debutó en 1971 en la Série noire de Gallimard con La Divine Surprise y Les Panadeux.",
+      "Durante los años setenta publicó novelas criminales de humor irreverente, argot y crítica social: La Nuit des grands chiens malades (1972), situada en un pueblo del Berry; Cradoque's band (1972); Les Trois Badours (1972), firmada Alain Camille; Je suis un roman noir (1974); y L'otage est sans pitié (1976), distinguida con el Prix Mystère de la critique.",
+      "En Le Grand Môme (1977) apareció Sergueï Djerbitskine, apodado «Machin», periodista recurrente que posteriormente compartió investigaciones con el abogado Pascal Delcroix, presentado en Pour venger pépère (1980). Las aventuras de ambos recorren Touraine y, más adelante, Nueva Caledonia.",
+      "Por sus posiciones políticas ocupó un lugar singular en el néopolar de su época. Escribió en publicaciones de extrema derecha como Minute y Rivarol y participó en actividades del Frente Nacional en Nueva Caledonia, donde también editó el periódico antiindependentista Combat calédonien. Su orientación no debe omitirse ni presentarse como una característica necesaria del género negro.",
+      "Se instaló en Nueva Caledonia durante los años ochenta y publicó novelas policiales vinculadas al contexto político local: Joujoux sur le Caillou (1987), Les Billets nickelés (1988) y C'est le bagne ! (1988). En paralelo escribió la novela histórica Le Grand Sud (1987), que no se incorpora al listado negrocriminal.",
+      "De regreso en Francia, publicó el thriller australiano Kangouroad movie (2003). Su novela final J'ai déjà donné…, concluida poco antes de fallecer, apareció en Le Dilettante en 2007 y cierra las peripecias de Machin y Delcroix. También escribió guiones de historieta y trabajos para televisión."
+    ],
+    "apunte": "El personaje recurrente de ADG es Sergueï «Machin» Djerbitskine, periodista de raíz rusa y trasunto literario del autor. Se registran nueve aventuras del ciclo, aunque algunas están narradas desde la perspectiva del abogado Pascal Delcroix. Por ese motivo no se crean dos series con las mismas obras: se conserva una sola serie y dos personajes diferenciados. El universo provincial de La Nuit des grands chiens malades reaparece en Berry Story, pero no se formaliza como saga editorial propia. Deben evitarse tres duplicidades: ADG, Alain Dreux-Gallou y Alain Camille son identidades de un mismo autor; La Nuit des grands chiens malades y Quelques messieurs trop tranquilles designan la misma novela en distintas ediciones; la novela póstuma J'ai déjà donné… (2007) no se fecha en 1984, inicio de su redacción. La presentación editorial de esa última obra alterna la denominación «Maître Delcroix (Paul)» con referencias anteriores a Pascal Delcroix: se señala la divergencia sin imponer una corrección sobre la fuente. Las opiniones políticas del autor están documentadas y se distinguen de la valoración estética de su narrativa.",
+    "fuentesDocumentales": [
+      "https://www.ledilettante.com/auteur/a-d-g/",
+      "https://www.ledilettante.com/product/jai-deja-donne/",
+      "https://www.larousse.fr/encyclopedie/litterature/Alain_Camille_dit_ADG/170798",
+      "https://www.lemonde.fr/archives/article/2004/11/05/adg-tonton-reactionnaire-du-neo-polar_385881_1819218.html",
+      "https://www.lemonde.fr/archives/article/2003/06/16/adg-tonton-reactionnaire-du-neo-polar_324115_1819218.html",
+      "https://polars.pourpres.net/personne-1436-bibliographie",
+      "https://polartnoir.fr/auteurs/alain-dreux-gallou-a-d-g",
+      "https://www.polartnoir.fr/livres/alain-dreux-gallou-a-d-g-balles-negres",
+      "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Serie-Noire/Balles-negres",
+      "https://caledolivres.nc/fr/livres-du-pacifique/12976-c-est-le-bagne-occasion-9782070491346.html"
+    ]
+  },
+  "personajes": [
+    {
+      "id": "adg-machin-personaje",
+      "nombre": "Sergueï Djerbitskine («Machin»)",
+      "autor": "adg",
+      "ocupacion": "Periodista",
+      "ocupacionDetalle": "Periodista francés de origen ruso; corresponsal y protagonista de relatos criminales situados en Touraine y Nueva Caledonia",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "adg-machin",
+      "obras": [
+        "adg-le-grand-mome",
+        "adg-juste-un-rigolo",
+        "adg-pour-venger-pepere",
+        "adg-balles-negres",
+        "adg-on-nest-pas-des-chiens",
+        "adg-joujoux-sur-le-caillou",
+        "adg-les-billets-nickeles",
+        "adg-cest-le-bagne",
+        "adg-jai-deja-donne"
+      ],
+      "articulos": [],
+      "descripcion": "Periodista de carácter provocador y excesos alcohólicos, a menudo ligado a investigaciones poco ortodoxas. Es el alter ego literario de A.D.G. y enlaza su narrativa negra francesa con sus novelas posteriores ambientadas en Nueva Caledonia.",
+      "senasIdentidad": [
+        {
+          "categoria": "manias",
+          "tema": "Conductas, manías y rituales",
+          "etiqueta": "Alcohol",
+          "descripcion": "Su afición a la bebida es una seña de identidad recurrente, destacada expresamente por la crítica."
+        },
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Ironía y provocación",
+          "descripcion": "Se expresa con humor abrasivo, chistes y comentarios deliberadamente provocadores."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "adg-pascal-delcroix",
+      "nombre": "Pascal Delcroix",
+      "autor": "adg",
+      "ocupacion": "Abogado / justicia",
+      "ocupacionDetalle": "Abogado de Tours y compañero de investigaciones de Sergueï «Machin» Djerbitskine",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista",
+        "Aliado / colaborador"
+      ],
+      "perfiles": [
+        "Héroe desencantado"
+      ],
+      "serie": "adg-machin",
+      "obras": [
+        "adg-pour-venger-pepere",
+        "adg-balles-negres",
+        "adg-on-nest-pas-des-chiens",
+        "adg-les-billets-nickeles",
+        "adg-jai-deja-donne"
+      ],
+      "articulos": [],
+      "descripcion": "Abogado que investiga la muerte de su abuelo en Pour venger pépère y reaparece asociado a Machin en varias novelas. Su mirada política y su círculo de amistades forman parte de la sátira del autor. La nota editorial de J'ai déjà donné... lo llama «Paul» en un pasaje: se conserva Pascal por las referencias bibliográficas del ciclo, dejando constancia de la discrepancia.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    }
+  ],
+  "series": [
+    {
+      "id": "adg-machin",
+      "nombre": "Sergueï «Machin» Djerbitskine",
+      "autor": "adg",
+      "descripcion": "Nueve novelas con el periodista Machin desde Le Grand Môme (1977) hasta J'ai déjà donné… (2007, póstuma). Incluye Juste un rigolo, Pour venger pépère, Balles nègres, On n'est pas des chiens, Joujoux sur le Caillou, Les Billets nickelés y C'est le bagne !. Pascal Delcroix es otro protagonista recurrente, pero no se crea una segunda serie superpuesta."
+    }
+  ],
+  "obras": [
+    {
+      "id": "adg-la-divine-surprise",
+      "titulo": "La Divine Surprise",
+      "original": "La Divine Surprise",
+      "anio": 1971,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Primera novela negra de A.D.G., publicada en la Série noire. Retrata con ironía el mundo de la delincuencia y desmitifica las figuras del hampa. Trama individual pendiente de contrastar con una sinopsis editorial completa."
+    },
+    {
+      "id": "adg-les-panadeux",
+      "titulo": "Les Panadeux",
+      "original": "Les Panadeux",
+      "anio": 1971,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Novela de ambiente delincuencial y humor argótico que cuestiona las versiones idealizadas del hampa. Argumento concreto pendiente de verificar."
+    },
+    {
+      "id": "adg-la-marche-truque",
+      "titulo": "La Marche truque…",
+      "original": "La Marche truque…",
+      "anio": 1972,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "Novela negra de la Série noire (n.º 1473) que combina intriga criminal, observación social y lengua coloquial. Sinopsis individual pendiente de documentar."
+    },
+    {
+      "id": "adg-la-nuit-des-grands-chiens-malades",
+      "titulo": "La Nuit des grands chiens malades",
+      "original": "La Nuit des grands chiens malades",
+      "anio": 1972,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "rural noir",
+        "crime thriller"
+      ],
+      "sinopsis": "La llegada de un grupo de jóvenes hippies a un pequeño pueblo del Berry provoca tensiones con los vecinos. Cuando unos delincuentes venidos de la ciudad amenazan a la comunidad, campesinos y recién llegados se alían para defenderse. Reeditada también como Quelques messieurs trop tranquilles."
+    },
+    {
+      "id": "adg-cradoques-band",
+      "titulo": "Cradoque's band",
+      "original": "Cradoque's band",
+      "anio": 1972,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Novela negra de lenguaje exuberante, inspirada literariamente por Louis-Ferdinand Céline, que retrata la delincuencia y los márgenes sociales. Argumento específico pendiente de contrastar."
+    },
+    {
+      "id": "adg-les-trois-badours",
+      "titulo": "Les Trois Badours",
+      "original": "Les Trois Badours",
+      "anio": 1972,
+      "autor": "adg",
+      "seudonimo": "Alain Camille",
+      "serie": "",
+      "generos": [
+        "heist fiction",
+        "crook story"
+      ],
+      "sinopsis": "Tres payasos de escaso éxito organizan un atraco. Primera edición firmada como Alain Camille, seudónimo alternativo del mismo autor."
+    },
+    {
+      "id": "adg-berry-story",
+      "titulo": "Berry Story",
+      "original": "Berry Story",
+      "anio": 1973,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "rural noir",
+        "crime thriller"
+      ],
+      "sinopsis": "Nueva crónica criminal situada en el Berry que recupera varios personajes de La Nuit des grands chiens malades. No se registra una serie editorial independiente por no estar acreditada como tal."
+    },
+    {
+      "id": "adg-notre-frere-qui-etes-odieux",
+      "titulo": "Notre frère qui êtes odieux…",
+      "original": "Notre frère qui êtes odieux…",
+      "anio": 1974,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Novela de la Série noire n.º 1662, caracterizada por el juego verbal y el humor irreverente; argumento detallado pendiente de verificación."
+    },
+    {
+      "id": "adg-je-suis-un-roman-noir",
+      "titulo": "Je suis un roman noir",
+      "original": "Je suis un roman noir",
+      "anio": 1974,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller",
+        "crime thriller"
+      ],
+      "sinopsis": "Un escritor de novelas policiales se ve implicado en un chantaje político. La trama juega con la relación entre el autor, la ficción negra y las convenciones del género."
+    },
+    {
+      "id": "adg-lotage-est-sans-pitie",
+      "titulo": "L'otage est sans pitié",
+      "original": "L'otage est sans pitié",
+      "anio": 1976,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "Novela criminal ambientada en un entorno de negocios y relaciones de poder, publicada en la colección Super noire de Gallimard y distinguida con el Prix Mystère de la critique en 1977. Sinopsis detallada pendiente de contrastar."
+    },
+    {
+      "id": "adg-le-grand-mome",
+      "titulo": "Le Grand Môme",
+      "original": "Le Grand Môme",
+      "anio": 1977,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller",
+        "rural noir"
+      ],
+      "sinopsis": "El periodista Sergueï Djerbitskine, llamado «Machin», entra en una trama criminal vinculada a la Francia provincial. La obra dialoga irónicamente con Le Grand Meaulnes de Alain-Fournier."
+    },
+    {
+      "id": "adg-juste-un-rigolo",
+      "titulo": "Juste un rigolo",
+      "original": "Juste un rigolo",
+      "anio": 1977,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ],
+      "sinopsis": "Nueva aventura del periodista Sergueï «Machin» Djerbitskine, dentro de la fase más satírica del noir de A.D.G."
+    },
+    {
+      "id": "adg-pour-venger-pepere",
+      "titulo": "Pour venger pépère",
+      "original": "Pour venger pépère",
+      "anio": 1980,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller",
+        "hardboiled"
+      ],
+      "sinopsis": "El abogado Pascal Delcroix investiga la muerte de su abuelo, asesinado en un tiroteo durante un atraco. En la trama también interviene el periodista Sergueï «Machin» Djerbitskine."
+    },
+    {
+      "id": "adg-balles-negres",
+      "titulo": "Balles nègres",
+      "original": "Balles nègres",
+      "anio": 1981,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller",
+        "hardboiled"
+      ],
+      "sinopsis": "El abogado Pascal Delcroix y el periodista «Machin» investigan el asesinato en Touraine de un hombre recién regresado de África y descubren conexiones con maniobras político-criminales postcoloniales."
+    },
+    {
+      "id": "adg-on-nest-pas-des-chiens",
+      "titulo": "On n'est pas des chiens",
+      "original": "On n'est pas des chiens",
+      "anio": 1982,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "Nueva investigación del abogado Pascal Delcroix y su compañero periodista Machin, dentro del ciclo que entrelaza crimen, sátira política y observación social."
+    },
+    {
+      "id": "adg-joujoux-sur-le-caillou",
+      "titulo": "Joujoux sur le Caillou",
+      "original": "Joujoux sur le Caillou",
+      "anio": 1987,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "Novela policial y de política-ficción ambientada en Nueva Caledonia durante el conflicto independentista, con el regreso de Machin. La mirada ideológica partidista del autor es parte de su contexto."
+    },
+    {
+      "id": "adg-les-billets-nickeles",
+      "titulo": "Les Billets nickelés",
+      "original": "Les Billets nickelés",
+      "anio": 1988,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "En Nueva Caledonia, el abogado Delcroix interviene en defensa de su viejo amigo Machin después de que este se viera envuelto en un episodio con las autoridades; la tensión política condiciona la aventura."
+    },
+    {
+      "id": "adg-cest-le-bagne",
+      "titulo": "C'est le bagne !",
+      "original": "C'est le bagne !",
+      "anio": 1988,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "Machin se desplaza a una región apartada de Nueva Caledonia para escribir por encargo, pero queda atrapado en una historia de violencia, droga y recuerdos del presidio colonial."
+    },
+    {
+      "id": "adg-kangouroad-movie",
+      "titulo": "Kangouroad movie",
+      "original": "Kangouroad movie",
+      "anio": 2003,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ],
+      "sinopsis": "Thriller de carretera y aventuras criminales ambientado en el norte de Australia, publicado en la colección La Noire. Novela independiente del ciclo de Machin."
+    },
+    {
+      "id": "adg-jai-deja-donne",
+      "titulo": "J'ai déjà donné…",
+      "original": "J'ai déjà donné…",
+      "anio": 2007,
+      "autor": "adg",
+      "seudonimo": "",
+      "serie": "adg-machin",
+      "generos": [
+        "crime thriller",
+        "psychological thriller"
+      ],
+      "sinopsis": "Novela escrita parcialmente en 1984, concluida antes de la muerte del autor y publicada póstumamente en 2007. El abogado Delcroix viaja a Nueva Caledonia al conocer la muerte de Machin y recibe un manuscrito que el periodista dejó atrás."
+    }
+  ]
+}
