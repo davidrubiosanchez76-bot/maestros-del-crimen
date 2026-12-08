@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-27-lorenzo-silva-personajes-depurados-v2",
+  "version": "2026-12-08-donald-henderson-v1",
   "descripcion": "MAESTROS DEL CRIMEN · índice con señas de identidad verificables, filtro por aficiones, particularidades y criterios de relevancia editorial. La ausencia de etiqueta no descarta un rasgo por documentar.",
   "fichas": {
     "chandler": "fichas/chandler.json",
@@ -57,7 +57,8 @@
     "behm": "fichas/behm.json",
     "kaminsky": "fichas/kaminsky.json",
     "ravelo": "fichas/ravelo.json",
-    "lorenzo-silva": "fichas/lorenzo-silva.json"
+    "lorenzo-silva": "fichas/lorenzo-silva.json",
+    "donald-henderson": "fichas/donald-henderson.json"
   },
   "autores": [
     {
@@ -2836,6 +2837,44 @@
         "silva-pua",
         "silva-la-innombrable",
         "silva-las-fuerzas-contrarias"
+      ]
+    },
+    {
+      "id": "donald-henderson",
+      "nombre": "Donald Henderson",
+      "nombreCompleto": "Donald Landels Henderson",
+      "nacimiento": "1905",
+      "fallecimiento": "1947",
+      "origen": "Reino Unido",
+      "pais": "Reino Unido",
+      "lugar": "Londres, Inglaterra, Reino Unido",
+      "fin": "Chelsea, Londres, Reino Unido",
+      "debutNegro": 1936,
+      "seudonimos": [
+        "D. H. Landels"
+      ],
+      "generos": [
+        "psychological thriller",
+        "crook story",
+        "crime thriller"
+      ],
+      "imagen": "",
+      "resumen": "Narrador y actor británico del noir psicológico de entreguerras, autor de El señor Bowling compra el periódico y A Voice Like Velvet. Retrató el crimen desde la perspectiva de asesinos y ladrones mediante ironía y análisis moral.",
+      "alcanceBibliografia": "Cinco novelas criminales verificadas: Murderer at Large (1936), Procession-to Prison (1937), Mr Bowling Buys a Newspaper (1943), The Announcer (1944; reeditada como A Voice Like Velvet en 1946) y Goodbye to Murder (1946). El resto de sus novelas y piezas teatrales se excluyen por no estar acreditadas como literatura negrocriminal. A Voice Like Velvet y The Announcer son títulos de una misma obra. Se respetan títulos españoles solo donde existe traducción acreditada.",
+      "articulos": [],
+      "personajes": [
+        "henderson-erik-farmer",
+        "henderson-mr-bowling",
+        "henderson-ernest-bisham",
+        "henderson-thelma-winterton"
+      ],
+      "series": [],
+      "obras": [
+        "henderson-murderer-at-large",
+        "henderson-procession-to-prison",
+        "henderson-mr-bowling-buys-a-newspaper",
+        "henderson-the-announcer",
+        "henderson-goodbye-to-murder"
       ]
     }
   ],
@@ -9904,6 +9943,120 @@
       ],
       "nivelArchivo": "principal",
       "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "henderson-erik-farmer",
+      "nombre": "Erik Farmer",
+      "autor": "donald-henderson",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Asesino que se crio en una familia campesina inglesa",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Villano"
+      ],
+      "serie": "",
+      "obras": [
+        "henderson-murderer-at-large"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "henderson-mr-bowling",
+      "nombre": "Señor Bowling (Mr Bowling)",
+      "autor": "donald-henderson",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Asesino que vive en Londres durante la Segunda Guerra Mundial",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Villano"
+      ],
+      "serie": "",
+      "obras": [
+        "henderson-mr-bowling-buys-a-newspaper"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "manias",
+          "tema": "Conductas, manías y rituales",
+          "etiqueta": "Compra de periódicos",
+          "descripcion": "Busca en los diarios información sobre los asesinatos que ha cometido."
+        },
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos psicológicos",
+          "etiqueta": "Deseo de ser detenido",
+          "descripcion": "En lugar de intentar permanecer impune, espera que la justicia ponga fin a sus crímenes."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "henderson-ernest-bisham",
+      "nombre": "Ernest Bisham",
+      "autor": "donald-henderson",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Locutor de radio de fama nacional y ladrón de viviendas",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "henderson-the-announcer"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Voz radiofónica",
+          "descripcion": "Su voz elegante y reconocible le ha dado celebridad como locutor de noticias."
+        },
+        {
+          "categoria": "manias",
+          "tema": "Conductas, manías y rituales",
+          "etiqueta": "Afición al riesgo",
+          "descripcion": "Busca la emoción de entrar a robar en casas aunque su posición social quede comprometida."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "henderson-thelma-winterton",
+      "nombre": "Thelma Winterton",
+      "autor": "donald-henderson",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Mujer casada que comete un asesinato para escapar de una vida opresiva",
+      "sexo": "Femenino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Moralmente ambiguo"
+      ],
+      "serie": "",
+      "obras": [
+        "henderson-goodbye-to-murder"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
     }
   ],
   "series": [
@@ -22095,6 +22248,72 @@
         "police procedural",
         "crime thriller"
       ]
+    },
+    {
+      "id": "henderson-murderer-at-large",
+      "titulo": "Murderer at Large",
+      "original": "Murderer at Large",
+      "anio": 1936,
+      "autor": "donald-henderson",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller",
+        "crime thriller",
+        "crook story"
+      ]
+    },
+    {
+      "id": "henderson-procession-to-prison",
+      "titulo": "Procession-to Prison",
+      "original": "Procession-to Prison",
+      "anio": 1937,
+      "autor": "donald-henderson",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "henderson-mr-bowling-buys-a-newspaper",
+      "titulo": "El señor Bowling compra el periódico",
+      "original": "Mr Bowling Buys a Newspaper",
+      "anio": 1943,
+      "autor": "donald-henderson",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller",
+        "crook story"
+      ]
+    },
+    {
+      "id": "henderson-the-announcer",
+      "titulo": "A Voice Like Velvet",
+      "original": "The Announcer",
+      "anio": 1944,
+      "autor": "donald-henderson",
+      "seudonimo": "D. H. Landels",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "henderson-goodbye-to-murder",
+      "titulo": "Adiós al crimen",
+      "original": "Goodbye to Murder",
+      "anio": 1946,
+      "autor": "donald-henderson",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller",
+        "crook story"
+      ]
     }
   ],
   "destacados": {
@@ -22370,12 +22589,17 @@
       "silva-el-lejano-pais-de-los-estanques",
       "silva-el-alquimista-impaciente",
       "silva-la-marca-del-meridiano"
+    ],
+    "donald-henderson": [
+      "henderson-mr-bowling-buys-a-newspaper",
+      "henderson-the-announcer",
+      "henderson-goodbye-to-murder"
     ]
   },
   "totales": {
-    "autores": 55,
-    "personajes": 216,
+    "autores": 56,
+    "personajes": 220,
     "series": 73,
-    "obras": 933
+    "obras": 938
   }
 }
