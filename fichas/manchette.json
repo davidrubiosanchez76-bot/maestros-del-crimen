@@ -1,0 +1,478 @@
+{
+  "tipo": "expediente",
+  "autor": {
+    "id": "manchette",
+    "nombre": "Jean-Patrick Manchette",
+    "nombreCompleto": "Jean Patrick Manchette",
+    "nacimiento": "1942",
+    "fallecimiento": "1995",
+    "origen": "Francia",
+    "pais": "Francia",
+    "lugar": "Marsella, Francia",
+    "fin": "París, Francia",
+    "debutNegro": 1971,
+    "seudonimos": [
+      "Shuto Headline",
+      "Pierre Duchesne",
+      "Sylvette Cabrisseau",
+      "Erich Erdstein",
+      "Général-Baron Staff",
+      "Zeus de Castro"
+    ],
+    "generos": [
+      "hardboiled",
+      "crook story",
+      "crime thriller",
+      "psychological thriller",
+      "spy fiction"
+    ],
+    "imagen": "",
+    "resumen": "Novelista, traductor, crítico y guionista francés decisivo para la renovación del polar en los años setenta. Autor de Nada, Fatale, Le Petit Bleu de la côte ouest y La Position du tireur couché, exploró la violencia, la alienación y las contradicciones políticas mediante una prosa de observación conductista.",
+    "alcanceBibliografia": "Se registran diez libros narrativos publicados entre 1971 y 1981 dentro de su etapa de novela negra, incluidas las coautorías Laissez bronzer les cadavres ! (Jean-Pierre Bastid) y L'Homme au boulet rouge (Barth Jules Sussman), esta última una novelización fronteriza de un western, no una novela policial estricta. Se añade La Princesse du sang (1996) como proyecto novelístico inacabado publicado póstumamente, identificado expresamente como tal. Total: 11 registros. No se contabilizan como obras independientes reediciones con títulos alternativos (Folle à tuer, Polar, Trois hommes à abattre), ni compilaciones como Romans noirs, traducciones ajenas, piezas teatrales, guiones, cómics, novelas juveniles o textos comerciales bajo seudónimo. Los títulos castellanos se usan solo cuando se documenta edición en español; en otro caso se conserva el título original francés.",
+    "articulos": [],
+    "personajes": [
+      "manchette-henri-butron",
+      "manchette-julie-ballanger",
+      "manchette-buenaventura-diaz",
+      "manchette-eugene-tarpon",
+      "manchette-georges-gerfaut",
+      "manchette-aimee-joubert",
+      "manchette-martin-terrier",
+      "manchette-ivory-pearl"
+    ],
+    "series": [
+      "manchette-tarpon"
+    ],
+    "obras": [
+      "manchette-laissez-bronzer-les-cadavres",
+      "manchette-l-affaire-n-gustro",
+      "manchette-o-dingos-o-chateaux",
+      "manchette-nada",
+      "manchette-l-homme-au-boulet-rouge",
+      "manchette-morgue-pleine",
+      "manchette-que-d-os",
+      "manchette-le-petit-bleu-de-la-cote-ouest",
+      "manchette-fatale",
+      "manchette-la-position-du-tireur-couche",
+      "manchette-la-princesse-du-sang"
+    ],
+    "bio": [
+      "Jean-Patrick Manchette nació en Marsella el 19 de diciembre de 1942 y falleció en París el 3 de junio de 1995. Creció en Malakoff, en el entorno de París, y se interesó desde muy joven por la literatura, el cine estadounidense y el jazz. Tocaba el saxofón alto, practicaba el ajedrez y le apasionaban los juegos de estrategia.",
+      "Tras escribir guiones, traducciones, novelas por encargo y textos firmados con seudónimos, inició en 1971 su etapa de novela negra en la Série noire de Gallimard con Laissez bronzer les cadavres !, en colaboración con Jean-Pierre Bastid, y con L'Affaire N'Gustro, obra inspirada libremente en el secuestro y asesinato del opositor marroquí Mehdi Ben Barka.",
+      "Ô dingos, ô châteaux ! (1972), Nada (1972), Morgue pleine (1973) y Que d'os ! (1976) contribuyeron a renovar el género. En Nada reconstruye, desde una perspectiva crítica, las contradicciones de un grupo radical y la respuesta represiva del Estado; en la serie de Eugène Tarpon subvierte el modelo clásico del detective privado.",
+      "Le Petit Bleu de la côte ouest (1976), Fatale (1977) y La Position du tireur couché (1981) consolidaron una escritura concentrada en actos, gestos y acontecimientos, con escasas explicaciones psicológicas explícitas: el lector debe interpretar las motivaciones y relaciones de poder. Su obra fue decisiva para el denominado néopolar francés, aunque su relación con esa etiqueta fue compleja.",
+      "También ejerció como crítico de literatura criminal, traductor de novelas estadounidenses y guionista. Firmó reseñas como Shuto Headline, realizó trabajos con diversos seudónimos y colaboró con el historietista Jacques Tardi en Griffu (1978). Varias novelas inspiraron adaptaciones cinematográficas y gráficas.",
+      "Después de La Position du tireur couché dejó de publicar novelas completas. En 1989 comenzó La Princesse du sang, primer volumen previsto de un ciclo titulado Les Gens du mauvais temps. El proyecto quedó inconcluso y su texto se publicó póstumamente en 1996; posteriormente su hijo Doug Headline participó en adaptaciones a la historieta de varias obras."
+    ],
+    "apunte": "Manchette no creó una larga franquicia de detectives: Eugène Tarpon es su único investigador recurrente de dos novelas; sus restantes protagonistas son, sobre todo, delincuentes, sicarios, víctimas o personas de vida ordinaria arrojadas a la violencia. Henri Butron, Buenaventura Díaz, Georges Gerfaut, Aimée Joubert y Martin Terrier permiten observar diferentes posiciones ante las estructuras de poder. Julie Ballanger e Ivory Pearl son heroínas singulares. Tres precauciones bibliográficas: Ô dingos, ô châteaux ! fue reeditada como Folle à tuer; Morgue pleine como Polar; y Le Petit Bleu de la côte ouest como Trois hommes à abattre: son obras únicas con varios títulos. L'Homme au boulet rouge es una adaptación de un guion de western y se marca como obra limítrofe. La Princesse du sang se conserva por su valor documental, sin presentarla como novela terminada ni abrir una serie completa ficticia. La novela La Position du tireur couché se publicó originalmente en 1981, pese a la fecha 1982 que aparece en algunos repertorios; cuenta con traducción española Caza al asesino y con ediciones anteriores bajo Cuerpo a tierra. Las adaptaciones al cómic se relacionan conceptualmente, pero no se duplican como novelas.",
+    "fuentesDocumentales": [
+      "https://www.cercle-enseignement.com/Contributeurs/Jean-Patrick-Manchette",
+      "https://www.dupuis.com/auteurbd/manchette/1269",
+      "https://www.lmda.net/2008-07-mat09524-jean-patrick_manchette?debut_articles=@6344",
+      "https://mediatheques.agglo-pvm.fr/node/3714",
+      "https://www.bnfa.fr/livre?biblionumber=20307",
+      "https://www.publishersweekly.com/9781590173817",
+      "https://www.crimereads.com/why-jean-patrick-manchette-abandoned-the-crime-novel/",
+      "https://crimereads.com/jean-patrick-manchette-inside-the-decades-long-effort-to-bring-a-master-of-french-crime-fiction-to-american-readers/",
+      "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Folio-policier/O-dingos-o-chateaux-%21",
+      "https://www.casadellibro.com/libros-ebooks/jean-patrick-manchette/2559",
+      "https://anikaentrelibros.com/caza-al-asesino",
+      "https://www.bnf.fr",
+      "https://www.lemonde.fr/archives/article/1995/06/06/mort-de-l-ecrivain-jean-patrick-manchette_3869618_1819218.html"
+    ]
+  },
+  "personajes": [
+    {
+      "id": "manchette-henri-butron",
+      "nombre": "Henri Butron",
+      "autor": "manchette",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Marginal implicado en una trama criminal y política",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "manchette-l-affaire-n-gustro"
+      ],
+      "articulos": [],
+      "descripcion": "Narrador de El caso N'Gustro, oportunista y violento que se ve arrastrado a un complot vinculado al secuestro de un dirigente extranjero.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "manchette-julie-ballanger",
+      "nombre": "Julie Ballanger",
+      "autor": "manchette",
+      "ocupacion": "Otras ocupaciones",
+      "ocupacionDetalle": "Cuidadora temporal de Peter Hartog",
+      "sexo": "Femenino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Héroe desencantado"
+      ],
+      "serie": "",
+      "obras": [
+        "manchette-o-dingos-o-chateaux"
+      ],
+      "articulos": [],
+      "descripcion": "Mujer que acaba de salir de un largo internamiento psiquiátrico y trata de proteger al niño Peter Hartog mientras ambos huyen de unos asesinos.",
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Instinto de supervivencia",
+          "descripcion": "Recurre a recursos adquiridos durante una vida difícil para defenderse y proteger al menor."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "manchette-buenaventura-diaz",
+      "nombre": "Buenaventura Díaz",
+      "autor": "manchette",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Militante anarquista y participante en el secuestro del embajador estadounidense",
+      "sexo": "Masculino",
+      "roles": [
+        "Coprotagonista"
+      ],
+      "perfiles": [
+        "Moralmente ambiguo"
+      ],
+      "serie": "",
+      "obras": [
+        "manchette-nada"
+      ],
+      "articulos": [],
+      "descripcion": "Miembro destacado del grupo Nada; sus opiniones y contradicciones encarnan la discusión de la novela sobre la violencia política.",
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Identidades cambiantes",
+          "descripcion": "Recurre a identidades distintas, rasgo descrito en la presentación editorial del grupo Nada."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "manchette-eugene-tarpon",
+      "nombre": "Eugène Tarpon",
+      "autor": "manchette",
+      "ocupacion": "Detective privado",
+      "ocupacionDetalle": "Detective privado parisino, antiguo gendarme",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Héroe desencantado"
+      ],
+      "serie": "manchette-tarpon",
+      "obras": [
+        "manchette-morgue-pleine",
+        "manchette-que-d-os"
+      ],
+      "articulos": [],
+      "descripcion": "Exgendarme marcado por la muerte de un manifestante durante una actuación policial. Se gana la vida como investigador privado y acaba en casos que evidencian las deformaciones del género hardboiled.",
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos psicológicos",
+          "etiqueta": "Culpa",
+          "descripcion": "La muerte de un manifestante en una intervención policial condiciona su pasado profesional y su vida posterior."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "manchette-georges-gerfaut",
+      "nombre": "Georges Gerfaut",
+      "autor": "manchette",
+      "ocupacion": "Otras ocupaciones",
+      "ocupacionDetalle": "Ejecutivo comercial parisino",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Héroe desencantado"
+      ],
+      "serie": "",
+      "obras": [
+        "manchette-le-petit-bleu-de-la-cote-ouest"
+      ],
+      "articulos": [],
+      "descripcion": "Hombre de clase media con familia y trabajo estable cuya existencia se desmorona cuando unos asesinos profesionales comienzan a perseguirlo.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "manchette-aimee-joubert",
+      "nombre": "Aimée Joubert (Mélanie Horst)",
+      "autor": "manchette",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Asesina profesional que adopta identidades diferentes",
+      "sexo": "Femenino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "manchette-fatale"
+      ],
+      "articulos": [],
+      "descripcion": "Sicaria que llega a la localidad costera de Bléville con una nueva identidad para penetrar en los círculos acomodados y aprovecharse de sus corrupciones.",
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Identidades sucesivas",
+          "descripcion": "Cambia de identidad, entre ellas Mélanie Horst y Aimée Joubert, según sus objetivos."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "manchette-martin-terrier",
+      "nombre": "Martin Terrier",
+      "autor": "manchette",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Asesino profesional a sueldo",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "manchette-la-position-du-tireur-couche"
+      ],
+      "articulos": [],
+      "descripcion": "Sicario que intenta dejar atrás su vida criminal, retirarse y reencontrarse con una mujer de su pasado, pero cuyos vínculos profesionales desencadenan una persecución violenta.",
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Deseo de retirarse",
+          "descripcion": "Tras años trabajando como sicario intenta abandonar el oficio y recuperar una vida distinta."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "manchette-ivory-pearl",
+      "nombre": "Ivory Pearl",
+      "autor": "manchette",
+      "ocupacion": "Periodista",
+      "ocupacionDetalle": "Fotógrafa de guerra y reportera internacional",
+      "sexo": "Femenino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Héroe desencantado"
+      ],
+      "serie": "",
+      "obras": [
+        "manchette-la-princesse-du-sang"
+      ],
+      "articulos": [],
+      "descripcion": "Reportera que ha cubierto conflictos bélicos y busca abandonar los entornos de violencia y poder, protagonista del proyecto narrativo inconcluso La Princesse du sang.",
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Fotoperiodismo de guerra",
+          "descripcion": "Su trabajo como fotógrafa de grandes conflictos define su experiencia y trayectoria."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    }
+  ],
+  "series": [
+    {
+      "id": "manchette-tarpon",
+      "nombre": "Eugène Tarpon",
+      "autor": "manchette",
+      "descripcion": "Dos novelas de detective privado: Morgue pleine (1973, también editada como Polar) y Que d'os ! (1976). Tarpon fue gendarme antes de establecerse como investigador privado."
+    }
+  ],
+  "obras": [
+    {
+      "id": "manchette-laissez-bronzer-les-cadavres",
+      "titulo": "Laissez bronzer les cadavres !",
+      "original": "Laissez bronzer les cadavres !",
+      "anio": 1971,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Tres delincuentes que han robado un importante cargamento de oro se refugian en un caserío del sur de Francia. La llegada de la policía desata un enfrentamiento violento entre los ocupantes. Escrita con Jean-Pierre Bastid.",
+      "coautor": "Jean-Pierre Bastid"
+    },
+    {
+      "id": "manchette-l-affaire-n-gustro",
+      "titulo": "El caso N'Gustro",
+      "original": "L'Affaire N'Gustro",
+      "anio": 1971,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Henri Butron, un joven delincuente oportunista, se introduce en intrigas políticas que desembocan en el secuestro de un dirigente del Tercer Mundo. La novela reelabora ficcionalmente el caso Ben Barka."
+    },
+    {
+      "id": "manchette-o-dingos-o-chateaux",
+      "titulo": "Ô dingos, ô châteaux !",
+      "original": "Ô dingos, ô châteaux !",
+      "anio": 1972,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "psychological thriller"
+      ],
+      "sinopsis": "Julie Ballanger, recién salida de una institución psiquiátrica, acepta cuidar al niño Peter Hartog. Tras un secuestro, ambos huyen de unos asesinos que han recibido el encargo de eliminarlos."
+    },
+    {
+      "id": "manchette-nada",
+      "titulo": "Nada",
+      "original": "Nada",
+      "anio": 1972,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Una célula heterogénea de militantes radicales organiza el secuestro del embajador estadounidense en París. La operación desencadena una persecución policial y expone las contradicciones políticas y morales del grupo."
+    },
+    {
+      "id": "manchette-l-homme-au-boulet-rouge",
+      "titulo": "L'Homme au boulet rouge",
+      "original": "L'Homme au boulet rouge",
+      "anio": 1972,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "En el Texas de 1871, Greene, preso por negarse a servir en la guerra de Secesión, es obligado a trabajar en una plantación. Tras intentar escapar, recibe el castigo reservado a los reclusos más peligrosos. Western de violencia y cautiverio, novelización de un guion de Barth Jules Sussman.",
+      "coautor": "Barth Jules Sussman"
+    },
+    {
+      "id": "manchette-morgue-pleine",
+      "titulo": "La morgue está llena",
+      "original": "Morgue pleine",
+      "anio": 1973,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "manchette-tarpon",
+      "generos": [
+        "hardboiled",
+        "crime thriller"
+      ],
+      "sinopsis": "Eugène Tarpon, antiguo gendarme convertido en detective privado, recibe la visita de una joven acusada del asesinato de su compañera de piso. Atrapado en una intriga turbia, intenta aclarar los hechos."
+    },
+    {
+      "id": "manchette-que-d-os",
+      "titulo": "Que d'os !",
+      "original": "Que d'os !",
+      "anio": 1976,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "manchette-tarpon",
+      "generos": [
+        "hardboiled",
+        "crime thriller"
+      ],
+      "sinopsis": "Segunda investigación del detective privado Eugène Tarpon, que vuelve a verse envuelto en un caso de violencia y engaños. El protagonista, exgendarme, revisita los códigos del investigador hardboiled."
+    },
+    {
+      "id": "manchette-le-petit-bleu-de-la-cote-ouest",
+      "titulo": "Volver al redil",
+      "original": "Le Petit Bleu de la côte ouest",
+      "anio": 1976,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "psychological thriller"
+      ],
+      "sinopsis": "Georges Gerfaut, ejecutivo parisino de vida acomodada, ayuda a un desconocido en una carretera sin saber que ese gesto lo convierte en objetivo de unos asesinos profesionales. Publicada también bajo el título Trois hommes à abattre."
+    },
+    {
+      "id": "manchette-fatale",
+      "titulo": "Fatale",
+      "original": "Fatale",
+      "anio": 1977,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "psychological thriller"
+      ],
+      "sinopsis": "Una asesina profesional que utiliza el nombre de Aimée Joubert se instala en la ciudad costera de Bléville. Allí se introduce en los círculos adinerados y utiliza sus conflictos para desarrollar su propio plan."
+    },
+    {
+      "id": "manchette-la-position-du-tireur-couche",
+      "titulo": "Caza al asesino",
+      "original": "La Position du tireur couché",
+      "anio": 1981,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Martin Terrier, asesino a sueldo con diez años de oficio, decide abandonar el trabajo para recuperar una vida normal y reencontrarse con su antigua pareja. Sus empleadores no le permiten retirarse."
+    },
+    {
+      "id": "manchette-la-princesse-du-sang",
+      "titulo": "La Princesse du sang",
+      "original": "La Princesse du sang",
+      "anio": 1996,
+      "autor": "manchette",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ],
+      "sinopsis": "La reportera de guerra Ivory Pearl busca alejarse de los conflictos y de los círculos del poder, pero se ve implicada en una intriga internacional. Texto inacabado, iniciado en 1989 y publicado póstumamente en 1996 a partir del manuscrito y las notas del autor."
+    }
+  ]
+}
