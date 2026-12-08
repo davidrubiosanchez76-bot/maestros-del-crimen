@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-08-auguste-le-breton-v1",
+  "version": "2026-12-08-albert-simonin-v1",
   "descripcion": "MAESTROS DEL CRIMEN · índice con señas de identidad verificables, filtro por aficiones, particularidades y criterios de relevancia editorial. La ausencia de etiqueta no descarta un rasgo por documentar.",
   "fichas": {
     "chandler": "fichas/chandler.json",
@@ -60,7 +60,8 @@
     "lorenzo-silva": "fichas/lorenzo-silva.json",
     "donald-henderson": "fichas/donald-henderson.json",
     "manchette": "fichas/manchette.json",
-    "auguste-le-breton": "fichas/auguste-le-breton.json"
+    "auguste-le-breton": "fichas/auguste-le-breton.json",
+    "albert-simonin": "fichas/albert-simonin.json"
   },
   "autores": [
     {
@@ -3026,6 +3027,49 @@
         "le-breton-gentleman-gangster",
         "le-breton-le-cogneur",
         "le-breton-le-bedeau"
+      ]
+    },
+    {
+      "id": "albert-simonin",
+      "nombre": "Albert Simonin",
+      "nombreCompleto": "Albert Simonin",
+      "nacimiento": "1905",
+      "fallecimiento": "1980",
+      "origen": "Francia",
+      "pais": "Francia",
+      "lugar": "París, Francia",
+      "fin": "París, Francia",
+      "debutNegro": 1953,
+      "seudonimos": [],
+      "generos": [
+        "crook story",
+        "hardboiled",
+        "crime thriller",
+        "psychological thriller"
+      ],
+      "imagen": "",
+      "resumen": "Escritor, periodista y guionista francés que renovó la novela de delincuentes con el argot parisino, creador de Max le Menteur y la trilogía del Hotu. Autor de Touchez pas au grisbi ! (1953).",
+      "alcanceBibliografia": "Nueve novelas negras originales documentadas publicadas entre 1953 y 1973: tres del ciclo Max le Menteur (1953-1955), tres de Le Hotu (1968-1971) y tres independientes (Une balle dans le canon, Du mouron pour les petits oiseaux y L'Élégant). Se excluyen ensayos, textos autobiográficos, guiones, diccionarios de argot y recopilaciones. Las reediciones integrales Le Grisbi y Le Hotu, y los títulos cinematográficos como Les Tontons flingueurs, no se computan como novelas adicionales. No se asignan supuestas traducciones castellanas no comprobadas.",
+      "articulos": [],
+      "personajes": [
+        "simonin-max-le-menteur",
+        "simonin-johnny-le-hotu",
+        "simonin-paulo"
+      ],
+      "series": [
+        "simonin-max-le-menteur",
+        "simonin-le-hotu"
+      ],
+      "obras": [
+        "simonin-touchez-pas-au-grisbi",
+        "simonin-le-cave-se-rebiffe",
+        "simonin-grisbi-or-not-grisbi",
+        "simonin-une-balle-dans-le-canon",
+        "simonin-du-mouron-pour-les-petits-oiseaux",
+        "simonin-le-hotu",
+        "simonin-le-hotu-s-affranchit",
+        "simonin-hotu-soit-qui-mal-y-pense",
+        "simonin-l-elegant"
       ]
     }
   ],
@@ -10616,6 +10660,117 @@
       "senasIdentidad": [],
       "nivelArchivo": "principal",
       "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "simonin-max-le-menteur",
+      "nombre": "Max le Menteur",
+      "autor": "albert-simonin",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Veterano de los bajos fondos y del crimen organizado parisino",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "simonin-max-le-menteur",
+      "obras": [
+        "simonin-touchez-pas-au-grisbi",
+        "simonin-le-cave-se-rebiffe",
+        "simonin-grisbi-or-not-grisbi"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Código de honor entre delincuentes",
+          "descripcion": "Su lealtad a viejos compañeros y su idea del oficio chocan con el nuevo mundo criminal."
+        },
+        {
+          "categoria": "manias",
+          "tema": "Conductas, manías y rituales",
+          "etiqueta": "Habla argótica",
+          "descripcion": "Su particular forma de expresarse recoge el vocabulario del hampa parisina."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "simonin-johnny-le-hotu",
+      "nombre": "Jeannot («Johnny», «le Hotu»)",
+      "autor": "albert-simonin",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Joven acomodado que busca prosperar mediante negocios criminales",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "simonin-le-hotu",
+      "obras": [
+        "simonin-le-hotu",
+        "simonin-le-hotu-s-affranchit",
+        "simonin-hotu-soit-qui-mal-y-pense"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Aspecto físico y vestimenta",
+          "etiqueta": "Elegancia de buena familia",
+          "descripcion": "Viste con esmero y conserva modales de su entorno acomodado."
+        },
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Inglés y slang",
+          "descripcion": "Habla inglés y conoce expresiones populares de la lengua según la caracterización editorial."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "simonin-paulo",
+      "nombre": "Paul («Paulo», «Petit-Paul»)",
+      "autor": "albert-simonin",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Maleante de Saint-Ouen que vive de pequeños robos y estafas",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "simonin-le-hotu",
+      "obras": [
+        "simonin-le-hotu",
+        "simonin-le-hotu-s-affranchit",
+        "simonin-hotu-soit-qui-mal-y-pense"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Temperamento impulsivo",
+          "descripcion": "Tiende a responder con rapidez y agresividad a los conflictos."
+        },
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Conocimiento del hampa",
+          "descripcion": "A diferencia de Johnny, conoce de primera mano los ambientes delincuenciales de Saint-Ouen."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
     }
   ],
   "series": [
@@ -11080,6 +11235,18 @@
       "nombre": "Paul Bontemps · Antigangs",
       "autor": "auguste-le-breton",
       "descripcion": "Treinta y cuatro novelas documentadas entre 1977 y 1986: ocho entregas como L'As des anti-gangs y veintiséis del ciclo Brigade anti-gangs/Bontemps. Los cambios de sello editorial y numeración no implican personajes o sagas nuevos."
+    },
+    {
+      "id": "simonin-max-le-menteur",
+      "nombre": "Max le Menteur · Trilogía del Grisbi",
+      "autor": "albert-simonin",
+      "descripcion": "Tres novelas originales: Touchez pas au grisbi ! (1953), Le Cave se rebiffe (1954) y Grisbi or not grisbi (1955). Esta última inspiró la adaptación cinematográfica Les Tontons flingueurs (1963); no es un título literario adicional."
+    },
+    {
+      "id": "simonin-le-hotu",
+      "nombre": "Le Hotu · Chronique de la vie d'un demi-sel",
+      "autor": "albert-simonin",
+      "descripcion": "Trilogía criminal ambientada en el París de entreguerras: Le Hotu (1968), Le Hotu s'affranchit (1969) y Hotu soit qui mal y pense (1971). Sus protagonistas son Johnny y Paulo; las ediciones integrales no se computan como nuevas novelas."
     }
   ],
   "obras": [
@@ -23743,6 +23910,123 @@
         "crook story",
         "crime thriller"
       ]
+    },
+    {
+      "id": "simonin-touchez-pas-au-grisbi",
+      "titulo": "Touchez pas au grisbi !",
+      "original": "Touchez pas au grisbi !",
+      "anio": 1953,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-max-le-menteur",
+      "generos": [
+        "crook story",
+        "hardboiled"
+      ]
+    },
+    {
+      "id": "simonin-le-cave-se-rebiffe",
+      "titulo": "Le Cave se rebiffe",
+      "original": "Le Cave se rebiffe",
+      "anio": 1954,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-max-le-menteur",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "simonin-grisbi-or-not-grisbi",
+      "titulo": "Grisbi or not grisbi",
+      "original": "Grisbi or not grisbi",
+      "anio": 1955,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-max-le-menteur",
+      "generos": [
+        "crook story",
+        "hardboiled"
+      ]
+    },
+    {
+      "id": "simonin-une-balle-dans-le-canon",
+      "titulo": "Une balle dans le canon",
+      "original": "Une balle dans le canon",
+      "anio": 1958,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "simonin-du-mouron-pour-les-petits-oiseaux",
+      "titulo": "Du mouron pour les petits oiseaux",
+      "original": "Du mouron pour les petits oiseaux",
+      "anio": 1960,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "simonin-le-hotu",
+      "titulo": "Le Hotu",
+      "original": "Le Hotu",
+      "anio": 1968,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-le-hotu",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "simonin-le-hotu-s-affranchit",
+      "titulo": "Le Hotu s'affranchit",
+      "original": "Le Hotu s'affranchit",
+      "anio": 1969,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-le-hotu",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "simonin-hotu-soit-qui-mal-y-pense",
+      "titulo": "Hotu soit qui mal y pense",
+      "original": "Hotu soit qui mal y pense",
+      "anio": 1971,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-le-hotu",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "simonin-l-elegant",
+      "titulo": "L'Élégant",
+      "original": "L'Élégant",
+      "anio": 1973,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "psychological thriller"
+      ]
     }
   ],
   "destacados": {
@@ -24033,12 +24317,17 @@
       "le-breton-du-rififi-chez-les-hommes",
       "le-breton-razzia-sur-la-chnouf",
       "le-breton-le-clan-des-siciliens"
+    ],
+    "albert-simonin": [
+      "simonin-touchez-pas-au-grisbi",
+      "simonin-le-cave-se-rebiffe",
+      "simonin-le-hotu"
     ]
   },
   "totales": {
-    "autores": 58,
-    "personajes": 234,
-    "series": 77,
-    "obras": 1003
+    "autores": 59,
+    "personajes": 237,
+    "series": 79,
+    "obras": 1012
   }
 }
