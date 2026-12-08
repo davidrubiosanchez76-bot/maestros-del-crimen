@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-08-albert-simonin-v1",
+  "version": "2026-12-08-pierre-siniac-v1",
   "descripcion": "MAESTROS DEL CRIMEN · índice con señas de identidad verificables, filtro por aficiones, particularidades y criterios de relevancia editorial. La ausencia de etiqueta no descarta un rasgo por documentar.",
   "fichas": {
     "chandler": "fichas/chandler.json",
@@ -61,7 +61,8 @@
     "donald-henderson": "fichas/donald-henderson.json",
     "manchette": "fichas/manchette.json",
     "auguste-le-breton": "fichas/auguste-le-breton.json",
-    "albert-simonin": "fichas/albert-simonin.json"
+    "albert-simonin": "fichas/albert-simonin.json",
+    "pierre-siniac": "fichas/pierre-siniac.json"
   },
   "autores": [
     {
@@ -3070,6 +3071,92 @@
         "simonin-le-hotu-s-affranchit",
         "simonin-hotu-soit-qui-mal-y-pense",
         "simonin-l-elegant"
+      ]
+    },
+    {
+      "id": "pierre-siniac",
+      "nombre": "Pierre Siniac",
+      "nombreCompleto": "Pierre-Mitso Zakariadis (identificación bibliográfica; conocido como Pierre Siniac)",
+      "nacimiento": "1928",
+      "fallecimiento": "2002",
+      "origen": "Francia",
+      "pais": "Francia",
+      "lugar": "París, Francia",
+      "fin": "Aubergenville, Yvelines, Francia",
+      "debutNegro": 1958,
+      "seudonimos": [
+        "Pierre Signac"
+      ],
+      "generos": [
+        "crook story",
+        "psychological thriller",
+        "whodunit",
+        "crime thriller"
+      ],
+      "imagen": "",
+      "resumen": "Narrador francés de intrigas policiales heterodoxas, humor negro y fantasía criminal. Creador de Luj Inferman’ y La Cloducque; autor de Monsieur Cauchemar, Les Morfalous, Aime le maudit, Femmes blafardes y Ferdinaud Céline.",
+      "alcanceBibliografia": "Se registran 49 obras narrativas con publicación original identificada entre 1958 y 2006, incluidas las siete del ciclo Luj Inferman’ y La Cloducque; las tres primeras novelas se publicaron como Pierre Signac. Démago story y L’Utilisation des restes se contabilizan como dos novelas diferentes reunidas en un solo volumen en 1996, según la presentación editorial. La Course du hanneton dans une ville détruite es una novela histórica fronteriza, escrita en 1994 y publicada póstumamente en 2006; figura identificada como tal y no como debut negro. Se excluyen del cómputo los libros de cuentos y relatos (L’Unijambiste de la cote 284, Reflets changeants sur mare de sang, Folies d’infâmes, Viande froide y Les Âmes sensibles), las obras teatrales, guiones y adaptaciones gráficas. Las reediciones con títulos cambiados no se duplican: Aime le maudit = Vampir’s Club; La Nuit des Auverpins = La Nuit du flingueur; L’Or des fous = Sous l’aile noire des rapaces. En las obras menos documentadas se identifica expresamente la ausencia de sinopsis contrastada.",
+      "articulos": [],
+      "personajes": [
+        "siniac-luj-inferman",
+        "siniac-la-cloducque",
+        "siniac-severin-chanfier",
+        "siniac-bitchviller",
+        "siniac-celine-ferdinaud"
+      ],
+      "series": [
+        "siniac-luj-cloducque"
+      ],
+      "obras": [
+        "siniac-illegitime-defense",
+        "siniac-bonjour-cauchemar",
+        "siniac-monsieur-cauchemar",
+        "siniac-les-morfalous",
+        "siniac-la-nuit-des-auverpins",
+        "siniac-le-casse-route",
+        "siniac-lincrevable",
+        "siniac-les-monte-en-lair-sont-la",
+        "siniac-deux-pourris-dans-lile",
+        "siniac-les-sauveurs-supremes",
+        "siniac-luj-inferman-et-la-cloducque",
+        "siniac-les-401-coups-de-luj-inferman",
+        "siniac-les-5-milliards-de-luj-inferman",
+        "siniac-les-congeles",
+        "siniac-si-jamais-tu-mentubes",
+        "siniac-lor-des-fous",
+        "siniac-le-tourbillon",
+        "siniac-des-perles-aux-cochonnes",
+        "siniac-lorchestre-dacier",
+        "siniac-luj-inferman-dans-la-jungle-des-villes",
+        "siniac-pas-dortolans-pour-la-cloducque",
+        "siniac-aime-le-maudit",
+        "siniac-lepinglage",
+        "siniac-luj-inferman-chez-les-poulets",
+        "siniac-comment-tuer-son-meilleur-copain",
+        "siniac-femmes-blafardes",
+        "siniac-la-caline-inspiree",
+        "siniac-un-assassin-ca-va-ca-vient",
+        "siniac-bazar-bizarre",
+        "siniac-luj-inferman-ou-macadam-clodo",
+        "siniac-charenton-non-stop",
+        "siniac-la-tenue-leopard",
+        "siniac-les-enfants-du-pere-eddy",
+        "siniac-ras-le-casque",
+        "siniac-carton-bleme",
+        "siniac-laffreux-joujou",
+        "siniac-la-femme-au-cigare",
+        "siniac-des-amis-dans-la-police",
+        "siniac-sombres-soirees-chez-madame-glauque",
+        "siniac-mystere-en-coup-de-vent",
+        "siniac-les-mal-lunes",
+        "siniac-demago-story",
+        "siniac-lutilisation-des-restes",
+        "siniac-ferdinaud-celine",
+        "siniac-le-mystere-de-la-sombre-zone",
+        "siniac-de-lhorrifique-chez-les-tares",
+        "siniac-bon-cauchemar-les-petits",
+        "siniac-le-crime-du-dernier-metro",
+        "siniac-la-course-du-hanneton-dans-une-ville-detruite-ou-la-corvee-de-soupe"
       ]
     }
   ],
@@ -10771,6 +10858,180 @@
       ],
       "nivelArchivo": "principal",
       "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "siniac-luj-inferman",
+      "nombre": "Luj Inferman’",
+      "autor": "pierre-siniac",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Buscavidas y pequeño estafador de condición marginal",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "siniac-luj-cloducque",
+      "obras": [
+        "siniac-luj-inferman-et-la-cloducque",
+        "siniac-les-401-coups-de-luj-inferman",
+        "siniac-les-5-milliards-de-luj-inferman",
+        "siniac-luj-inferman-dans-la-jungle-des-villes",
+        "siniac-pas-dortolans-pour-la-cloducque",
+        "siniac-luj-inferman-chez-les-poulets",
+        "siniac-luj-inferman-ou-macadam-clodo"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Aspecto físico y vestimenta",
+          "etiqueta": "Traje negro desgastado",
+          "descripcion": "Lleva un traje negro deteriorado y demasiado ajustado."
+        },
+        {
+          "categoria": "rasgos",
+          "tema": "Aspecto físico y vestimenta",
+          "etiqueta": "Calcetines violetas y sandalias blancas",
+          "descripcion": "Su extravagante indumentaria incluye calcetines violetas, bufanda morada y sandalias blancas sucias."
+        },
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Lucidez y sarcasmo",
+          "descripcion": "Bajo su apariencia de vagabundo mantiene una visión crítica y amarga del orden social."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "siniac-la-cloducque",
+      "nombre": "La Cloducque",
+      "autor": "pierre-siniac",
+      "ocupacion": "Otras ocupaciones",
+      "ocupacionDetalle": "Persona marginada y compañera de peripecias de Luj Inferman’",
+      "sexo": "",
+      "roles": [
+        "Coprotagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "siniac-luj-cloducque",
+      "obras": [
+        "siniac-luj-inferman-et-la-cloducque",
+        "siniac-les-401-coups-de-luj-inferman",
+        "siniac-les-5-milliards-de-luj-inferman",
+        "siniac-luj-inferman-dans-la-jungle-des-villes",
+        "siniac-pas-dortolans-pour-la-cloducque",
+        "siniac-luj-inferman-chez-les-poulets",
+        "siniac-luj-inferman-ou-macadam-clodo"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Aspecto físico y vestimenta",
+          "etiqueta": "Sombrero informe y abrigo enorme",
+          "descripcion": "Lleva un sombrero desgastado, un abrigo desmesurado y una apariencia desaliñada."
+        },
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos físicos",
+          "etiqueta": "Corpulencia",
+          "descripcion": "Su constitución muy voluminosa acentúa la dimensión grotesca del personaje."
+        },
+        {
+          "categoria": "rasgos",
+          "tema": "Identidad del personaje",
+          "etiqueta": "Sexo indeterminado",
+          "descripcion": "El autor evita determinar si La Cloducque es hombre o mujer; no corresponde asignarle un sexo binario sin fundamento."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "siniac-severin-chanfier",
+      "nombre": "Séverin Chanfier",
+      "autor": "pierre-siniac",
+      "ocupacion": "Policía",
+      "ocupacionDetalle": "Antiguo policía que queda atrapado en una población amenazada por un asesino en serie",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Héroe desencantado"
+      ],
+      "serie": "",
+      "obras": [
+        "siniac-femmes-blafardes"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "siniac-bitchviller",
+      "nombre": "Bitchviller («Troppmann»)",
+      "autor": "pierre-siniac",
+      "ocupacion": "Otras ocupaciones",
+      "ocupacionDetalle": "Empleado y miembro de un club que adopta identidades de asesinos célebres",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Moralmente ambiguo"
+      ],
+      "serie": "",
+      "obras": [
+        "siniac-aime-le-maudit"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "manias",
+          "tema": "Conductas, manías y rituales",
+          "etiqueta": "Alias de criminal histórico",
+          "descripcion": "Participa en reuniones del Vampir's Club bajo el sobrenombre Troppmann; no es el verdadero asesino histórico."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "siniac-celine-ferdinaud",
+      "nombre": "Céline Ferdinaud",
+      "autor": "pierre-siniac",
+      "ocupacion": "Otras ocupaciones",
+      "ocupacionDetalle": "Antigua librera y responsable de un albergue para personas marginadas",
+      "sexo": "Femenino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Moralmente ambiguo"
+      ],
+      "serie": "",
+      "obras": [
+        "siniac-ferdinaud-celine"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "aficiones",
+          "tema": "Lectura y escritura",
+          "etiqueta": "Lectura y promoción literaria",
+          "descripcion": "Su experiencia como librera y su empeño por convertir a Dochin en escritor organizan el conflicto de la novela."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
     }
   ],
   "series": [
@@ -11247,6 +11508,12 @@
       "nombre": "Le Hotu · Chronique de la vie d'un demi-sel",
       "autor": "albert-simonin",
       "descripcion": "Trilogía criminal ambientada en el París de entreguerras: Le Hotu (1968), Le Hotu s'affranchit (1969) y Hotu soit qui mal y pense (1971). Sus protagonistas son Johnny y Paulo; las ediciones integrales no se computan como nuevas novelas."
+    },
+    {
+      "id": "siniac-luj-cloducque",
+      "nombre": "Luj Inferman’ y La Cloducque",
+      "autor": "pierre-siniac",
+      "descripcion": "Serie de siete novelas publicadas entre 1971 y 1982, con dos protagonistas marginales de humor grotesco. Incluye Les 401 coups de Luj Inferman’, Les 5 milliards de Luj Inferman’, Luj Inferman’ dans la jungle des villes, Pas d’ortolans pour La Cloducque, Luj Inferman’ chez les poulets y Luj Inferman ou Macadam-Clodo. La centralidad de cada personaje varía según la entrega."
     }
   ],
   "obras": [
@@ -24027,6 +24294,594 @@
         "crook story",
         "psychological thriller"
       ]
+    },
+    {
+      "id": "siniac-illegitime-defense",
+      "titulo": "Illégitime défense",
+      "original": "Illégitime défense",
+      "anio": 1958,
+      "autor": "pierre-siniac",
+      "seudonimo": "Pierre Signac",
+      "serie": "",
+      "generos": [
+        "whodunit"
+      ]
+    },
+    {
+      "id": "siniac-bonjour-cauchemar",
+      "titulo": "Bonjour cauchemar",
+      "original": "Bonjour cauchemar",
+      "anio": 1959,
+      "autor": "pierre-siniac",
+      "seudonimo": "Pierre Signac",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-monsieur-cauchemar",
+      "titulo": "Monsieur Cauchemar",
+      "original": "Monsieur Cauchemar",
+      "anio": 1960,
+      "autor": "pierre-siniac",
+      "seudonimo": "Pierre Signac",
+      "serie": "",
+      "generos": [
+        "whodunit"
+      ]
+    },
+    {
+      "id": "siniac-les-morfalous",
+      "titulo": "Les Morfalous",
+      "original": "Les Morfalous",
+      "anio": 1968,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-la-nuit-des-auverpins",
+      "titulo": "La Nuit des Auverpins",
+      "original": "La Nuit des Auverpins",
+      "anio": 1969,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-le-casse-route",
+      "titulo": "Le Casse-route",
+      "original": "Le Casse-route",
+      "anio": 1969,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-lincrevable",
+      "titulo": "L'Increvable",
+      "original": "L'Increvable",
+      "anio": 1970,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-les-monte-en-lair-sont-la",
+      "titulo": "Les Monte-en-l'air sont là !",
+      "original": "Les Monte-en-l'air sont là !",
+      "anio": 1970,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-deux-pourris-dans-lile",
+      "titulo": "Deux pourris dans l'île",
+      "original": "Deux pourris dans l'île",
+      "anio": 1971,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-les-sauveurs-supremes",
+      "titulo": "Les Sauveurs suprêmes",
+      "original": "Les Sauveurs suprêmes",
+      "anio": 1971,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-luj-inferman-et-la-cloducque",
+      "titulo": "Luj Inferman’ et La Cloducque",
+      "original": "Luj Inferman’ et La Cloducque",
+      "anio": 1971,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "siniac-luj-cloducque",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-les-401-coups-de-luj-inferman",
+      "titulo": "Les 401 coups de Luj Inferman’",
+      "original": "Les 401 coups de Luj Inferman’",
+      "anio": 1972,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "siniac-luj-cloducque",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-les-5-milliards-de-luj-inferman",
+      "titulo": "Les 5 milliards de Luj Inferman’",
+      "original": "Les 5 milliards de Luj Inferman’",
+      "anio": 1972,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "siniac-luj-cloducque",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-les-congeles",
+      "titulo": "Les Congelés",
+      "original": "Les Congelés",
+      "anio": 1974,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-si-jamais-tu-mentubes",
+      "titulo": "Si jamais tu m’entubes…",
+      "original": "Si jamais tu m’entubes…",
+      "anio": 1974,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-lor-des-fous",
+      "titulo": "L’Or des fous",
+      "original": "L’Or des fous",
+      "anio": 1975,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-le-tourbillon",
+      "titulo": "Le Tourbillon",
+      "original": "Le Tourbillon",
+      "anio": 1976,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-des-perles-aux-cochonnes",
+      "titulo": "Des perles aux cochonnes",
+      "original": "Des perles aux cochonnes",
+      "anio": 1977,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-lorchestre-dacier",
+      "titulo": "L’Orchestre d’acier",
+      "original": "L’Orchestre d’acier",
+      "anio": 1977,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-luj-inferman-dans-la-jungle-des-villes",
+      "titulo": "Luj Inferman’ dans la jungle des villes",
+      "original": "Luj Inferman’ dans la jungle des villes",
+      "anio": 1979,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "siniac-luj-cloducque",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-pas-dortolans-pour-la-cloducque",
+      "titulo": "Pas d’ortolans pour La Cloducque",
+      "original": "Pas d’ortolans pour La Cloducque",
+      "anio": 1979,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "siniac-luj-cloducque",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-aime-le-maudit",
+      "titulo": "Aime le maudit",
+      "original": "Aime le maudit",
+      "anio": 1980,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-lepinglage",
+      "titulo": "L’Épinglage",
+      "original": "L’Épinglage",
+      "anio": 1980,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-luj-inferman-chez-les-poulets",
+      "titulo": "Luj Inferman’ chez les poulets",
+      "original": "Luj Inferman’ chez les poulets",
+      "anio": 1980,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "siniac-luj-cloducque",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-comment-tuer-son-meilleur-copain",
+      "titulo": "Comment tuer son meilleur copain",
+      "original": "Comment tuer son meilleur copain",
+      "anio": 1981,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-femmes-blafardes",
+      "titulo": "Femmes blafardes",
+      "original": "Femmes blafardes",
+      "anio": 1981,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-la-caline-inspiree",
+      "titulo": "La Câline inspirée",
+      "original": "La Câline inspirée",
+      "anio": 1981,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-un-assassin-ca-va-ca-vient",
+      "titulo": "Un assassin, ça va ça vient",
+      "original": "Un assassin, ça va ça vient",
+      "anio": 1981,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-bazar-bizarre",
+      "titulo": "Bazar bizarre",
+      "original": "Bazar bizarre",
+      "anio": 1982,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-luj-inferman-ou-macadam-clodo",
+      "titulo": "Luj Inferman’ ou Macadam-Clodo",
+      "original": "Luj Inferman’ ou Macadam-Clodo",
+      "anio": 1982,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "siniac-luj-cloducque",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-charenton-non-stop",
+      "titulo": "Charenton non-stop",
+      "original": "Charenton non-stop",
+      "anio": 1983,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-la-tenue-leopard",
+      "titulo": "La Tenue léopard",
+      "original": "La Tenue léopard",
+      "anio": 1983,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-les-enfants-du-pere-eddy",
+      "titulo": "Les Enfants du père Eddy",
+      "original": "Les Enfants du père Eddy",
+      "anio": 1984,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-ras-le-casque",
+      "titulo": "Ras le casque",
+      "original": "Ras le casque",
+      "anio": 1984,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-carton-bleme",
+      "titulo": "Carton blême",
+      "original": "Carton blême",
+      "anio": 1985,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-laffreux-joujou",
+      "titulo": "L’Affreux Joujou",
+      "original": "L’Affreux Joujou",
+      "anio": 1985,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-la-femme-au-cigare",
+      "titulo": "La Femme au cigare",
+      "original": "La Femme au cigare",
+      "anio": 1986,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-des-amis-dans-la-police",
+      "titulo": "Des amis dans la police",
+      "original": "Des amis dans la police",
+      "anio": 1989,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-sombres-soirees-chez-madame-glauque",
+      "titulo": "Sombres soirées chez madame Glauque",
+      "original": "Sombres soirées chez madame Glauque",
+      "anio": 1989,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-mystere-en-coup-de-vent",
+      "titulo": "Mystère en coup de vent",
+      "original": "Mystère en coup de vent",
+      "anio": 1990,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "whodunit"
+      ]
+    },
+    {
+      "id": "siniac-les-mal-lunes",
+      "titulo": "Les Mal-lunés",
+      "original": "Les Mal-lunés",
+      "anio": 1995,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-demago-story",
+      "titulo": "Démago story",
+      "original": "Démago story",
+      "anio": 1996,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story"
+      ]
+    },
+    {
+      "id": "siniac-lutilisation-des-restes",
+      "titulo": "L’Utilisation des restes",
+      "original": "L’Utilisation des restes",
+      "anio": 1996,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "siniac-ferdinaud-celine",
+      "titulo": "Ferdinaud Céline",
+      "original": "Ferdinaud Céline",
+      "anio": 1997,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-le-mystere-de-la-sombre-zone",
+      "titulo": "Le Mystère de la Sombre Zone",
+      "original": "Le Mystère de la Sombre Zone",
+      "anio": 1999,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "whodunit"
+      ]
+    },
+    {
+      "id": "siniac-de-lhorrifique-chez-les-tares",
+      "titulo": "De l’horrifique chez les tarés",
+      "original": "De l’horrifique chez les tarés",
+      "anio": 2000,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-bon-cauchemar-les-petits",
+      "titulo": "Bon cauchemar, les petits",
+      "original": "Bon cauchemar, les petits",
+      "anio": 2001,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "siniac-le-crime-du-dernier-metro",
+      "titulo": "Le Crime du dernier métro",
+      "original": "Le Crime du dernier métro",
+      "anio": 2001,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "whodunit"
+      ]
+    },
+    {
+      "id": "siniac-la-course-du-hanneton-dans-une-ville-detruite-ou-la-corvee-de-soupe",
+      "titulo": "La Course du hanneton dans une ville détruite ou La Corvée de soupe",
+      "original": "La Course du hanneton dans une ville détruite ou La Corvée de soupe",
+      "anio": 2006,
+      "autor": "pierre-siniac",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
     }
   ],
   "destacados": {
@@ -24322,12 +25177,17 @@
       "simonin-touchez-pas-au-grisbi",
       "simonin-le-cave-se-rebiffe",
       "simonin-le-hotu"
+    ],
+    "pierre-siniac": [
+      "siniac-monsieur-cauchemar",
+      "siniac-aime-le-maudit",
+      "siniac-femmes-blafardes"
     ]
   },
   "totales": {
-    "autores": 59,
-    "personajes": 237,
-    "series": 79,
-    "obras": 1012
+    "autores": 60,
+    "personajes": 242,
+    "series": 80,
+    "obras": 1061
   }
 }
