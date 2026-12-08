@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-08-jean-patrick-manchette-v1",
+  "version": "2026-12-08-auguste-le-breton-v1",
   "descripcion": "MAESTROS DEL CRIMEN · índice con señas de identidad verificables, filtro por aficiones, particularidades y criterios de relevancia editorial. La ausencia de etiqueta no descarta un rasgo por documentar.",
   "fichas": {
     "chandler": "fichas/chandler.json",
@@ -59,7 +59,8 @@
     "ravelo": "fichas/ravelo.json",
     "lorenzo-silva": "fichas/lorenzo-silva.json",
     "donald-henderson": "fichas/donald-henderson.json",
-    "manchette": "fichas/manchette.json"
+    "manchette": "fichas/manchette.json",
+    "auguste-le-breton": "fichas/auguste-le-breton.json"
   },
   "autores": [
     {
@@ -2933,6 +2934,98 @@
         "manchette-fatale",
         "manchette-la-position-du-tireur-couche",
         "manchette-la-princesse-du-sang"
+      ]
+    },
+    {
+      "id": "auguste-le-breton",
+      "nombre": "Auguste Le Breton",
+      "nombreCompleto": "Auguste Montfort",
+      "nacimiento": "1913",
+      "fallecimiento": "1999",
+      "origen": "Francia",
+      "pais": "Francia",
+      "lugar": "Lesneven, Finisterre, Bretaña, Francia",
+      "fin": "Saint-Germain-en-Laye, Yvelines, Francia",
+      "debutNegro": 1953,
+      "seudonimos": [],
+      "generos": [
+        "crook story",
+        "police procedural",
+        "crime thriller",
+        "spy fiction"
+      ],
+      "imagen": "",
+      "resumen": "Escritor francés, autor de Du rififi chez les hommes, Razzia sur la chnouf y Le Clan des Siciliens; renovó la novela de delincuentes con el argot del hampa parisino y creó las series de Mike Coppolano, el comisario Le Goff y Paul Bontemps.",
+      "alcanceBibliografia": "Selección documentada de 54 novelas criminales: 8 novelas negras independientes, 4 novelas policiales independientes o del ciclo Le Goff (3), 8 aventuras de Mike Coppolano y 34 novelas de Paul Bontemps. La bibliografía no se presenta como exhaustiva: se basa prioritariamente en la clasificación y en el catálogo oficial familiar, que puede omitir ediciones o títulos de otras relaciones bibliográficas. No se contabilizan como obras distintas las reediciones retituladas: Les Racketters/Du rififi à Hambourg, Du rififi à New-York/Pour 20 milliards de diamants, Du rififi au Proche-Orient/Le Pain, le sang et le sel, Du rififi à Barcelone/Toreros et truands, entre otras. Se excluyen relatos sociales autobiográficos (Les Hauts Murs, La Loi des rues, Les Tricards, Fortifs), diccionarios de argot, biografías, memorias, poesía, guiones y aventuras no criminales. Para las novelas Bontemps sin sinopsis editorial verificable, se indica expresamente que falta documentar el argumento particular.",
+      "articulos": [],
+      "personajes": [
+        "le-breton-tony-le-stephanois",
+        "le-breton-jo-le-suedois",
+        "le-breton-mike-coppolano",
+        "le-breton-commissaire-le-goff",
+        "le-breton-vittorio-manalese",
+        "le-breton-paul-bontemps"
+      ],
+      "series": [
+        "le-breton-commissaire-le-goff",
+        "le-breton-mike-coppolano",
+        "le-breton-paul-bontemps"
+      ],
+      "obras": [
+        "le-breton-du-rififi-chez-les-hommes",
+        "le-breton-le-rouge-est-mis",
+        "le-breton-razzia-sur-la-chnouf",
+        "le-breton-du-rififi-chez-les-femmes",
+        "le-breton-rafles-sur-la-ville",
+        "le-breton-priez-pour-nous",
+        "le-breton-du-rififi-a-new-york",
+        "le-breton-du-rififi-au-mexique",
+        "le-breton-du-rififi-au-proche-orient",
+        "le-breton-les-racketters",
+        "le-breton-brigade-anti-gangs",
+        "le-breton-du-rififi-a-barcelone",
+        "le-breton-du-rififi-a-hong-kong",
+        "le-breton-du-rififi-a-paname",
+        "le-breton-du-rififi-au-cambodge",
+        "le-breton-le-clan-des-siciliens",
+        "le-breton-du-rififi-au-bresil",
+        "le-breton-les-maqs",
+        "le-breton-le-tueur-a-la-lune",
+        "le-breton-las-des-anti-gangs",
+        "le-breton-las-et-belles-chaussures",
+        "le-breton-las-et-la-marquise",
+        "le-breton-las-et-le-casse-du-siecle",
+        "le-breton-las-au-senegal",
+        "le-breton-las-et-lennemi-public",
+        "le-breton-las-et-les-malfrats",
+        "le-breton-las-et-les-terroristes",
+        "le-breton-bontemps-aux-bahamas",
+        "le-breton-paul-bontemps-et-le-gang-des-postes",
+        "le-breton-paul-bontemps-super-flic",
+        "le-breton-bontemps-et-la-couronne-de-russie",
+        "le-breton-bontemps-et-le-navajo",
+        "le-breton-bontemps-et-les-braqueurs-du-louvre",
+        "le-breton-bontemps-et-les-loubards",
+        "le-breton-bontemps-a-new-york",
+        "le-breton-bontemps-en-amazonie",
+        "le-breton-bontemps-et-lofficier-perdu",
+        "le-breton-bontemps-et-le-corrompu",
+        "le-breton-bontemps-a-hong-kong",
+        "le-breton-bontemps-et-le-jeune-tueur",
+        "le-breton-bontemps-et-le-sadique",
+        "le-breton-bontemps-et-les-caids",
+        "le-breton-bontemps-contre-les-anti-gangs",
+        "le-breton-bontemps-et-la-chienne-rouge",
+        "le-breton-bontemps-et-la-mine-del-papayo",
+        "le-breton-bontemps-le-juif-et-le-criminel-de-guerre",
+        "le-breton-bontemps-et-la-balancette",
+        "le-breton-bontemps-et-les-holdopeuses",
+        "le-breton-bontemps-et-les-indiens",
+        "le-breton-bontemps-et-les-jacks-pots",
+        "le-breton-bontemps-et-lhomme-chat",
+        "le-breton-gentleman-gangster",
+        "le-breton-le-cogneur",
+        "le-breton-le-bedeau"
       ]
     }
   ],
@@ -10334,6 +10427,195 @@
       ],
       "nivelArchivo": "principal",
       "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "le-breton-tony-le-stephanois",
+      "nombre": "Tony le Stéphanois",
+      "autor": "auguste-le-breton",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Ladrón profesional y antiguo preso del hampa de París",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "le-breton-du-rififi-chez-les-hommes"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Código de lealtad",
+          "descripcion": "Mantiene una idea de solidaridad personal entre los delincuentes de su círculo."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "le-breton-jo-le-suedois",
+      "nombre": "Jo le Suédois",
+      "autor": "auguste-le-breton",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Ladrón parisino y socio de Tony le Stéphanois",
+      "sexo": "Masculino",
+      "roles": [
+        "Coprotagonista"
+      ],
+      "perfiles": [
+        "Moralmente ambiguo"
+      ],
+      "serie": "",
+      "obras": [
+        "le-breton-du-rififi-chez-les-hommes"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Lealtad al grupo",
+          "descripcion": "Su amistad con Tony y el sentido de pertenencia al equipo condicionan su participación en el golpe."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "le-breton-mike-coppolano",
+      "nombre": "Mike Coppolano",
+      "autor": "auguste-le-breton",
+      "ocupacion": "Otras ocupaciones",
+      "ocupacionDetalle": "Agente especial encargado de operaciones internacionales",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Héroe"
+      ],
+      "serie": "le-breton-mike-coppolano",
+      "obras": [
+        "le-breton-du-rififi-a-new-york",
+        "le-breton-du-rififi-au-mexique",
+        "le-breton-du-rififi-au-proche-orient",
+        "le-breton-du-rififi-a-barcelone",
+        "le-breton-du-rififi-a-hong-kong",
+        "le-breton-du-rififi-a-paname",
+        "le-breton-du-rififi-au-cambodge",
+        "le-breton-du-rififi-au-bresil"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "le-breton-commissaire-le-goff",
+      "nombre": "Comisario Le Goff",
+      "autor": "auguste-le-breton",
+      "ocupacion": "Policía",
+      "ocupacionDetalle": "Comisario de la brigada antigangs francesa",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Héroe"
+      ],
+      "serie": "le-breton-commissaire-le-goff",
+      "obras": [
+        "le-breton-brigade-anti-gangs",
+        "le-breton-le-clan-des-siciliens",
+        "le-breton-le-tueur-a-la-lune"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "le-breton-vittorio-manalese",
+      "nombre": "Vittorio Manalese",
+      "autor": "auguste-le-breton",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Patriarca de un clan criminal siciliano",
+      "sexo": "Masculino",
+      "roles": [
+        "Antagonista",
+        "Coprotagonista"
+      ],
+      "perfiles": [
+        "Moralmente ambiguo"
+      ],
+      "serie": "",
+      "obras": [
+        "le-breton-le-clan-des-siciliens"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "le-breton-paul-bontemps",
+      "nombre": "Paul Bontemps",
+      "autor": "auguste-le-breton",
+      "ocupacion": "Policía",
+      "ocupacionDetalle": "Investigador de una brigada policial francesa contra bandas criminales",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Héroe"
+      ],
+      "serie": "le-breton-paul-bontemps",
+      "obras": [
+        "le-breton-las-des-anti-gangs",
+        "le-breton-las-et-belles-chaussures",
+        "le-breton-las-et-la-marquise",
+        "le-breton-las-et-le-casse-du-siecle",
+        "le-breton-las-au-senegal",
+        "le-breton-las-et-lennemi-public",
+        "le-breton-las-et-les-malfrats",
+        "le-breton-las-et-les-terroristes",
+        "le-breton-bontemps-aux-bahamas",
+        "le-breton-paul-bontemps-et-le-gang-des-postes",
+        "le-breton-paul-bontemps-super-flic",
+        "le-breton-bontemps-et-la-couronne-de-russie",
+        "le-breton-bontemps-et-le-navajo",
+        "le-breton-bontemps-et-les-braqueurs-du-louvre",
+        "le-breton-bontemps-et-les-loubards",
+        "le-breton-bontemps-a-new-york",
+        "le-breton-bontemps-en-amazonie",
+        "le-breton-bontemps-et-lofficier-perdu",
+        "le-breton-bontemps-et-le-corrompu",
+        "le-breton-bontemps-a-hong-kong",
+        "le-breton-bontemps-et-le-jeune-tueur",
+        "le-breton-bontemps-et-le-sadique",
+        "le-breton-bontemps-et-les-caids",
+        "le-breton-bontemps-contre-les-anti-gangs",
+        "le-breton-bontemps-et-la-chienne-rouge",
+        "le-breton-bontemps-et-la-mine-del-papayo",
+        "le-breton-bontemps-le-juif-et-le-criminel-de-guerre",
+        "le-breton-bontemps-et-la-balancette",
+        "le-breton-bontemps-et-les-holdopeuses",
+        "le-breton-bontemps-et-les-indiens",
+        "le-breton-bontemps-et-les-jacks-pots",
+        "le-breton-bontemps-et-lhomme-chat",
+        "le-breton-gentleman-gangster",
+        "le-breton-le-cogneur"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
     }
   ],
   "series": [
@@ -10780,6 +11062,24 @@
       "nombre": "Eugène Tarpon",
       "autor": "manchette",
       "descripcion": "Dos novelas de detective privado: Morgue pleine (1973, también editada como Polar) y Que d'os ! (1976). Tarpon fue gendarme antes de establecerse como investigador privado."
+    },
+    {
+      "id": "le-breton-commissaire-le-goff",
+      "nombre": "Comisario Le Goff",
+      "autor": "auguste-le-breton",
+      "descripcion": "Trilogía policial documentada por el archivo oficial del autor: Brigade anti-gangs (1964), Le Clan des Siciliens (1967) y Le Tueur à la lune (1971)."
+    },
+    {
+      "id": "le-breton-mike-coppolano",
+      "nombre": "Rififi · Mike Coppolano",
+      "autor": "auguste-le-breton",
+      "descripcion": "Ocho aventuras internacionales del agente especial Mike Coppolano documentadas en la bibliografía oficial, publicadas entre 1962 y 1968. No incluye Du rififi chez les hommes ni Du rififi chez les femmes, novelas independientes anteriores."
+    },
+    {
+      "id": "le-breton-paul-bontemps",
+      "nombre": "Paul Bontemps · Antigangs",
+      "autor": "auguste-le-breton",
+      "descripcion": "Treinta y cuatro novelas documentadas entre 1977 y 1986: ocho entregas como L'As des anti-gangs y veintiséis del ciclo Brigade anti-gangs/Bontemps. Los cambios de sello editorial y numeración no implican personajes o sagas nuevos."
     }
   ],
   "obras": [
@@ -22741,6 +23041,708 @@
         "spy fiction",
         "crime thriller"
       ]
+    },
+    {
+      "id": "le-breton-du-rififi-chez-les-hommes",
+      "titulo": "Du rififi chez les hommes",
+      "original": "Du rififi chez les hommes",
+      "anio": 1953,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-le-rouge-est-mis",
+      "titulo": "Le rouge est mis",
+      "original": "Le rouge est mis",
+      "anio": 1954,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-razzia-sur-la-chnouf",
+      "titulo": "Razzia sur la chnouf",
+      "original": "Razzia sur la chnouf",
+      "anio": 1954,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-du-rififi-chez-les-femmes",
+      "titulo": "Du rififi chez les femmes",
+      "original": "Du rififi chez les femmes",
+      "anio": 1957,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-rafles-sur-la-ville",
+      "titulo": "Rafles sur la ville",
+      "original": "Rafles sur la ville",
+      "anio": 1958,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-priez-pour-nous",
+      "titulo": "Priez pour nous",
+      "original": "Priez pour nous",
+      "anio": 1961,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-du-rififi-a-new-york",
+      "titulo": "Du rififi à New-York",
+      "original": "Du rififi à New-York",
+      "anio": 1962,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-mike-coppolano",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-du-rififi-au-mexique",
+      "titulo": "Du rififi au Mexique",
+      "original": "Du rififi au Mexique",
+      "anio": 1963,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-mike-coppolano",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-du-rififi-au-proche-orient",
+      "titulo": "Du rififi au Proche-Orient",
+      "original": "Du rififi au Proche-Orient",
+      "anio": 1963,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-mike-coppolano",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-les-racketters",
+      "titulo": "Les Racketters",
+      "original": "Les Racketters",
+      "anio": 1963,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-brigade-anti-gangs",
+      "titulo": "Brigade anti-gangs",
+      "original": "Brigade anti-gangs",
+      "anio": 1964,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-commissaire-le-goff",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-du-rififi-a-barcelone",
+      "titulo": "Du rififi à Barcelone",
+      "original": "Du rififi à Barcelone",
+      "anio": 1964,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-mike-coppolano",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-du-rififi-a-hong-kong",
+      "titulo": "Du rififi à Hong-Kong",
+      "original": "Du rififi à Hong-Kong",
+      "anio": 1964,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-mike-coppolano",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-du-rififi-a-paname",
+      "titulo": "Du rififi à Paname",
+      "original": "Du rififi à Paname",
+      "anio": 1965,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-mike-coppolano",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-du-rififi-au-cambodge",
+      "titulo": "Du rififi au Cambodge",
+      "original": "Du rififi au Cambodge",
+      "anio": 1965,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-mike-coppolano",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-le-clan-des-siciliens",
+      "titulo": "Le Clan des Siciliens",
+      "original": "Le Clan des Siciliens",
+      "anio": 1967,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-commissaire-le-goff",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-du-rififi-au-bresil",
+      "titulo": "Du rififi au Brésil",
+      "original": "Du rififi au Brésil",
+      "anio": 1968,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-mike-coppolano",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-les-maqs",
+      "titulo": "Les Maq's",
+      "original": "Les Maq's",
+      "anio": 1968,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-le-tueur-a-la-lune",
+      "titulo": "Le Tueur à la lune",
+      "original": "Le Tueur à la lune",
+      "anio": 1971,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-commissaire-le-goff",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-las-des-anti-gangs",
+      "titulo": "L'As des anti-gangs",
+      "original": "L'As des anti-gangs",
+      "anio": 1977,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-las-et-belles-chaussures",
+      "titulo": "L'As et « Belles Chaussures »",
+      "original": "L'As et « Belles Chaussures »",
+      "anio": 1977,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-las-et-la-marquise",
+      "titulo": "L'As et la Marquise",
+      "original": "L'As et la Marquise",
+      "anio": 1977,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-las-et-le-casse-du-siecle",
+      "titulo": "L'As et le casse du siècle",
+      "original": "L'As et le casse du siècle",
+      "anio": 1977,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-las-au-senegal",
+      "titulo": "L'As au Sénégal",
+      "original": "L'As au Sénégal",
+      "anio": 1978,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-las-et-lennemi-public",
+      "titulo": "L'As et l'ennemi public",
+      "original": "L'As et l'ennemi public",
+      "anio": 1978,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-las-et-les-malfrats",
+      "titulo": "L'As et les malfrats",
+      "original": "L'As et les malfrats",
+      "anio": 1978,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-las-et-les-terroristes",
+      "titulo": "L'As et les terroristes",
+      "original": "L'As et les terroristes",
+      "anio": 1978,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-aux-bahamas",
+      "titulo": "Bontemps aux Bahamas",
+      "original": "Bontemps aux Bahamas",
+      "anio": 1979,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-paul-bontemps-et-le-gang-des-postes",
+      "titulo": "Paul Bontemps et le gang des postes",
+      "original": "Paul Bontemps et le gang des postes",
+      "anio": 1979,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-paul-bontemps-super-flic",
+      "titulo": "Paul Bontemps super-flic",
+      "original": "Paul Bontemps super-flic",
+      "anio": 1979,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-la-couronne-de-russie",
+      "titulo": "Bontemps et la couronne de Russie",
+      "original": "Bontemps et la couronne de Russie",
+      "anio": 1980,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-le-navajo",
+      "titulo": "Bontemps et le Navajo",
+      "original": "Bontemps et le Navajo",
+      "anio": 1980,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-les-braqueurs-du-louvre",
+      "titulo": "Bontemps et les braqueurs du Louvre",
+      "original": "Bontemps et les braqueurs du Louvre",
+      "anio": 1980,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-les-loubards",
+      "titulo": "Bontemps et les loubards",
+      "original": "Bontemps et les loubards",
+      "anio": 1980,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-a-new-york",
+      "titulo": "Bontemps à New-York",
+      "original": "Bontemps à New-York",
+      "anio": 1981,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-en-amazonie",
+      "titulo": "Bontemps en Amazonie",
+      "original": "Bontemps en Amazonie",
+      "anio": 1981,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-lofficier-perdu",
+      "titulo": "Bontemps et l'officier perdu",
+      "original": "Bontemps et l'officier perdu",
+      "anio": 1981,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-le-corrompu",
+      "titulo": "Bontemps et le corrompu",
+      "original": "Bontemps et le corrompu",
+      "anio": 1981,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-a-hong-kong",
+      "titulo": "Bontemps à Hong-Kong",
+      "original": "Bontemps à Hong-Kong",
+      "anio": 1982,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-le-jeune-tueur",
+      "titulo": "Bontemps et le jeune tueur",
+      "original": "Bontemps et le jeune tueur",
+      "anio": 1982,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-le-sadique",
+      "titulo": "Bontemps et le sadique",
+      "original": "Bontemps et le sadique",
+      "anio": 1982,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-les-caids",
+      "titulo": "Bontemps et les caïds",
+      "original": "Bontemps et les caïds",
+      "anio": 1982,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-contre-les-anti-gangs",
+      "titulo": "Bontemps contre les anti-gangs",
+      "original": "Bontemps contre les anti-gangs",
+      "anio": 1983,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-la-chienne-rouge",
+      "titulo": "Bontemps et la chienne rouge",
+      "original": "Bontemps et la chienne rouge",
+      "anio": 1983,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-la-mine-del-papayo",
+      "titulo": "Bontemps et la mine d'El Papayo",
+      "original": "Bontemps et la mine d'El Papayo",
+      "anio": 1983,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-le-juif-et-le-criminel-de-guerre",
+      "titulo": "Bontemps, le Juif et le criminel de guerre",
+      "original": "Bontemps, le Juif et le criminel de guerre",
+      "anio": 1983,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-la-balancette",
+      "titulo": "Bontemps et la balancette",
+      "original": "Bontemps et la balancette",
+      "anio": 1984,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-les-holdopeuses",
+      "titulo": "Bontemps et les holdopeuses",
+      "original": "Bontemps et les holdopeuses",
+      "anio": 1984,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-les-indiens",
+      "titulo": "Bontemps et les Indiens",
+      "original": "Bontemps et les Indiens",
+      "anio": 1984,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-les-jacks-pots",
+      "titulo": "Bontemps et les jacks-pots",
+      "original": "Bontemps et les jacks-pots",
+      "anio": 1984,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-bontemps-et-lhomme-chat",
+      "titulo": "Bontemps et l'homme chat",
+      "original": "Bontemps et l'homme chat",
+      "anio": 1985,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-gentleman-gangster",
+      "titulo": "Gentleman gangster",
+      "original": "Gentleman gangster",
+      "anio": 1985,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-le-cogneur",
+      "titulo": "Le Cogneur",
+      "original": "Le Cogneur",
+      "anio": 1986,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "le-breton-paul-bontemps",
+      "generos": [
+        "police procedural",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "le-breton-le-bedeau",
+      "titulo": "Le Bedeau",
+      "original": "Le Bedeau",
+      "anio": 1995,
+      "autor": "auguste-le-breton",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
     }
   ],
   "destacados": {
@@ -23026,12 +24028,17 @@
       "manchette-nada",
       "manchette-fatale",
       "manchette-la-position-du-tireur-couche"
+    ],
+    "auguste-le-breton": [
+      "le-breton-du-rififi-chez-les-hommes",
+      "le-breton-razzia-sur-la-chnouf",
+      "le-breton-le-clan-des-siciliens"
     ]
   },
   "totales": {
-    "autores": 57,
-    "personajes": 228,
-    "series": 74,
-    "obras": 949
+    "autores": 58,
+    "personajes": 234,
+    "series": 77,
+    "obras": 1003
   }
 }
