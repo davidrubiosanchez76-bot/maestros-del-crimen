@@ -1,0 +1,327 @@
+{
+  "tipo": "expediente",
+  "autor": {
+    "id": "albert-simonin",
+    "nombre": "Albert Simonin",
+    "nombreCompleto": "Albert Simonin",
+    "nacimiento": "1905",
+    "fallecimiento": "1980",
+    "origen": "Francia",
+    "pais": "Francia",
+    "lugar": "París, Francia",
+    "fin": "París, Francia",
+    "debutNegro": 1953,
+    "seudonimos": [],
+    "generos": [
+      "crook story",
+      "hardboiled",
+      "crime thriller",
+      "psychological thriller"
+    ],
+    "imagen": "",
+    "resumen": "Escritor, periodista y guionista francés que renovó la novela de delincuentes con el argot parisino, creador de Max le Menteur y la trilogía del Hotu. Autor de Touchez pas au grisbi ! (1953).",
+    "alcanceBibliografia": "Nueve novelas negras originales documentadas publicadas entre 1953 y 1973: tres del ciclo Max le Menteur (1953-1955), tres de Le Hotu (1968-1971) y tres independientes (Une balle dans le canon, Du mouron pour les petits oiseaux y L'Élégant). Se excluyen ensayos, textos autobiográficos, guiones, diccionarios de argot y recopilaciones. Las reediciones integrales Le Grisbi y Le Hotu, y los títulos cinematográficos como Les Tontons flingueurs, no se computan como novelas adicionales. No se asignan supuestas traducciones castellanas no comprobadas.",
+    "articulos": [],
+    "personajes": [
+      "simonin-max-le-menteur",
+      "simonin-johnny-le-hotu",
+      "simonin-paulo"
+    ],
+    "series": [
+      "simonin-max-le-menteur",
+      "simonin-le-hotu"
+    ],
+    "obras": [
+      "simonin-touchez-pas-au-grisbi",
+      "simonin-le-cave-se-rebiffe",
+      "simonin-grisbi-or-not-grisbi",
+      "simonin-une-balle-dans-le-canon",
+      "simonin-du-mouron-pour-les-petits-oiseaux",
+      "simonin-le-hotu",
+      "simonin-le-hotu-s-affranchit",
+      "simonin-hotu-soit-qui-mal-y-pense",
+      "simonin-l-elegant"
+    ],
+    "bio": [
+      "Albert Simonin nació el 18 de abril de 1905 en el barrio de La Chapelle de París y falleció el 15 de febrero de 1980 en la misma ciudad. Antes de alcanzar reconocimiento literario trabajó en oficios diversos, como vendedor, electricista y conductor de taxi, y ejerció el periodismo.",
+      "Durante la ocupación alemana de Francia colaboró con publicaciones vinculadas al régimen de Vichy y con una estructura de propaganda antisemita. Tras la Liberación fue condenado a prisión por sus actividades en la prensa de la Ocupación. Esta parte de su biografía debe constar junto a su obra literaria, sin confundir la documentación histórica con la ficción.",
+      "Su irrupción en la novela negra llegó en 1953 con Touchez pas au grisbi !, publicada en la Série noire de Gallimard y ganadora del Premio de los Deux Magots. Con Max le Menteur, delincuente veterano que contempla la transformación del hampa, comenzó un ciclo continuado por Le Cave se rebiffe (1954) y Grisbi or not grisbi (1955).",
+      "En 1958 publicó Une balle dans le canon, intriga ambientada en el mundo de los cabarés y los antiguos combatientes. Du mouron pour les petits oiseaux (1960) combinó una historia de ambiente criminal con una pintura coral de tipos parisinos. Su trabajo con el argot quedó documentado también en Le Petit Simonin illustré (1957), diccionario que no se incorpora al cómputo de novelas.",
+      "Entre 1968 y 1971 escribió la segunda trilogía, Chronique de la vie d'un demi-sel, formada por Le Hotu, Le Hotu s'affranchit y Hotu soit qui mal y pense. A través de Johnny, un joven burgués atraído por la delincuencia, y Paulo, un ratero de Saint-Ouen, reconstruyó el mundo del crimen en el París de entreguerras. Su última novela, L'Élégant, apareció en 1973.",
+      "Varias de sus novelas fueron llevadas al cine y Simonin trabajó como guionista o dialoguista. Touchez pas au grisbi (Jacques Becker, 1954) conserva un tono cercano al noir original; Le Cave se rebiffe (Gilles Grangier, 1961) y Les Tontons flingueurs (Georges Lautner, 1963) se alejaron en distintos grados de sus textos, con diálogos cinematográficos de Michel Audiard."
+    ],
+    "apunte": "Simonin es una referencia indispensable para la crook story francesa: no centra sus relatos en policías heroicos, sino en ladrones, estafadores y veteranos del hampa, con una visión entre elegíaca, irónica y crítica. En la primera trilogía, Max le Menteur trata de retirarse mientras se resquebraja un antiguo código criminal; en la segunda, Johnny y Paulo encarnan la convivencia conflictiva entre dos mundos sociales. La lengua argótica es esencial en ambos ciclos. Atención a la separación entre obra y adaptación: Les Tontons flingueurs (1963) es la película inspirada en Grisbi or not grisbi (1955), no otra novela. También debe evitarse atribuir automáticamente a las novelas personajes o diálogos de las películas, donde hay cambios sustanciales. Los integrales modernos no alteran las fechas de publicación de los seis volúmenes originales. En su biografía se conserva, con fuentes, la condena por colaboración durante la ocupación nazi, sin omitir ese hecho relevante.",
+    "fuentesDocumentales": [
+      "https://www.bnf.fr/fr/selection-de-dons-faits-la-bnf-en-2008",
+      "https://catalogue.bnf.fr/ark:/12148/cb11924866c",
+      "https://www.larousse.fr/encyclopedie/litterature/Albert_Simonin/177071",
+      "https://www.larousse.fr/encyclopedie/personnage/Albert_Simonin/144392",
+      "https://www.lamanufacturedelivres.com/livre/le-grisbi",
+      "https://www.lamanufacturedelivres.com/livre/le-hotu",
+      "https://www.lemonde.fr/archives/article/1980/02/18/albert-simonin-est-mort-l-ecole-de-la-vie_3073335_1819218.html",
+      "https://polartnoir.fr/livres/albert-simonin-une-balle-dans-le-canon",
+      "https://www.polartnoir.fr/livres/albert-simonin-le-hotu",
+      "https://www.leparisien.fr/paris-75/les-elus-voulaient-honorer-lancien-ecrivain-collabo-26-03-2010-VO2IBB2QVZBALFWAQGYGQHJ3OU.php",
+      "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Folio/L-Elegant",
+      "https://www.le-rayon-populaire.com/node/4071"
+    ]
+  },
+  "personajes": [
+    {
+      "id": "simonin-max-le-menteur",
+      "nombre": "Max le Menteur",
+      "autor": "albert-simonin",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Veterano de los bajos fondos y del crimen organizado parisino",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "simonin-max-le-menteur",
+      "obras": [
+        "simonin-touchez-pas-au-grisbi",
+        "simonin-le-cave-se-rebiffe",
+        "simonin-grisbi-or-not-grisbi"
+      ],
+      "articulos": [],
+      "descripcion": "Truhán veterano que intenta apartarse de una vida de golpes y negocios ilegales. Narrador y figura central de la trilogía del Grisbi, marcada por su código de lealtad y su percepción del cambio generacional del hampa.",
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Código de honor entre delincuentes",
+          "descripcion": "Su lealtad a viejos compañeros y su idea del oficio chocan con el nuevo mundo criminal."
+        },
+        {
+          "categoria": "manias",
+          "tema": "Conductas, manías y rituales",
+          "etiqueta": "Habla argótica",
+          "descripcion": "Su particular forma de expresarse recoge el vocabulario del hampa parisina."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "simonin-johnny-le-hotu",
+      "nombre": "Jeannot («Johnny», «le Hotu»)",
+      "autor": "albert-simonin",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Joven acomodado que busca prosperar mediante negocios criminales",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "simonin-le-hotu",
+      "obras": [
+        "simonin-le-hotu",
+        "simonin-le-hotu-s-affranchit",
+        "simonin-hotu-soit-qui-mal-y-pense"
+      ],
+      "articulos": [],
+      "descripcion": "Joven de origen burgués que vive con su madrina en el distrito XVII de París y desea abrirse camino en el hampa. Su alianza con Paulo vertebra las tres entregas de la trilogía.",
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Aspecto físico y vestimenta",
+          "etiqueta": "Elegancia de buena familia",
+          "descripcion": "Viste con esmero y conserva modales de su entorno acomodado."
+        },
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Inglés y slang",
+          "descripcion": "Habla inglés y conoce expresiones populares de la lengua según la caracterización editorial."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "simonin-paulo",
+      "nombre": "Paul («Paulo», «Petit-Paul»)",
+      "autor": "albert-simonin",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Maleante de Saint-Ouen que vive de pequeños robos y estafas",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "simonin-le-hotu",
+      "obras": [
+        "simonin-le-hotu",
+        "simonin-le-hotu-s-affranchit",
+        "simonin-hotu-soit-qui-mal-y-pense"
+      ],
+      "articulos": [],
+      "descripcion": "Pequeño delincuente del extrarradio parisino que se asocia con Johnny. Sus orígenes, forma de hablar y temperamento contrastan con los de su compañero, y ambos protagonizan la crónica del París criminal.",
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Temperamento impulsivo",
+          "descripcion": "Tiende a responder con rapidez y agresividad a los conflictos."
+        },
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Conocimiento del hampa",
+          "descripcion": "A diferencia de Johnny, conoce de primera mano los ambientes delincuenciales de Saint-Ouen."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    }
+  ],
+  "series": [
+    {
+      "id": "simonin-max-le-menteur",
+      "nombre": "Max le Menteur · Trilogía del Grisbi",
+      "autor": "albert-simonin",
+      "descripcion": "Tres novelas originales: Touchez pas au grisbi ! (1953), Le Cave se rebiffe (1954) y Grisbi or not grisbi (1955). Esta última inspiró la adaptación cinematográfica Les Tontons flingueurs (1963); no es un título literario adicional."
+    },
+    {
+      "id": "simonin-le-hotu",
+      "nombre": "Le Hotu · Chronique de la vie d'un demi-sel",
+      "autor": "albert-simonin",
+      "descripcion": "Trilogía criminal ambientada en el París de entreguerras: Le Hotu (1968), Le Hotu s'affranchit (1969) y Hotu soit qui mal y pense (1971). Sus protagonistas son Johnny y Paulo; las ediciones integrales no se computan como nuevas novelas."
+    }
+  ],
+  "obras": [
+    {
+      "id": "simonin-touchez-pas-au-grisbi",
+      "titulo": "Touchez pas au grisbi !",
+      "original": "Touchez pas au grisbi !",
+      "anio": 1953,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-max-le-menteur",
+      "generos": [
+        "crook story",
+        "hardboiled"
+      ],
+      "sinopsis": "Max le Menteur, veterano del hampa parisino, quiere abandonar el negocio tras un importante robo, pero la codicia ajena y las traiciones amenazan a su compañero Riton y al botín."
+    },
+    {
+      "id": "simonin-le-cave-se-rebiffe",
+      "titulo": "Le Cave se rebiffe",
+      "original": "Le Cave se rebiffe",
+      "anio": 1954,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-max-le-menteur",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Max le Menteur reaparece en una intriga de falsificación de moneda y delincuentes veteranos que intentan aprovecharse de un grabador aparentemente ingenuo."
+    },
+    {
+      "id": "simonin-grisbi-or-not-grisbi",
+      "titulo": "Grisbi or not grisbi",
+      "original": "Grisbi or not grisbi",
+      "anio": 1955,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-max-le-menteur",
+      "generos": [
+        "crook story",
+        "hardboiled"
+      ],
+      "sinopsis": "El envejecido Max le Menteur vuelve a verse arrastrado a conflictos de sucesión, intereses rivales y violencia en un hampa que cambia. La película de 1963 Les Tontons flingueurs fue una adaptación libre de esta novela."
+    },
+    {
+      "id": "simonin-une-balle-dans-le-canon",
+      "titulo": "Une balle dans le canon",
+      "original": "Une balle dans le canon",
+      "anio": 1958,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Tony y Dick, antiguos combatientes de Indochina, emplean el dinero arrebatado a un traficante apodado el Maltais para comprar un cabaré de Pigalle. El regreso del antiguo dueño del dinero pone en peligro sus planes."
+    },
+    {
+      "id": "simonin-du-mouron-pour-les-petits-oiseaux",
+      "titulo": "Du mouron pour les petits oiseaux",
+      "original": "Du mouron pour les petits oiseaux",
+      "anio": 1960,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Relato coral ambientado en un inmueble parisino, entre pequeños conflictos vecinales y un trasfondo criminal; los diálogos y el argot tienen un papel central. Sinopsis completa pendiente de contrastar con el original."
+    },
+    {
+      "id": "simonin-le-hotu",
+      "titulo": "Le Hotu",
+      "original": "Le Hotu",
+      "anio": 1968,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-le-hotu",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "En el París de entreguerras, Johnny, hijo de familia acomodada apodado el Hotu, establece una alianza delictiva con Paulo, una pequeña figura de los bajos fondos de Saint-Ouen."
+    },
+    {
+      "id": "simonin-le-hotu-s-affranchit",
+      "titulo": "Le Hotu s'affranchit",
+      "original": "Le Hotu s'affranchit",
+      "anio": 1969,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-le-hotu",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "La segunda entrega de Chronique de la vie d'un demi-sel sigue las aventuras criminales de Johnny, conocido como el Hotu, y su compañero Paulo en el París de los años treinta."
+    },
+    {
+      "id": "simonin-hotu-soit-qui-mal-y-pense",
+      "titulo": "Hotu soit qui mal y pense",
+      "original": "Hotu soit qui mal y pense",
+      "anio": 1971,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "simonin-le-hotu",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Cierre de la trilogía de Johnny y Paulo: las transformaciones del hampa, sus economías clandestinas y la irrupción de nuevas formas de delincuencia sacuden el mundo de ambos."
+    },
+    {
+      "id": "simonin-l-elegant",
+      "titulo": "L'Élégant",
+      "original": "L'Élégant",
+      "anio": 1973,
+      "autor": "albert-simonin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "psychological thriller"
+      ],
+      "sinopsis": "Un delincuente vuelve a las calles tras pasar veinte años en prisión. Su reencuentro con el París transformado y con un mundo criminal que ya no entiende da forma al tono melancólico de la novela."
+    }
+  ]
+}
