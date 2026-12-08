@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-08-pierre-siniac-v1",
+  "version": "2026-12-08-jean-vautrin-v1",
   "descripcion": "MAESTROS DEL CRIMEN · índice con señas de identidad verificables, filtro por aficiones, particularidades y criterios de relevancia editorial. La ausencia de etiqueta no descarta un rasgo por documentar.",
   "fichas": {
     "chandler": "fichas/chandler.json",
@@ -62,7 +62,8 @@
     "manchette": "fichas/manchette.json",
     "auguste-le-breton": "fichas/auguste-le-breton.json",
     "albert-simonin": "fichas/albert-simonin.json",
-    "pierre-siniac": "fichas/pierre-siniac.json"
+    "pierre-siniac": "fichas/pierre-siniac.json",
+    "jean-vautrin": "fichas/jean-vautrin.json"
   },
   "autores": [
     {
@@ -3157,6 +3158,60 @@
         "siniac-bon-cauchemar-les-petits",
         "siniac-le-crime-du-dernier-metro",
         "siniac-la-course-du-hanneton-dans-une-ville-detruite-ou-la-corvee-de-soupe"
+      ]
+    },
+    {
+      "id": "jean-vautrin",
+      "nombre": "Jean Vautrin",
+      "nombreCompleto": "Jean Herman",
+      "nacimiento": "1933",
+      "fallecimiento": "2015",
+      "origen": "Francia",
+      "pais": "Francia",
+      "lugar": "Pagny-sur-Moselle, Meurthe-et-Moselle, Francia",
+      "fin": "Gradignan, Gironda, Francia",
+      "debutNegro": 1973,
+      "seudonimos": [],
+      "generos": [
+        "crime thriller",
+        "crook story",
+        "psychological thriller",
+        "rural noir",
+        "spy fiction",
+        "whodunit"
+      ],
+      "imagen": "",
+      "resumen": "Escritor, cineasta y guionista francés del néopolar. Autor de À bulletins rouges, Billy-ze-Kick, Bloody Mary, Canicule y Le Roi des ordures, y cocreador con Dan Franck del reportero fotógrafo Boro. Premio Goncourt de 1989 por Un grand pas vers le bon Dieu.",
+      "alcanceBibliografia": "Se registran 18 obras negrocriminales y de aventuras de espionaje: 10 independientes (À bulletins rouges, Billy-ze-Kick, Mister Love, Typhon-gazoline, Bloody Mary, Groom, Canicule, Le Roi des ordures, Un monsieur bien mis y L'Homme qui assassinait sa vie) y ocho novelas del ciclo Boro coescritas con Dan Franck entre 1987 y 2009. Un monsieur bien mis (1997) es un relato policíaco autónomo de extensión breve, incluido como novela corta y señalado expresamente. Boro, Est-Ouest (2022) es la novena entrega de la serie pero solo está acreditada a Dan Franck, por lo que NO se atribuye a Vautrin. Se excluyen colecciones de relatos (Patchwork, Baby boom, Courage, chacun...), libros gráficos, guiones, reportajes y novelas históricas no propiamente criminales (Un grand pas vers le bon Dieu, Le Cri du peuple, Quatre Soldats français), así como la fábula filosófica Symphonie Grabuge. Las reediciones y recopilaciones no generan títulos adicionales.",
+      "articulos": [],
+      "personajes": [
+        "vautrin-boro",
+        "vautrin-clovis-chapeau",
+        "vautrin-jimmy-cobb",
+        "vautrin-harry-whence"
+      ],
+      "series": [
+        "vautrin-boro"
+      ],
+      "obras": [
+        "vautrin-a-bulletins-rouges",
+        "vautrin-billy-ze-kick",
+        "vautrin-mister-love",
+        "vautrin-bloody-mary",
+        "vautrin-typhon-gazoline",
+        "vautrin-groom",
+        "vautrin-canicule",
+        "vautrin-la-dame-de-berlin",
+        "vautrin-le-temps-des-cerises",
+        "vautrin-les-noces-de-guernica",
+        "vautrin-mademoiselle-chat",
+        "vautrin-le-roi-des-ordures",
+        "vautrin-un-monsieur-bien-mis",
+        "vautrin-boro-s-en-va-t-en-guerre",
+        "vautrin-l-homme-qui-assassinait-sa-vie",
+        "vautrin-cher-boro",
+        "vautrin-la-fete-a-boro",
+        "vautrin-la-dame-de-jerusalem"
       ]
     }
   ],
@@ -11032,6 +11087,127 @@
       ],
       "nivelArchivo": "principal",
       "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "vautrin-boro",
+      "nombre": "Blèmia Borowicz («Boro»)",
+      "autor": "jean-vautrin",
+      "ocupacion": "Periodista",
+      "ocupacionDetalle": "Reportero gráfico húngaro exiliado en Francia, fotógrafo de conflictos históricos",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Héroe"
+      ],
+      "serie": "vautrin-boro",
+      "obras": [
+        "vautrin-la-dame-de-berlin",
+        "vautrin-le-temps-des-cerises",
+        "vautrin-les-noces-de-guernica",
+        "vautrin-mademoiselle-chat",
+        "vautrin-boro-s-en-va-t-en-guerre",
+        "vautrin-cher-boro",
+        "vautrin-la-fete-a-boro",
+        "vautrin-la-dame-de-jerusalem"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "aficiones",
+          "tema": "Fotografía",
+          "etiqueta": "Cámara Leica",
+          "descripcion": "Documenta conflictos y situaciones históricas utilizando su cámara Leica."
+        },
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Espíritu libertario",
+          "descripcion": "Su visión crítica de las injusticias orienta su actuación ante las convulsiones políticas de Europa."
+        },
+        {
+          "categoria": "rasgos",
+          "tema": "Vestimenta y objetos",
+          "etiqueta": "Bastón",
+          "descripcion": "El bastón forma parte de su imagen característica."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "vautrin-clovis-chapeau",
+      "nombre": "Clovis Chapeau",
+      "autor": "jean-vautrin",
+      "ocupacion": "Policía",
+      "ocupacionDetalle": "Inspector de policía y padre de Julie-Berthe",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Moralmente ambiguo"
+      ],
+      "serie": "",
+      "obras": [
+        "vautrin-billy-ze-kick"
+      ],
+      "articulos": [],
+      "senasIdentidad": [
+        {
+          "categoria": "aficiones",
+          "tema": "Relatos e imaginación",
+          "etiqueta": "Inventar historias",
+          "descripcion": "Inventa un héroe imaginario para su hija Julie-Berthe."
+        }
+      ],
+      "nivelArchivo": "principal",
+      "estadoSenas": "propuesta_documentada"
+    },
+    {
+      "id": "vautrin-jimmy-cobb",
+      "nombre": "Jimmy Cobb",
+      "autor": "jean-vautrin",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Fugitivo estadounidense perseguido por la gendarmería francesa",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "vautrin-canicule"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "vautrin-harry-whence",
+      "nombre": "Harry Whence",
+      "autor": "jean-vautrin",
+      "ocupacion": "Detective privado",
+      "ocupacionDetalle": "Investigador privado involucrado en el asesinato de Don Rafael Gutiérrez Moreno",
+      "sexo": "Masculino",
+      "roles": [
+        "Coprotagonista"
+      ],
+      "perfiles": [
+        "Héroe desencantado"
+      ],
+      "serie": "",
+      "obras": [
+        "vautrin-le-roi-des-ordures"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
     }
   ],
   "series": [
@@ -11514,6 +11690,12 @@
       "nombre": "Luj Inferman’ y La Cloducque",
       "autor": "pierre-siniac",
       "descripcion": "Serie de siete novelas publicadas entre 1971 y 1982, con dos protagonistas marginales de humor grotesco. Incluye Les 401 coups de Luj Inferman’, Les 5 milliards de Luj Inferman’, Luj Inferman’ dans la jungle des villes, Pas d’ortolans pour La Cloducque, Luj Inferman’ chez les poulets y Luj Inferman ou Macadam-Clodo. La centralidad de cada personaje varía según la entrega."
+    },
+    {
+      "id": "vautrin-boro",
+      "nombre": "Las aventuras de Boro, reportero fotógrafo",
+      "autor": "jean-vautrin",
+      "descripcion": "Ocho novelas coescritas por Jean Vautrin y Dan Franck entre 1987 y 2009, del ascenso del nazismo a la posguerra. La saga continuó con el noveno volumen Boro, Est-Ouest (2022), publicado después de la muerte de Vautrin y acreditado por la editorial exclusivamente a Dan Franck: no se cuenta como obra de Jean Vautrin."
     }
   ],
   "obras": [
@@ -24882,6 +25064,248 @@
       "generos": [
         "crime thriller"
       ]
+    },
+    {
+      "id": "vautrin-a-bulletins-rouges",
+      "titulo": "À bulletins rouges",
+      "original": "À bulletins rouges",
+      "anio": 1973,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "vautrin-billy-ze-kick",
+      "titulo": "Billy-ze-Kick",
+      "original": "Billy-ze-Kick",
+      "anio": 1974,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "vautrin-mister-love",
+      "titulo": "Mister Love",
+      "original": "Mister Love",
+      "anio": 1977,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "vautrin-bloody-mary",
+      "titulo": "Bloody Mary",
+      "original": "Bloody Mary",
+      "anio": 1979,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ]
+    },
+    {
+      "id": "vautrin-typhon-gazoline",
+      "titulo": "Typhon-gazoline",
+      "original": "Typhon-gazoline",
+      "anio": 1979,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "rural noir",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "vautrin-groom",
+      "titulo": "Groom : crime-journal d'un enfant du siècle",
+      "original": "Groom : crime-journal d'un enfant du siècle",
+      "anio": 1980,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "psychological thriller",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "vautrin-canicule",
+      "titulo": "Canicule",
+      "original": "Canicule",
+      "anio": 1982,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "vautrin-la-dame-de-berlin",
+      "titulo": "La Dame de Berlin",
+      "original": "La Dame de Berlin",
+      "anio": 1987,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "vautrin-boro",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ],
+      "coautor": "Dan Franck"
+    },
+    {
+      "id": "vautrin-le-temps-des-cerises",
+      "titulo": "Le Temps des cerises",
+      "original": "Le Temps des cerises",
+      "anio": 1990,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "vautrin-boro",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ],
+      "coautor": "Dan Franck"
+    },
+    {
+      "id": "vautrin-les-noces-de-guernica",
+      "titulo": "Les Noces de Guernica",
+      "original": "Les Noces de Guernica",
+      "anio": 1994,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "vautrin-boro",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ],
+      "coautor": "Dan Franck"
+    },
+    {
+      "id": "vautrin-mademoiselle-chat",
+      "titulo": "Mademoiselle Chat",
+      "original": "Mademoiselle Chat",
+      "anio": 1996,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "vautrin-boro",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ],
+      "coautor": "Dan Franck"
+    },
+    {
+      "id": "vautrin-le-roi-des-ordures",
+      "titulo": "Le Roi des ordures",
+      "original": "Le Roi des ordures",
+      "anio": 1997,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "whodunit"
+      ]
+    },
+    {
+      "id": "vautrin-un-monsieur-bien-mis",
+      "titulo": "Un monsieur bien mis",
+      "original": "Un monsieur bien mis",
+      "anio": 1997,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "whodunit",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "vautrin-boro-s-en-va-t-en-guerre",
+      "titulo": "Boro s'en va-t-en guerre",
+      "original": "Boro s'en va-t-en guerre",
+      "anio": 2000,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "vautrin-boro",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ],
+      "coautor": "Dan Franck"
+    },
+    {
+      "id": "vautrin-l-homme-qui-assassinait-sa-vie",
+      "titulo": "L'Homme qui assassinait sa vie",
+      "original": "L'Homme qui assassinait sa vie",
+      "anio": 2001,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "vautrin-cher-boro",
+      "titulo": "Cher Boro",
+      "original": "Cher Boro",
+      "anio": 2005,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "vautrin-boro",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ],
+      "coautor": "Dan Franck"
+    },
+    {
+      "id": "vautrin-la-fete-a-boro",
+      "titulo": "La Fête à Boro",
+      "original": "La Fête à Boro",
+      "anio": 2007,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "vautrin-boro",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ],
+      "coautor": "Dan Franck"
+    },
+    {
+      "id": "vautrin-la-dame-de-jerusalem",
+      "titulo": "La Dame de Jérusalem",
+      "original": "La Dame de Jérusalem",
+      "anio": 2009,
+      "autor": "jean-vautrin",
+      "seudonimo": "",
+      "serie": "vautrin-boro",
+      "generos": [
+        "spy fiction",
+        "crime thriller"
+      ],
+      "coautor": "Dan Franck"
     }
   ],
   "destacados": {
@@ -25182,12 +25606,17 @@
       "siniac-monsieur-cauchemar",
       "siniac-aime-le-maudit",
       "siniac-femmes-blafardes"
+    ],
+    "jean-vautrin": [
+      "vautrin-billy-ze-kick",
+      "vautrin-bloody-mary",
+      "vautrin-canicule"
     ]
   },
   "totales": {
-    "autores": 60,
-    "personajes": 242,
-    "series": 80,
-    "obras": 1061
+    "autores": 61,
+    "personajes": 246,
+    "series": 81,
+    "obras": 1079
   }
 }
