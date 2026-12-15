@@ -2,6 +2,43 @@
   "version": 1,
   "novelas": [
     {
+      "id": "1280-almas",
+      "title": "1.280 almas",
+      "author": "Jim Thompson",
+      "original": "Pop. 1280",
+      "year": "1964",
+      "synopsis": "Nick Corey, sheriff de una pequeña población del sur estadounidense, disimula su ambición bajo una apariencia de indolencia. Decidido a conservar el cargo, convierte la corrupción y la violencia en instrumentos de poder.",
+      "cover": "https://librosdelzorrorojo.com/wp-content/uploads/2013/04/Cover_1280Almas-WEB-411x600.jpg",
+      "review": "",
+      "buy": "https://librosdelzorrorojo.com/catalogo/1280-almas/",
+      "quien": [
+        "criminal"
+      ],
+      "que": [
+        "asesinato",
+        "corrupcion",
+        "manipulacion"
+      ],
+      "como": [
+        "criminal",
+        "psicologica"
+      ],
+      "porque": [
+        "codicia"
+      ],
+      "donde": [
+        "pueblo"
+      ],
+      "cuando": [
+        "mediados"
+      ],
+      "generos": [
+        "crook-story",
+        "psychological-thriller",
+        "rural-noir"
+      ]
+    },
+    {
       "id": "por-encima-de-mi-cadaver",
       "title": "Por encima de mi cadáver",
       "author": "Jeffrey Archer",
