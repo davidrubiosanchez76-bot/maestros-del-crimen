@@ -1,0 +1,701 @@
+{
+  "tipo": "expediente",
+  "autor": {
+    "id": "jose-giovanni",
+    "nombre": "José Giovanni",
+    "nombreCompleto": "Joseph Antoine Roger Damiani",
+    "nacimiento": "1923",
+    "fallecimiento": "2004",
+    "origen": "Francia",
+    "pais": "Francia",
+    "lugar": "París, Francia",
+    "fin": "Lausana, Suiza",
+    "debutNegro": 1957,
+    "seudonimos": [],
+    "generos": [
+      "crook story",
+      "crime thriller",
+      "hardboiled",
+      "psychological thriller",
+      "rural noir"
+    ],
+    "imagen": "",
+    "resumen": "Novelista, guionista y director francés de origen corso. Figura de la Série noire, convirtió la cárcel, la huida y la lealtad entre delincuentes en materia literaria. La evasión, Hasta el último aliento y A todo riesgo enlazan su obra con el gran polar francés.",
+    "alcanceBibliografia": "Se incluyen 19 novelas de filiación criminal o fronterizas con la aventura y el drama social. Las memorias Mes grandes gueules y el relato autobiográfico Il avait dans le cœur des jardins introuvables se citan como contexto, no como novelas negras. No se cuentan por separado los guiones, las adaptaciones ni las reediciones retituladas. Quedan fuera Le Musher y Le Pardon du Grand Nord, centradas en la aventura, y Les Gosses d’abord, de enfoque social. Se emplea el año de la primera edición comprobada, no el de la película ni el de la reedición.",
+    "articulos": [],
+    "personajes": [
+      "jose-giovanni-manu-borelli",
+      "jose-giovanni-roland",
+      "jose-giovanni-gu-minda",
+      "jose-giovanni-abel-davos",
+      "jose-giovanni-roberto-la-rocca",
+      "jose-giovanni-holin",
+      "jose-giovanni-fred-kramer",
+      "jose-giovanni-mathias-ruggini",
+      "jose-giovanni-adrien-esteguy",
+      "jose-giovanni-dede-la-chance"
+    ],
+    "series": [
+      "jose-giovanni-manu-roland"
+    ],
+    "obras": [
+      "jose-giovanni-le-trou",
+      "jose-giovanni-le-deuxieme-souffle",
+      "jose-giovanni-classe-tous-risques",
+      "jose-giovanni-l-excommunie",
+      "jose-giovanni-histoire-de-fou",
+      "jose-giovanni-les-aventuriers",
+      "jose-giovanni-le-haut-fer",
+      "jose-giovanni-ho",
+      "jose-giovanni-meurtre-au-sommet",
+      "jose-giovanni-les-ruffians",
+      "jose-giovanni-mon-ami-le-traitre",
+      "jose-giovanni-les-loups-entre-eux",
+      "jose-giovanni-un-vengeur-est-passe",
+      "jose-giovanni-le-tueur-du-dimanche",
+      "jose-giovanni-tu-boufferas-ta-cocarde",
+      "jose-giovanni-la-mort-du-poisson-rouge",
+      "jose-giovanni-le-prince-sans-etoile",
+      "jose-giovanni-les-chemins-fauves",
+      "jose-giovanni-comme-un-vol-de-vautours"
+    ],
+    "bio": [
+      "José Giovanni nació en París en 1923 como Joseph Antoine Roger Damiani y murió en Lausana en 2004. De familia corsa, conoció el mundo de la cárcel antes de publicar. Tras la guerra fue condenado a muerte por su implicación en un caso de extorsión y asesinato; la pena fue conmutada y salió de prisión en 1956. Su obra de ficción reelabora esa experiencia, no la sustituye como documento histórico.",
+      "Su primera novela fue Le Trou (1957), traducida como La evasión. La publicó Gallimard fuera de la Série noire; al año siguiente, Marcel Duhamel lo incorporó a la colección con Le Deuxième Souffle, Classe tous risques y L’Excommunié. Sus personajes tienen más dificultades para sobrevivir a sus antiguas lealtades que para formularlas.",
+      "Sus novelas y el cine se cruzan desde el principio. Jacques Becker llevó La evasión al cine en 1960; Claude Sautet rodó A todo riesgo ese mismo año, y Jean-Pierre Melville dirigió Hasta el último aliento en 1966. Después Giovanni dirigió, entre otras, La Scoumoune, a partir de L’Excommunié, y Le Gitan, a partir de Histoire de fou.",
+      "Su narrativa no se limita al gánster en fuga. Escribió intrigas en el mundo del alpinismo, ficciones sobre la Ocupación y novelas de investigación. En los noventa volvió al tema carcelario desde el lado de la custodia en La Mort du poisson rouge y situó Le Prince sans étoile en la Francia ocupada."
+    ],
+    "apunte": "La clave editorial es no confundir libros y películas: L’Excommunié se reeditó como La Scoumoune y Histoire de fou como Le Gitan; Les Grandes Gueules remite a Le Haut-fer. La página bibliográfica del autor recoge años distintos para varios títulos; para la primera edición se prefieren los registros editoriales, el catálogo de ejemplares y las ediciones de época: Le Trou (1957), los tres primeros títulos de la Série noire (1958), Histoire de fou (1959), Les Aventuriers (1960), Le Haut-fer (1962), Meurtre au sommet (1964) y Un vengeur est passé (1982; figura también como 1984 en la bibliografía del autor).",
+    "fuentesDocumentales": [
+      "https://catalogue.bnf.fr/ark:/12148/cb11905016f",
+      "https://jose-giovanni.fr/francais/livres/romancier.html",
+      "https://www.jose-giovanni.fr/francais/biographie.html",
+      "https://mediatheque.sainthilairederiez.fr/node/441946",
+      "https://www.cnc.fr/cinema/focus/jose-giovanni-en-quatre-scenarios_1149995",
+      "https://www.sansebastianfestival.com/2026/noticias/1/23172/es",
+      "https://www.fayard.fr/auteur/jose-giovanni/",
+      "https://www.mediatheque.ch/fr/giovanni-jose-687.html",
+      "https://www.le-rayon-populaire.com/node/543"
+    ]
+  },
+  "personajes": [
+    {
+      "id": "jose-giovanni-manu-borelli",
+      "nombre": "Manu Borelli",
+      "autor": "jose-giovanni",
+      "ocupacion": "Recluso / aventurero",
+      "ocupacionDetalle": "Recluso / aventurero",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [],
+      "serie": "jose-giovanni-manu-roland",
+      "obras": [
+        "jose-giovanni-le-trou",
+        "jose-giovanni-les-aventuriers"
+      ],
+      "articulos": [],
+      "descripcion": "La figura con la que Giovanni se identificó en el relato de su fuga. Reaparece como aventurero, ligado a Roland, entre Córcega y Bretaña.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/aventuriers/resume.html",
+        "https://jose-giovanni.fr/francais/films/trou/memoires.html"
+      ]
+    },
+    {
+      "id": "jose-giovanni-roland",
+      "nombre": "Roland",
+      "autor": "jose-giovanni",
+      "ocupacion": "Recluso / aventurero",
+      "ocupacionDetalle": "Recluso / aventurero",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [],
+      "serie": "jose-giovanni-manu-roland",
+      "obras": [
+        "jose-giovanni-le-trou",
+        "jose-giovanni-les-aventuriers"
+      ],
+      "articulos": [],
+      "descripcion": "Compañero de Manu en la tentativa de fuga. Más adelante se instala en Bretaña y su amistad con Manu enlaza los dos libros.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://www.editionslesdeuxsoeurs.fr/les-aventuriers/"
+      ]
+    },
+    {
+      "id": "jose-giovanni-gu-minda",
+      "nombre": "Gustave «Gu» Minda",
+      "autor": "jose-giovanni",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Delincuente",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-le-deuxieme-souffle"
+      ],
+      "articulos": [],
+      "descripcion": "Veterano del hampa. Se aferra al código de lealtad con el que ha vivido, aun cuando el mundo al que regresa ya no lo comparte.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://polartnoir.fr/livres/jose-giovanni-le-deuxieme-souffle"
+      ]
+    },
+    {
+      "id": "jose-giovanni-abel-davos",
+      "nombre": "Abel Davos",
+      "autor": "jose-giovanni",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Delincuente",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-classe-tous-risques"
+      ],
+      "articulos": [],
+      "descripcion": "Criminal en fuga y padre de dos hijos. El abandono de sus antiguos socios pone en entredicho la solidaridad que esperaba del hampa.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://www.polartnoir.fr/livres/jose-giovanni-classe-tous-risques"
+      ]
+    },
+    {
+      "id": "jose-giovanni-roberto-la-rocca",
+      "nombre": "Roberto La Rocca",
+      "autor": "jose-giovanni",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Delincuente",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-l-excommunie"
+      ],
+      "articulos": [],
+      "descripcion": "Figura del hampa de otra generación. Su reputación y su manera de ejercer la autoridad ya no bastan cuando cambian las reglas de su mundo.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/excommunie/resume.html"
+      ]
+    },
+    {
+      "id": "jose-giovanni-holin",
+      "nombre": "Holin («Ho»)",
+      "autor": "jose-giovanni",
+      "ocupacion": "Conductor",
+      "ocupacionDetalle": "Conductor",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-ho"
+      ],
+      "articulos": [],
+      "descripcion": "Antiguo piloto de carreras que termina al volante para una banda. El apodo nace de su apellido y acaba identificando a su personaje en el hampa.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/ho/resume.html"
+      ]
+    },
+    {
+      "id": "jose-giovanni-fred-kramer",
+      "nombre": "Fred Kramer",
+      "autor": "jose-giovanni",
+      "ocupacion": "Policía",
+      "ocupacionDetalle": "Policía",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-le-tueur-du-dimanche"
+      ],
+      "articulos": [],
+      "descripcion": "Investigador encargado de la serie de asesinatos que sobresalta a Ginebra.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/tueur/resume.html"
+      ]
+    },
+    {
+      "id": "jose-giovanni-mathias-ruggini",
+      "nombre": "Mathias Ruggini",
+      "autor": "jose-giovanni",
+      "ocupacion": "Policía",
+      "ocupacionDetalle": "Policía",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-tu-boufferas-ta-cocarde"
+      ],
+      "articulos": [],
+      "descripcion": "Comisario próximo a terminar su carrera, obligado a investigar los asesinatos que golpean a su propia brigada.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/cocarde/resume.html"
+      ]
+    },
+    {
+      "id": "jose-giovanni-adrien-esteguy",
+      "nombre": "Adrien Estéguy («el Vasco»)",
+      "autor": "jose-giovanni",
+      "ocupacion": "Director de prisión",
+      "ocupacionDetalle": "Director de prisión",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-la-mort-du-poisson-rouge"
+      ],
+      "articulos": [],
+      "descripcion": "Dirige una prisión de alta seguridad en Estrasburgo y debe proteger al arrepentido conocido como Petite Chaussure.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/poisson/resume.html"
+      ]
+    },
+    {
+      "id": "jose-giovanni-dede-la-chance",
+      "nombre": "Andreï Agbar («Dédé la Chance»)",
+      "autor": "jose-giovanni",
+      "ocupacion": "Ladrón",
+      "ocupacionDetalle": "Ladrón",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-le-prince-sans-etoile"
+      ],
+      "articulos": [],
+      "descripcion": "Ladrón de origen armenio acogido por una familia judía. Su manera de entender la independencia lo enfrenta al hampa de la Francia ocupada.",
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/prince/resume.html"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "id": "jose-giovanni-manu-roland",
+      "nombre": "Manu y Roland",
+      "autor": "jose-giovanni",
+      "descripcion": "Ciclo de dos novelas por continuidad de personajes, no una colección editorial: La evasión (1957) y Les Aventuriers (1960). El segundo libro recupera a los dos hombres de la novela carcelaria y los lleva al terreno de la aventura criminal."
+    }
+  ],
+  "obras": [
+    {
+      "id": "jose-giovanni-le-trou",
+      "titulo": "La evasión",
+      "original": "Le Trou",
+      "anio": 1957,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "jose-giovanni-manu-roland",
+      "generos": [
+        "crime thriller",
+        "psychological thriller"
+      ],
+      "sinopsis": "Cinco presos de La Santé comparten una celda y deciden fugarse. La convivencia bajo encierro, la confianza y el miedo a la delación sostienen el relato, inspirado en la experiencia del autor.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/trou/resume.html",
+        "https://mediatheque.sainthilairederiez.fr/node/441946",
+        "https://www.casadellibro.com/libro-la-evasion/9788446037446/2112647"
+      ]
+    },
+    {
+      "id": "jose-giovanni-le-deuxieme-souffle",
+      "titulo": "Hasta el último aliento",
+      "original": "Le Deuxième Souffle",
+      "anio": 1958,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller",
+        "hardboiled"
+      ],
+      "sinopsis": "El veterano delincuente Gu Minda vuelve a un hampa que ya no funciona según las reglas que él conocía. Entre la presión policial y el temor a que lo consideren un delator, su idea de la lealtad se vuelve una condena.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/souffle/resume.html",
+        "https://www.akal.com/libro/hasta-el-ultimo-aliento_34999/",
+        "https://www.sansebastianfestival.com/2026/noticias/1/23134/es"
+      ]
+    },
+    {
+      "id": "jose-giovanni-classe-tous-risques",
+      "titulo": "A todo riesgo",
+      "original": "Classe tous risques",
+      "anio": 1958,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller",
+        "hardboiled"
+      ],
+      "sinopsis": "Abel Davos, fugitivo y padre de dos hijos, comprueba que sus viejos socios prefieren proteger la vida que han construido antes que ayudarlo. La novela mira el crimen desde el desgaste de la huida, no desde el ascenso del gánster.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/classe/resume.html",
+        "https://www.akal.com/libro/a-todo-riesgo_34917/",
+        "https://mediatheque.sainthilairederiez.fr/node/441946"
+      ]
+    },
+    {
+      "id": "jose-giovanni-l-excommunie",
+      "titulo": "L’Excommunié",
+      "original": "L’Excommunié",
+      "anio": 1958,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "La trayectoria de Roberto La Rocca recorre varias décadas del hampa. Su reputación le sirve para imponerse, pero no para entender a la generación que terminará por desplazarlo.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/excommunie/resume.html",
+        "https://mediatheque.sainthilairederiez.fr/node/441946",
+        "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Serie-Noire/(offset)/30/(filtre)/auteur/(lettre)/G"
+      ],
+      "otrosTitulos": [
+        "La Scoumoune"
+      ]
+    },
+    {
+      "id": "jose-giovanni-histoire-de-fou",
+      "titulo": "Histoire de fou",
+      "original": "Histoire de fou",
+      "anio": 1959,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "La crisis conyugal de Yan acaba en tragedia. Mientras busca dónde esconderse, su huida se cruza una y otra vez con la de otro delincuente al que todos conocen como «Le Fou».",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/fou/resume.html",
+        "https://www.abebooks.com/HISTOIRE-FOU-COLLECTION-SERIE-NOIRE-475/4551060998/bd"
+      ],
+      "otrosTitulos": [
+        "Le Gitan"
+      ]
+    },
+    {
+      "id": "jose-giovanni-les-aventuriers",
+      "titulo": "Les Aventuriers",
+      "original": "Les Aventuriers",
+      "anio": 1960,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "jose-giovanni-manu-roland",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ],
+      "sinopsis": "Manu y Roland vuelven de sus aventuras con un tesoro, pero sin Laurent. Entre Bretaña y Córcega, Manu se implica en la suerte de una mujer retenida contra su voluntad.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/aventuriers/resume.html",
+        "https://www.editionslesdeuxsoeurs.fr/les-aventuriers/",
+        "https://www.chasse-aux-livres.fr/prix/207022838X/les-aventuriers-jose-giovanni-9782070228386"
+      ]
+    },
+    {
+      "id": "jose-giovanni-le-haut-fer",
+      "titulo": "Le Haut-fer",
+      "original": "Le Haut-fer",
+      "anio": 1962,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "rural noir",
+        "crime thriller"
+      ],
+      "sinopsis": "Hector Valentin vuelve de Canadá para hacerse cargo de un aserradero aislado y contrata a presos en libertad condicional. Un relato fronterizo entre el drama social, la aventura y el noir rural.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/hautfer/resume.html",
+        "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/1033044/jose-giovanni-le-haut-fer?_lg=fr-FR"
+      ],
+      "otrosTitulos": [
+        "Les Grandes Gueules"
+      ]
+    },
+    {
+      "id": "jose-giovanni-ho",
+      "titulo": "Ho !",
+      "original": "Ho !",
+      "anio": 1964,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "psychological thriller"
+      ],
+      "sinopsis": "Holin pasa de las carreras de coches a conducir para una banda. El apodo «Ho» acaba convirtiéndose en una identidad de la que le resulta difícil salir.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/ho/resume.html",
+        "https://www.polartnoir.fr/livres/jose-giovanni-ho"
+      ]
+    },
+    {
+      "id": "jose-giovanni-meurtre-au-sommet",
+      "titulo": "Meurtre au sommet",
+      "original": "Meurtre au sommet",
+      "anio": 1964,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "Un investigador de seguros debe aclarar una muerte en los Alpes. La novela mezcla la investigación criminal con el ambiente del alpinismo francés de los sesenta.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/meurtre/resume.html",
+        "https://le-rayon-populaire.com/node/19668"
+      ]
+    },
+    {
+      "id": "jose-giovanni-les-ruffians",
+      "titulo": "Les Ruffians",
+      "original": "Les Ruffians",
+      "anio": 1969,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "La llegada de un solitario llamado Stan rompe el equilibrio en un grupo de aventureros sin demasiados escrúpulos. No se debe confundir el título plural del libro con Le Ruffian, la adaptación de Giovanni.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/ruffian/resume.html",
+        "https://www.abebooks.com/book-search/title/ruffians-1247/author/giovanni/"
+      ]
+    },
+    {
+      "id": "jose-giovanni-mon-ami-le-traitre",
+      "titulo": "Mon ami le traître",
+      "original": "Mon ami le traître",
+      "anio": 1977,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "Georges ha colaborado con la policía alemana durante la Ocupación. Después de la Liberación ofrece información a los servicios franceses; el vínculo con el comandante Adrien pone a prueba la posibilidad de reparar su pasado.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/traitre/resume.html",
+        "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Hors-serie-Litterature/(offset)/190/(tri)/auteur"
+      ]
+    },
+    {
+      "id": "jose-giovanni-les-loups-entre-eux",
+      "titulo": "Les Loups entre eux",
+      "original": "Les Loups entre eux",
+      "anio": 1982,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "Nueve hombres aceptan una misión peligrosa. Cada uno tiene sus propios motivos y ninguno puede dar por hecha la lealtad de los demás. Novela escrita con Jean Schmitt.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/loups/resume.html",
+        "https://edition-originale.com/fr/oeuvres/litterature-1/editions-originales-16/giovanni-les-loups-entre-eux-1982-81449"
+      ],
+      "coautoria": [
+        "Jean Schmitt"
+      ]
+    },
+    {
+      "id": "jose-giovanni-un-vengeur-est-passe",
+      "titulo": "Un vengeur est passé",
+      "original": "Un vengeur est passé",
+      "anio": 1982,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ],
+      "sinopsis": "Un hombre del que apenas se conoce el nombre atraviesa fronteras siguiendo una deuda de sangre. El itinerario de venganza hace del pasado una presencia constante en la novela.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/vengeur/resume.html",
+        "https://www.le-rayon-populaire.com/node/543",
+        "https://static.livre-rare-book.com/23112048/20131202_CATALOGUEDECEMBRE2013.pdf#page=24"
+      ]
+    },
+    {
+      "id": "jose-giovanni-le-tueur-du-dimanche",
+      "titulo": "Le Tueur du dimanche",
+      "original": "Le Tueur du dimanche",
+      "anio": 1985,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "police procedural"
+      ],
+      "sinopsis": "Una sucesión de crímenes altera la rutina de Ginebra. Fred Kramer investiga lo que une a las víctimas y trata de impedir que la serie continúe.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/tueur/resume.html",
+        "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Serie-Noire/Le-tueur-du-dimanche"
+      ]
+    },
+    {
+      "id": "jose-giovanni-tu-boufferas-ta-cocarde",
+      "titulo": "Trágate tu placa",
+      "original": "Tu boufferas ta cocarde",
+      "anio": 1987,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "police procedural"
+      ],
+      "sinopsis": "El comisario Mathias Ruggini, que esperaba un final de carrera tranquilo, tiene que reaccionar cuando alguien empieza a asesinar a los miembros de su propia brigada.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/cocarde/resume.html",
+        "https://buscador.adabi.org.mx/vufind/Record/998042"
+      ]
+    },
+    {
+      "id": "jose-giovanni-la-mort-du-poisson-rouge",
+      "titulo": "La Mort du poisson rouge",
+      "original": "La Mort du poisson rouge",
+      "anio": 1996,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ],
+      "sinopsis": "Adrien Estéguy dirige una cárcel de máxima seguridad en Estrasburgo. La llegada de un mafioso arrepentido convierte la custodia del preso en un pulso con la organización que quiere silenciarlo.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/poisson/resume.html"
+      ]
+    },
+    {
+      "id": "jose-giovanni-le-prince-sans-etoile",
+      "titulo": "Le Prince sans étoile",
+      "original": "Le Prince sans étoile",
+      "anio": 1998,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "En la Francia ocupada, Andréi Agbar, conocido como Dédé la Chance, vive de robar a los enriquecidos por la guerra y rechaza someterse a las bandas que prosperan en ese entorno.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/prince/resume.html"
+      ]
+    },
+    {
+      "id": "jose-giovanni-les-chemins-fauves",
+      "titulo": "Les Chemins fauves",
+      "original": "Les Chemins fauves",
+      "anio": 1999,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ],
+      "sinopsis": "Taraf y Melissa se mueven entre hoteles y cruceros, donde estafan a clientes adinerados. Al cruzarse con una banda de fugitivos, su juego deja de ser inofensivo.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/fauves/resume.html"
+      ]
+    },
+    {
+      "id": "jose-giovanni-comme-un-vol-de-vautours",
+      "titulo": "Comme un vol de vautours",
+      "original": "Comme un vol de vautours",
+      "anio": 2003,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ],
+      "sinopsis": "Tres vengadores se enfrentan al mundo del hampa, mientras el sueño de una familia romaní de los Cárpatos apunta a una hacienda argentina. Giovanni vuelve a unir la aventura con la novela criminal.",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/vautours/resume.html",
+        "https://www.fayard.fr/livre/comme-un-vol-de-vautours-9782213616049/"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-08-adg-v1",
+  "version": "2026-12-15-jose-giovanni-v1",
   "descripcion": "MAESTROS DEL CRIMEN · índice con señas de identidad verificables, filtro por aficiones, particularidades y criterios de relevancia editorial. La ausencia de etiqueta no descarta un rasgo por documentar.",
   "fichas": {
     "chandler": "fichas/chandler.json",
@@ -64,7 +64,8 @@
     "albert-simonin": "fichas/albert-simonin.json",
     "pierre-siniac": "fichas/pierre-siniac.json",
     "jean-vautrin": "fichas/jean-vautrin.json",
-    "adg": "fichas/adg.json"
+    "adg": "fichas/adg.json",
+    "jose-giovanni": "fichas/jose-giovanni.json"
   },
   "autores": [
     {
@@ -3269,6 +3270,66 @@
         "adg-cest-le-bagne",
         "adg-kangouroad-movie",
         "adg-jai-deja-donne"
+      ]
+    },
+    {
+      "id": "jose-giovanni",
+      "nombre": "José Giovanni",
+      "nombreCompleto": "Joseph Antoine Roger Damiani",
+      "nacimiento": "1923",
+      "fallecimiento": "2004",
+      "origen": "Francia",
+      "pais": "Francia",
+      "lugar": "París, Francia",
+      "fin": "Lausana, Suiza",
+      "debutNegro": 1957,
+      "seudonimos": [],
+      "generos": [
+        "crook story",
+        "crime thriller",
+        "hardboiled",
+        "psychological thriller",
+        "rural noir"
+      ],
+      "imagen": "",
+      "resumen": "Novelista, guionista y director francés de origen corso. Figura de la Série noire, convirtió la cárcel, la huida y la lealtad entre delincuentes en materia literaria. La evasión, Hasta el último aliento y A todo riesgo enlazan su obra con el gran polar francés.",
+      "alcanceBibliografia": "Se incluyen 19 novelas de filiación criminal o fronterizas con la aventura y el drama social. Las memorias Mes grandes gueules y el relato autobiográfico Il avait dans le cœur des jardins introuvables se citan como contexto, no como novelas negras. No se cuentan por separado los guiones, las adaptaciones ni las reediciones retituladas. Quedan fuera Le Musher y Le Pardon du Grand Nord, centradas en la aventura, y Les Gosses d’abord, de enfoque social. Se emplea el año de la primera edición comprobada, no el de la película ni el de la reedición.",
+      "articulos": [],
+      "personajes": [
+        "jose-giovanni-manu-borelli",
+        "jose-giovanni-roland",
+        "jose-giovanni-gu-minda",
+        "jose-giovanni-abel-davos",
+        "jose-giovanni-roberto-la-rocca",
+        "jose-giovanni-holin",
+        "jose-giovanni-fred-kramer",
+        "jose-giovanni-mathias-ruggini",
+        "jose-giovanni-adrien-esteguy",
+        "jose-giovanni-dede-la-chance"
+      ],
+      "series": [
+        "jose-giovanni-manu-roland"
+      ],
+      "obras": [
+        "jose-giovanni-le-trou",
+        "jose-giovanni-le-deuxieme-souffle",
+        "jose-giovanni-classe-tous-risques",
+        "jose-giovanni-l-excommunie",
+        "jose-giovanni-histoire-de-fou",
+        "jose-giovanni-les-aventuriers",
+        "jose-giovanni-le-haut-fer",
+        "jose-giovanni-ho",
+        "jose-giovanni-meurtre-au-sommet",
+        "jose-giovanni-les-ruffians",
+        "jose-giovanni-mon-ami-le-traitre",
+        "jose-giovanni-les-loups-entre-eux",
+        "jose-giovanni-un-vengeur-est-passe",
+        "jose-giovanni-le-tueur-du-dimanche",
+        "jose-giovanni-tu-boufferas-ta-cocarde",
+        "jose-giovanni-la-mort-du-poisson-rouge",
+        "jose-giovanni-le-prince-sans-etoile",
+        "jose-giovanni-les-chemins-fauves",
+        "jose-giovanni-comme-un-vol-de-vautours"
       ]
     }
   ],
@@ -11335,6 +11396,218 @@
       "senasIdentidad": [],
       "nivelArchivo": "principal",
       "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "jose-giovanni-manu-borelli",
+      "nombre": "Manu Borelli",
+      "autor": "jose-giovanni",
+      "ocupacion": "Recluso / aventurero",
+      "ocupacionDetalle": "Recluso / aventurero",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [],
+      "serie": "jose-giovanni-manu-roland",
+      "obras": [
+        "jose-giovanni-le-trou",
+        "jose-giovanni-les-aventuriers"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "jose-giovanni-roland",
+      "nombre": "Roland",
+      "autor": "jose-giovanni",
+      "ocupacion": "Recluso / aventurero",
+      "ocupacionDetalle": "Recluso / aventurero",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [],
+      "serie": "jose-giovanni-manu-roland",
+      "obras": [
+        "jose-giovanni-le-trou",
+        "jose-giovanni-les-aventuriers"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "jose-giovanni-gu-minda",
+      "nombre": "Gustave «Gu» Minda",
+      "autor": "jose-giovanni",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Delincuente",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-le-deuxieme-souffle"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "jose-giovanni-abel-davos",
+      "nombre": "Abel Davos",
+      "autor": "jose-giovanni",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Delincuente",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-classe-tous-risques"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "jose-giovanni-roberto-la-rocca",
+      "nombre": "Roberto La Rocca",
+      "autor": "jose-giovanni",
+      "ocupacion": "Delincuente",
+      "ocupacionDetalle": "Delincuente",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-l-excommunie"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "jose-giovanni-holin",
+      "nombre": "Holin («Ho»)",
+      "autor": "jose-giovanni",
+      "ocupacion": "Conductor",
+      "ocupacionDetalle": "Conductor",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-ho"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "jose-giovanni-fred-kramer",
+      "nombre": "Fred Kramer",
+      "autor": "jose-giovanni",
+      "ocupacion": "Policía",
+      "ocupacionDetalle": "Policía",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-le-tueur-du-dimanche"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "jose-giovanni-mathias-ruggini",
+      "nombre": "Mathias Ruggini",
+      "autor": "jose-giovanni",
+      "ocupacion": "Policía",
+      "ocupacionDetalle": "Policía",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-tu-boufferas-ta-cocarde"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "jose-giovanni-adrien-esteguy",
+      "nombre": "Adrien Estéguy («el Vasco»)",
+      "autor": "jose-giovanni",
+      "ocupacion": "Director de prisión",
+      "ocupacionDetalle": "Director de prisión",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-la-mort-du-poisson-rouge"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
+    },
+    {
+      "id": "jose-giovanni-dede-la-chance",
+      "nombre": "Andreï Agbar («Dédé la Chance»)",
+      "autor": "jose-giovanni",
+      "ocupacion": "Ladrón",
+      "ocupacionDetalle": "Ladrón",
+      "sexo": "Masculino",
+      "roles": [
+        "Protagonista"
+      ],
+      "perfiles": [
+        "Antihéroe"
+      ],
+      "serie": "",
+      "obras": [
+        "jose-giovanni-le-prince-sans-etoile"
+      ],
+      "articulos": [],
+      "senasIdentidad": [],
+      "nivelArchivo": "principal",
+      "estadoSenas": "pendiente_de_documentar"
     }
   ],
   "series": [
@@ -11829,6 +12102,12 @@
       "nombre": "Sergueï «Machin» Djerbitskine",
       "autor": "adg",
       "descripcion": "Nueve novelas con el periodista Machin desde Le Grand Môme (1977) hasta J'ai déjà donné… (2007, póstuma). Incluye Juste un rigolo, Pour venger pépère, Balles nègres, On n'est pas des chiens, Joujoux sur le Caillou, Les Billets nickelés y C'est le bagne !. Pascal Delcroix es otro protagonista recurrente, pero no se crea una segunda serie superpuesta."
+    },
+    {
+      "id": "jose-giovanni-manu-roland",
+      "nombre": "Manu y Roland",
+      "autor": "jose-giovanni",
+      "descripcion": "Ciclo de dos novelas por continuidad de personajes, no una colección editorial: La evasión (1957) y Les Aventuriers (1960). El segundo libro recupera a los dos hombres de la novela carcelaria y los lleva al terreno de la aventura criminal."
     }
   ],
   "obras": [
@@ -25693,6 +25972,251 @@
         "crime thriller",
         "psychological thriller"
       ]
+    },
+    {
+      "id": "jose-giovanni-le-trou",
+      "titulo": "La evasión",
+      "original": "Le Trou",
+      "anio": 1957,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "jose-giovanni-manu-roland",
+      "generos": [
+        "crime thriller",
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-le-deuxieme-souffle",
+      "titulo": "Hasta el último aliento",
+      "original": "Le Deuxième Souffle",
+      "anio": 1958,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller",
+        "hardboiled"
+      ]
+    },
+    {
+      "id": "jose-giovanni-classe-tous-risques",
+      "titulo": "A todo riesgo",
+      "original": "Classe tous risques",
+      "anio": 1958,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller",
+        "hardboiled"
+      ]
+    },
+    {
+      "id": "jose-giovanni-l-excommunie",
+      "titulo": "L’Excommunié",
+      "original": "L’Excommunié",
+      "anio": 1958,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-histoire-de-fou",
+      "titulo": "Histoire de fou",
+      "original": "Histoire de fou",
+      "anio": 1959,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-les-aventuriers",
+      "titulo": "Les Aventuriers",
+      "original": "Les Aventuriers",
+      "anio": 1960,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "jose-giovanni-manu-roland",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ]
+    },
+    {
+      "id": "jose-giovanni-le-haut-fer",
+      "titulo": "Le Haut-fer",
+      "original": "Le Haut-fer",
+      "anio": 1962,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "rural noir",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-ho",
+      "titulo": "Ho !",
+      "original": "Ho !",
+      "anio": 1964,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "psychological thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-meurtre-au-sommet",
+      "titulo": "Meurtre au sommet",
+      "original": "Meurtre au sommet",
+      "anio": 1964,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-les-ruffians",
+      "titulo": "Les Ruffians",
+      "original": "Les Ruffians",
+      "anio": 1969,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-mon-ami-le-traitre",
+      "titulo": "Mon ami le traître",
+      "original": "Mon ami le traître",
+      "anio": 1977,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-les-loups-entre-eux",
+      "titulo": "Les Loups entre eux",
+      "original": "Les Loups entre eux",
+      "anio": 1982,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-un-vengeur-est-passe",
+      "titulo": "Un vengeur est passé",
+      "original": "Un vengeur est passé",
+      "anio": 1982,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ]
+    },
+    {
+      "id": "jose-giovanni-le-tueur-du-dimanche",
+      "titulo": "Le Tueur du dimanche",
+      "original": "Le Tueur du dimanche",
+      "anio": 1985,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "police procedural"
+      ]
+    },
+    {
+      "id": "jose-giovanni-tu-boufferas-ta-cocarde",
+      "titulo": "Trágate tu placa",
+      "original": "Tu boufferas ta cocarde",
+      "anio": 1987,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "police procedural"
+      ]
+    },
+    {
+      "id": "jose-giovanni-la-mort-du-poisson-rouge",
+      "titulo": "La Mort du poisson rouge",
+      "original": "La Mort du poisson rouge",
+      "anio": 1996,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-le-prince-sans-etoile",
+      "titulo": "Le Prince sans étoile",
+      "original": "Le Prince sans étoile",
+      "anio": 1998,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-les-chemins-fauves",
+      "titulo": "Les Chemins fauves",
+      "original": "Les Chemins fauves",
+      "anio": 1999,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crook story",
+        "crime thriller"
+      ]
+    },
+    {
+      "id": "jose-giovanni-comme-un-vol-de-vautours",
+      "titulo": "Comme un vol de vautours",
+      "original": "Comme un vol de vautours",
+      "anio": 2003,
+      "autor": "jose-giovanni",
+      "seudonimo": "",
+      "serie": "",
+      "generos": [
+        "crime thriller",
+        "crook story"
+      ]
     }
   ],
   "destacados": {
@@ -26003,12 +26527,17 @@
       "adg-la-nuit-des-grands-chiens-malades",
       "adg-pour-venger-pepere",
       "adg-la-divine-surprise"
+    ],
+    "jose-giovanni": [
+      "jose-giovanni-le-trou",
+      "jose-giovanni-le-deuxieme-souffle",
+      "jose-giovanni-classe-tous-risques"
     ]
   },
   "totales": {
-    "autores": 62,
-    "personajes": 248,
-    "series": 82,
-    "obras": 1099
+    "autores": 63,
+    "personajes": 258,
+    "series": 83,
+    "obras": 1118
   }
 }
