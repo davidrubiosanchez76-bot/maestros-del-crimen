@@ -2,6 +2,41 @@
   "version": 1,
   "novelas": [
     {
+      "id": "en-un-lugar-solitario",
+      "title": "En un lugar solitario",
+      "author": "Dorothy B. Hughes",
+      "original": "In a Lonely Place",
+      "year": "1947",
+      "synopsis": "Dix Steele, expiloto militar, vive con resentimiento y sin rumbo en Los Ángeles. El reencuentro con un antiguo compañero de armas, ahora policía y encargado de investigar una serie de asesinatos de mujeres, lo acerca a la investigación. Hughes explora la misoginia, el aislamiento y las mentiras de una mirada masculina profundamente perturbada.",
+      "cover": "https://gatopardoediciones.es/wp-content/uploads/2019/07/55CobEnUnLugarSolitario-1-645x1024.jpg",
+      "review": "",
+      "buy": "https://www.marcialpons.es/libros/en-un-lugar-solitario/9788417109745/",
+      "quien": [
+        "criminal"
+      ],
+      "que": [
+        "asesinato",
+        "manipulacion"
+      ],
+      "como": [
+        "criminal",
+        "psicologica"
+      ],
+      "porque": [
+        "psicologico"
+      ],
+      "donde": [
+        "urbano"
+      ],
+      "cuando": [
+        "mediados"
+      ],
+      "generos": [
+        "crook-story",
+        "psychological-thriller"
+      ]
+    },
+    {
       "id": "1280-almas",
       "title": "1.280 almas",
       "author": "Jim Thompson",
