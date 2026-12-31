@@ -20,27 +20,18 @@
     ],
     "imagen": "https://www.loa.org/wp-content/uploads/2023/08/goodis_david_WD-1.jpg",
     "resumen": "Novelista y guionista estadounidense, maestro del noir de los perdedores. Narró la caída, la culpa y la supervivencia de personajes atrapados en los bajos fondos de Filadelfia. Entre sus novelas más representativas figuran Senda tenebrosa, Rateros, La luna en el arroyo y Disparad al pianista.",
-    "alcanceBibliografia": "Se incluyen 17 novelas publicadas entre 1946 y 1967, criminales o de estética noir, incluida The Blonde on the Street Corner por su enfoque social y fatalista. Su primera novela, Retreat from Oblivion (1939), es un drama ajeno al núcleo criminal y se cita en la biografía. No se contabilizan relatos, guiones, recopilaciones ni reediciones con títulos alternativos. Se emplean las fechas de publicación originales y títulos españoles atestiguados; cuando no se ha localizado edición castellana se conserva el inglés. Se distinguen las variantes de título de las obras independientes.",
     "articulos": [],
     "personajes": [
       "david-goodis-vincent-parry",
       "david-goodis-clara-ervin",
-      "david-goodis-george-ervin",
       "david-goodis-jim-vanning",
-      "david-goodis-paul-ballard",
       "david-goodis-jim-cassidy",
-      "david-goodis-alvin-darby",
       "david-goodis-nat-harbin",
       "david-goodis-william-kerrigan",
       "david-goodis-al-hart",
-      "david-goodis-ralph-creel",
       "david-goodis-eugene-lindell",
-      "david-goodis-james-bevan",
-      "david-goodis-cora-bevan",
       "david-goodis-eddie-lynn",
-      "david-goodis-blazer",
-      "david-goodis-corey-bradford",
-      "david-goodis-calvin-jander"
+      "david-goodis-corey-bradford"
     ],
     "series": [],
     "obras": [
@@ -68,7 +59,7 @@
       "Su ficción se distingue por los escenarios portuarios, bares modestos, calles degradadas y personajes que han perdido casi todo. Más que investigar el delito desde fuera, Goodis examina el fracaso, la culpa, el deseo de escapar y las obligaciones morales de hombres y mujeres vulnerables.",
       "El cine francés contribuyó decisivamente a su prestigio internacional: François Truffaut adaptó Down There en Tirez sur le pianiste (1960). Goodis murió el 7 de enero de 1967, a los 49 años. Su novela final Somebody’s Done For apareció ese mismo año; la recuperación editorial posterior incluyó reediciones de Black Lizard y la selección de cinco novelas de Library of America (2012)."
     ],
-    "apunte": "En Goodis, el perdedor no es necesariamente un criminal: puede ser un trabajador, un fugitivo injustamente acusado, un artista o un policía caído. El delito, las relaciones destructivas y el peso del pasado forman una misma red de fatalidad. Las reediciones de Nightfall como The Dark Chase o Convicted, de Down There como Shoot the Piano Player y de Somebody’s Done For como The Raving Beauty no son novelas distintas. Down There se publicó en 1956; en castellano RBA empleó Disparen sobre el pianista y Disparad al pianista en ediciones diferentes. Se conserva el último título para mantener coherencia con Biblioteca Negra. La portada del expediente es el retrato que publica Library of America, acreditado allí a davidgoodis.com.",
+    "apunte": "Goodis retrató a hombres y mujeres para quienes la caída social parece imposible de detener. Vincent Parry huye de una condena injusta; Nat Harbin teme perder su familia de ladrones; William Kerrigan está atrapado por la muerte de su hermana, y Eddie Lynn intenta olvidar el pasado tocando el piano en un bar. El crimen es solo una de las formas que adquieren la derrota, la culpa y la necesidad de escapar.",
     "fuentesDocumentales": [
       "https://sites.temple.edu/historynews/2023/01/06/david-goodis-38-noir-fiction-author/",
       "https://www.loa.org/writers/201-david-goodis/",
@@ -81,7 +72,223 @@
       "https://es.wikipedia.org/wiki/David_Goodis",
       "https://philadelphiaencyclopedia.org/essays/down-there/",
       "https://www.polifemo.com/libros/disparad-al-pianista/252652/"
-    ]
+    ],
+    "notasMantenimiento": {
+      "alcanceBibliografico": "Se incluyen 17 novelas publicadas entre 1946 y 1967, criminales o de estética noir, incluida The Blonde on the Street Corner por su enfoque social y fatalista. Su primera novela, Retreat from Oblivion (1939), es un drama ajeno al núcleo criminal y se cita en la biografía. No se contabilizan relatos, guiones, recopilaciones ni reediciones con títulos alternativos. Se emplean las fechas de publicación originales y títulos españoles atestiguados; cuando no se ha localizado edición castellana se conserva el inglés. Se distinguen las variantes de título de las obras independientes.",
+      "apunteAnterior": "En Goodis, el perdedor no es necesariamente un criminal: puede ser un trabajador, un fugitivo injustamente acusado, un artista o un policía caído. El delito, las relaciones destructivas y el peso del pasado forman una misma red de fatalidad. Las reediciones de Nightfall como The Dark Chase o Convicted, de Down There como Shoot the Piano Player y de Somebody’s Done For como The Raving Beauty no son novelas distintas. Down There se publicó en 1956; en castellano RBA empleó Disparen sobre el pianista y Disparad al pianista en ediciones diferentes. Se conserva el último título para mantener coherencia con Biblioteca Negra. La portada del expediente es el retrato que publica Library of America, acreditado allí a davidgoodis.com.",
+      "politicaEditorial": "Texto reservado para el mantenimiento bibliográfico; nunca mostrar al público.",
+      "personajesDescartados": [
+        {
+          "id": "david-goodis-george-ervin",
+          "nombre": "George Ervin",
+          "autor": "david-goodis",
+          "ocupacion": "Otras ocupaciones",
+          "ocupacionDetalle": "Estadístico",
+          "sexo": "Masculino",
+          "roles": [
+            "Coprotagonista"
+          ],
+          "perfiles": [
+            "Sin clasificar"
+          ],
+          "serie": "",
+          "obras": [
+            "david-goodis-behold-this-woman"
+          ],
+          "articulos": [],
+          "descripcion": "Marido de Clara, atrapado en una relación de sometimiento.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://library.buffalo.edu/libraries-collections/lml/collections/kelley/plot-summaries/detail.html?ID=95"
+          ]
+        },
+        {
+          "id": "david-goodis-paul-ballard",
+          "nombre": "Paul Ballard",
+          "autor": "david-goodis",
+          "ocupacion": "Policía",
+          "ocupacionDetalle": "Policía",
+          "sexo": "Masculino",
+          "roles": [
+            "Protagonista"
+          ],
+          "perfiles": [
+            "Héroe desencantado"
+          ],
+          "serie": "",
+          "obras": [
+            "david-goodis-of-missing-persons"
+          ],
+          "articulos": [],
+          "descripcion": "Dirige la unidad de desaparecidos de Los Ángeles y padece una crisis profesional en medio de acusaciones e investigaciones.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://www.pulp-serenade.com/2011/01/"
+          ]
+        },
+        {
+          "id": "david-goodis-alvin-darby",
+          "nombre": "Alvin Darby",
+          "autor": "david-goodis",
+          "ocupacion": "Otras ocupaciones",
+          "ocupacionDetalle": "Empleado de seguros",
+          "sexo": "Masculino",
+          "roles": [
+            "Protagonista"
+          ],
+          "perfiles": [
+            "Moralmente ambiguo"
+          ],
+          "serie": "",
+          "obras": [
+            "david-goodis-of-tender-sin"
+          ],
+          "articulos": [],
+          "descripcion": "Su vida aparentemente respetable oculta obsesiones y conflictos que alimentan su deriva hacia la violencia.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://www.criminalelement.com/crime-fiction-hall-of-fame-david-goodis/"
+          ]
+        },
+        {
+          "id": "david-goodis-ralph-creel",
+          "nombre": "Ralph Creel",
+          "autor": "david-goodis",
+          "ocupacion": "Sin ocupación relevante",
+          "ocupacionDetalle": "Desempleado",
+          "sexo": "Masculino",
+          "roles": [
+            "Protagonista"
+          ],
+          "perfiles": [
+            "Antihéroe"
+          ],
+          "serie": "",
+          "obras": [
+            "david-goodis-the-blonde-on-the-street-corner"
+          ],
+          "articulos": [],
+          "descripcion": "Joven que sobrevive sin perspectivas en la Filadelfia de la Depresión, rodeado de frustración y precariedad.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://www.criminalelement.com/crime-fiction-hall-of-fame-david-goodis/"
+          ]
+        },
+        {
+          "id": "david-goodis-james-bevan",
+          "nombre": "James Bevan",
+          "autor": "david-goodis",
+          "ocupacion": "Sin ocupación relevante",
+          "ocupacionDetalle": "Sin determinar",
+          "sexo": "Masculino",
+          "roles": [
+            "Protagonista"
+          ],
+          "perfiles": [
+            "Antihéroe"
+          ],
+          "serie": "",
+          "obras": [
+            "david-goodis-the-wounded-and-the-slain"
+          ],
+          "articulos": [],
+          "descripcion": "Viaja a Jamaica con su esposa y termina enfrentado a los peligros de Kingston y a su propia crisis.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://titanbooks.com/5508-the-wounded-and-the-slain/"
+          ]
+        },
+        {
+          "id": "david-goodis-cora-bevan",
+          "nombre": "Cora Bevan",
+          "autor": "david-goodis",
+          "ocupacion": "Sin ocupación relevante",
+          "ocupacionDetalle": "Sin determinar",
+          "sexo": "Femenino",
+          "roles": [
+            "Coprotagonista"
+          ],
+          "perfiles": [
+            "Moralmente ambiguo"
+          ],
+          "serie": "",
+          "obras": [
+            "david-goodis-the-wounded-and-the-slain"
+          ],
+          "articulos": [],
+          "descripcion": "Esposa de James, cuyo viaje para reparar su matrimonio toma un rumbo propio y destructivo.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://titanbooks.com/5508-the-wounded-and-the-slain/"
+          ]
+        },
+        {
+          "id": "david-goodis-blazer",
+          "nombre": "Blazer",
+          "autor": "david-goodis",
+          "ocupacion": "Sin ocupación relevante",
+          "ocupacionDetalle": "Sin determinar",
+          "sexo": "Masculino",
+          "roles": [
+            "Protagonista"
+          ],
+          "perfiles": [
+            "Antihéroe"
+          ],
+          "serie": "",
+          "obras": [
+            "david-goodis-fire-in-the-flesh"
+          ],
+          "articulos": [],
+          "descripcion": "Hombre marginado que es buscado tras un incendio mortal; su relación con Cora y con su pasado estructura la novela.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://www.pulp-serenade.com/2011/01/fire-in-flesh-by-david-goodis-gold.html"
+          ]
+        },
+        {
+          "id": "david-goodis-calvin-jander",
+          "nombre": "Calvin Jander",
+          "autor": "david-goodis",
+          "ocupacion": "Sin ocupación relevante",
+          "ocupacionDetalle": "Sin determinar",
+          "sexo": "Masculino",
+          "roles": [
+            "Protagonista"
+          ],
+          "perfiles": [
+            "Antihéroe"
+          ],
+          "serie": "",
+          "obras": [
+            "david-goodis-somebodys-done-for"
+          ],
+          "articulos": [],
+          "descripcion": "Superviviente de un accidente marítimo; Vera lo rescata, pero lo introduce en un entorno amenazante.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://www.michaelsbund.de/product/9798886010459-somebodys-done-for.html"
+          ]
+        }
+      ],
+      "criterioPersonajes": "Se conservaron los protagonistas y coprotagonistas con entidad literaria acreditada; los demás se archivan como candidatos futuros. Esto no niega su existencia."
+    }
   },
   "personajes": [
     {
@@ -129,35 +336,16 @@
       ],
       "articulos": [],
       "descripcion": "Figura dominante que emplea su capacidad de manipular y someter a quienes dependen de ella.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Manipulación personal",
+          "descripcion": "Controla y humilla a las personas de su entorno cercano."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://library.buffalo.edu/libraries-collections/lml/collections/kelley/plot-summaries/detail.html?ID=95"
-      ]
-    },
-    {
-      "id": "david-goodis-george-ervin",
-      "nombre": "George Ervin",
-      "autor": "david-goodis",
-      "ocupacion": "Otras ocupaciones",
-      "ocupacionDetalle": "Estadístico",
-      "sexo": "Masculino",
-      "roles": [
-        "Coprotagonista"
-      ],
-      "perfiles": [
-        "Sin clasificar"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-behold-this-woman"
-      ],
-      "articulos": [],
-      "descripcion": "Marido de Clara, atrapado en una relación de sometimiento.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://library.buffalo.edu/libraries-collections/lml/collections/kelley/plot-summaries/detail.html?ID=95"
       ]
@@ -189,36 +377,10 @@
       ]
     },
     {
-      "id": "david-goodis-paul-ballard",
-      "nombre": "Paul Ballard",
-      "autor": "david-goodis",
-      "ocupacion": "Policía",
-      "ocupacionDetalle": "Policía",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Héroe desencantado"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-of-missing-persons"
-      ],
-      "articulos": [],
-      "descripcion": "Dirige la unidad de desaparecidos de Los Ángeles y padece una crisis profesional en medio de acusaciones e investigaciones.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://www.pulp-serenade.com/2011/01/"
-      ]
-    },
-    {
       "id": "david-goodis-jim-cassidy",
       "nombre": "Jim Cassidy",
       "autor": "david-goodis",
-      "ocupacion": "Conductor",
+      "ocupacion": "Otras ocupaciones",
       "ocupacionDetalle": "Conductor de autobús / expiloto",
       "sexo": "Masculino",
       "roles": [
@@ -233,35 +395,16 @@
       ],
       "articulos": [],
       "descripcion": "Antiguo piloto de aviación comercial, ahora conductor. Busca liberarse de un entorno íntimo destructivo.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Trayectoria personal",
+          "etiqueta": "De piloto a conductor",
+          "descripcion": "Fue piloto de aviación comercial antes de ganarse la vida conduciendo un autobús."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://www.criminalelement.com/crime-fiction-hall-of-fame-david-goodis/"
-      ]
-    },
-    {
-      "id": "david-goodis-alvin-darby",
-      "nombre": "Alvin Darby",
-      "autor": "david-goodis",
-      "ocupacion": "Otras ocupaciones",
-      "ocupacionDetalle": "Empleado de seguros",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Moralmente ambiguo"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-of-tender-sin"
-      ],
-      "articulos": [],
-      "descripcion": "Su vida aparentemente respetable oculta obsesiones y conflictos que alimentan su deriva hacia la violencia.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://www.criminalelement.com/crime-fiction-hall-of-fame-david-goodis/"
       ]
@@ -270,7 +413,7 @@
       "id": "david-goodis-nat-harbin",
       "nombre": "Nathaniel «Nat» Harbin",
       "autor": "david-goodis",
-      "ocupacion": "Ladrón",
+      "ocupacion": "Delincuente",
       "ocupacionDetalle": "Delincuente",
       "sexo": "Masculino",
       "roles": [
@@ -285,9 +428,16 @@
       ],
       "articulos": [],
       "descripcion": "Ladrón veterano cuya identidad se asienta sobre una familia criminal; las lealtades y el deseo lo empujan a una encrucijada.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Lealtad al grupo",
+          "descripcion": "Su sentimiento de pertenencia a una familia de ladrones condiciona sus decisiones."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://library.buffalo.edu/libraries-collections/lml/collections/kelley/plot-summaries/detail.html?ID=96"
       ]
@@ -311,9 +461,16 @@
       ],
       "articulos": [],
       "descripcion": "Trabajador portuario obsesionado con la muerte de su hermana; la posibilidad de abandonar los bajos fondos entra en conflicto con esa búsqueda.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos psicológicos",
+          "etiqueta": "Obsesión familiar",
+          "descripcion": "La muerte de su hermana domina sus pensamientos y decisiones."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://www.polifemo.com/libros/la-luna-en-el-arroyo/287408/"
       ]
@@ -345,32 +502,6 @@
       ]
     },
     {
-      "id": "david-goodis-ralph-creel",
-      "nombre": "Ralph Creel",
-      "autor": "david-goodis",
-      "ocupacion": "Sin ocupación relevante",
-      "ocupacionDetalle": "Desempleado",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Antihéroe"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-the-blonde-on-the-street-corner"
-      ],
-      "articulos": [],
-      "descripcion": "Joven que sobrevive sin perspectivas en la Filadelfia de la Depresión, rodeado de frustración y precariedad.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://www.criminalelement.com/crime-fiction-hall-of-fame-david-goodis/"
-      ]
-    },
-    {
       "id": "david-goodis-eugene-lindell",
       "nombre": "Eugene Lindell («Whitey»)",
       "autor": "david-goodis",
@@ -389,63 +520,18 @@
       ],
       "articulos": [],
       "descripcion": "Una agresión destruye su antigua carrera musical. Vive en la indigencia y el pasado vuelve a alcanzarlo.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Trayectoria personal",
+          "etiqueta": "Cantante caído",
+          "descripcion": "Después de una agresión pierde su carrera musical y termina viviendo en la calle."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://library.buffalo.edu/libraries-collections/lml/collections/kelley/plot-summaries/detail.html?ID=102"
-      ]
-    },
-    {
-      "id": "david-goodis-james-bevan",
-      "nombre": "James Bevan",
-      "autor": "david-goodis",
-      "ocupacion": "Sin ocupación relevante",
-      "ocupacionDetalle": "Sin determinar",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Antihéroe"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-the-wounded-and-the-slain"
-      ],
-      "articulos": [],
-      "descripcion": "Viaja a Jamaica con su esposa y termina enfrentado a los peligros de Kingston y a su propia crisis.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://titanbooks.com/5508-the-wounded-and-the-slain/"
-      ]
-    },
-    {
-      "id": "david-goodis-cora-bevan",
-      "nombre": "Cora Bevan",
-      "autor": "david-goodis",
-      "ocupacion": "Sin ocupación relevante",
-      "ocupacionDetalle": "Sin determinar",
-      "sexo": "Femenino",
-      "roles": [
-        "Coprotagonista"
-      ],
-      "perfiles": [
-        "Moralmente ambiguo"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-the-wounded-and-the-slain"
-      ],
-      "articulos": [],
-      "descripcion": "Esposa de James, cuyo viaje para reparar su matrimonio toma un rumbo propio y destructivo.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://titanbooks.com/5508-the-wounded-and-the-slain/"
       ]
     },
     {
@@ -467,37 +553,18 @@
       ],
       "articulos": [],
       "descripcion": "Antiguo concertista retirado en un bar de Filadelfia. El regreso de sus hermanos pone a prueba su voluntad de permanecer al margen.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "aficiones",
+          "tema": "Música",
+          "etiqueta": "El piano",
+          "descripcion": "Se refugia en el trabajo de pianista de bar tras abandonar los conciertos."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://library.buffalo.edu/libraries-collections/lml/collections/kelley/plot-summaries/detail.html?ID=100"
-      ]
-    },
-    {
-      "id": "david-goodis-blazer",
-      "nombre": "Blazer",
-      "autor": "david-goodis",
-      "ocupacion": "Sin ocupación relevante",
-      "ocupacionDetalle": "Sin determinar",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Antihéroe"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-fire-in-the-flesh"
-      ],
-      "articulos": [],
-      "descripcion": "Hombre marginado que es buscado tras un incendio mortal; su relación con Cora y con su pasado estructura la novela.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://www.pulp-serenade.com/2011/01/fire-in-flesh-by-david-goodis-gold.html"
       ]
     },
     {
@@ -519,37 +586,18 @@
       ],
       "articulos": [],
       "descripcion": "Expulsado del cuerpo por corrupción, encuentra una ocasión de cambiar su situación cuando se cruza con un líder del hampa.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Trayectoria personal",
+          "etiqueta": "Expulsado por corrupción",
+          "descripcion": "Su pasado como policía expulsado del cuerpo condiciona las oportunidades que recibe."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://www.pulp-serenade.com/2009/04/"
-      ]
-    },
-    {
-      "id": "david-goodis-calvin-jander",
-      "nombre": "Calvin Jander",
-      "autor": "david-goodis",
-      "ocupacion": "Sin ocupación relevante",
-      "ocupacionDetalle": "Sin determinar",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Antihéroe"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-somebodys-done-for"
-      ],
-      "articulos": [],
-      "descripcion": "Superviviente de un accidente marítimo; Vera lo rescata, pero lo introduce en un entorno amenazante.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://www.michaelsbund.de/product/9798886010459-somebodys-done-for.html"
       ]
     }
   ],
