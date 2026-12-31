@@ -21,7 +21,6 @@
     ],
     "imagen": "",
     "resumen": "Novelista, guionista y director francés de origen corso. Figura de la Série noire, convirtió la cárcel, la huida y la lealtad entre delincuentes en materia literaria. La evasión, Hasta el último aliento y A todo riesgo enlazan su obra con el gran polar francés.",
-    "alcanceBibliografia": "Se incluyen 19 novelas de filiación criminal o fronterizas con la aventura y el drama social. Las memorias Mes grandes gueules y el relato autobiográfico Il avait dans le cœur des jardins introuvables se citan como contexto, no como novelas negras. No se cuentan por separado los guiones, las adaptaciones ni las reediciones retituladas. Quedan fuera Le Musher y Le Pardon du Grand Nord, centradas en la aventura, y Les Gosses d’abord, de enfoque social. Se emplea el año de la primera edición comprobada, no el de la película ni el de la reedición.",
     "articulos": [],
     "personajes": [
       "jose-giovanni-manu-borelli",
@@ -30,9 +29,6 @@
       "jose-giovanni-abel-davos",
       "jose-giovanni-roberto-la-rocca",
       "jose-giovanni-holin",
-      "jose-giovanni-fred-kramer",
-      "jose-giovanni-mathias-ruggini",
-      "jose-giovanni-adrien-esteguy",
       "jose-giovanni-dede-la-chance"
     ],
     "series": [
@@ -65,7 +61,7 @@
       "Sus novelas y el cine se cruzan desde el principio. Jacques Becker llevó La evasión al cine en 1960; Claude Sautet rodó A todo riesgo ese mismo año, y Jean-Pierre Melville dirigió Hasta el último aliento en 1966. Después Giovanni dirigió, entre otras, La Scoumoune, a partir de L’Excommunié, y Le Gitan, a partir de Histoire de fou.",
       "Su narrativa no se limita al gánster en fuga. Escribió intrigas en el mundo del alpinismo, ficciones sobre la Ocupación y novelas de investigación. En los noventa volvió al tema carcelario desde el lado de la custodia en La Mort du poisson rouge y situó Le Prince sans étoile en la Francia ocupada."
     ],
-    "apunte": "La clave editorial es no confundir libros y películas: L’Excommunié se reeditó como La Scoumoune y Histoire de fou como Le Gitan; Les Grandes Gueules remite a Le Haut-fer. La página bibliográfica del autor recoge años distintos para varios títulos; para la primera edición se prefieren los registros editoriales, el catálogo de ejemplares y las ediciones de época: Le Trou (1957), los tres primeros títulos de la Série noire (1958), Histoire de fou (1959), Les Aventuriers (1960), Le Haut-fer (1962), Meurtre au sommet (1964) y Un vengeur est passé (1982; figura también como 1984 en la bibliografía del autor).",
+    "apunte": "En Giovanni, la amistad entre delincuentes puede convertirse en una cuestión de vida o muerte. Gu Minda, Abel Davos y Roberto La Rocca pertenecen a un mundo en el que los antiguos códigos del hampa chocan con la traición y el paso del tiempo. Manu y Roland aparecen primero en una historia de evasión carcelaria y después en una aventura que prolonga su relación, entre el riesgo y la lealtad.",
     "fuentesDocumentales": [
       "https://catalogue.bnf.fr/ark:/12148/cb11905016f",
       "https://jose-giovanni.fr/francais/livres/romancier.html",
@@ -76,20 +72,102 @@
       "https://www.fayard.fr/auteur/jose-giovanni/",
       "https://www.mediatheque.ch/fr/giovanni-jose-687.html",
       "https://www.le-rayon-populaire.com/node/543"
-    ]
+    ],
+    "notasMantenimiento": {
+      "alcanceBibliografico": "Se incluyen 19 novelas de filiación criminal o fronterizas con la aventura y el drama social. Las memorias Mes grandes gueules y el relato autobiográfico Il avait dans le cœur des jardins introuvables se citan como contexto, no como novelas negras. No se cuentan por separado los guiones, las adaptaciones ni las reediciones retituladas. Quedan fuera Le Musher y Le Pardon du Grand Nord, centradas en la aventura, y Les Gosses d’abord, de enfoque social. Se emplea el año de la primera edición comprobada, no el de la película ni el de la reedición.",
+      "apunteAnterior": "La clave editorial es no confundir libros y películas: L’Excommunié se reeditó como La Scoumoune y Histoire de fou como Le Gitan; Les Grandes Gueules remite a Le Haut-fer. La página bibliográfica del autor recoge años distintos para varios títulos; para la primera edición se prefieren los registros editoriales, el catálogo de ejemplares y las ediciones de época: Le Trou (1957), los tres primeros títulos de la Série noire (1958), Histoire de fou (1959), Les Aventuriers (1960), Le Haut-fer (1962), Meurtre au sommet (1964) y Un vengeur est passé (1982; figura también como 1984 en la bibliografía del autor).",
+      "politicaEditorial": "Texto reservado para el mantenimiento bibliográfico; nunca mostrar al público.",
+      "personajesDescartados": [
+        {
+          "id": "jose-giovanni-fred-kramer",
+          "nombre": "Fred Kramer",
+          "autor": "jose-giovanni",
+          "ocupacion": "Policía",
+          "ocupacionDetalle": "Policía",
+          "sexo": "Masculino",
+          "roles": [
+            "Protagonista"
+          ],
+          "perfiles": [],
+          "serie": "",
+          "obras": [
+            "jose-giovanni-le-tueur-du-dimanche"
+          ],
+          "articulos": [],
+          "descripcion": "Investigador encargado de la serie de asesinatos que sobresalta a Ginebra.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://jose-giovanni.fr/francais/livres/tueur/resume.html"
+          ]
+        },
+        {
+          "id": "jose-giovanni-mathias-ruggini",
+          "nombre": "Mathias Ruggini",
+          "autor": "jose-giovanni",
+          "ocupacion": "Policía",
+          "ocupacionDetalle": "Policía",
+          "sexo": "Masculino",
+          "roles": [
+            "Protagonista"
+          ],
+          "perfiles": [],
+          "serie": "",
+          "obras": [
+            "jose-giovanni-tu-boufferas-ta-cocarde"
+          ],
+          "articulos": [],
+          "descripcion": "Comisario próximo a terminar su carrera, obligado a investigar los asesinatos que golpean a su propia brigada.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://jose-giovanni.fr/francais/livres/cocarde/resume.html"
+          ]
+        },
+        {
+          "id": "jose-giovanni-adrien-esteguy",
+          "nombre": "Adrien Estéguy («el Vasco»)",
+          "autor": "jose-giovanni",
+          "ocupacion": "Director de prisión",
+          "ocupacionDetalle": "Director de prisión",
+          "sexo": "Masculino",
+          "roles": [
+            "Protagonista"
+          ],
+          "perfiles": [],
+          "serie": "",
+          "obras": [
+            "jose-giovanni-la-mort-du-poisson-rouge"
+          ],
+          "articulos": [],
+          "descripcion": "Dirige una prisión de alta seguridad en Estrasburgo y debe proteger al arrepentido conocido como Petite Chaussure.",
+          "senasIdentidad": [],
+          "nivelArchivo": "principal",
+          "estadoSenas": "pendiente_de_documentar",
+          "fuentesDocumentales": [
+            "https://jose-giovanni.fr/francais/livres/poisson/resume.html"
+          ]
+        }
+      ],
+      "criterioPersonajes": "Se conservaron los protagonistas y coprotagonistas con entidad literaria acreditada; los demás se archivan como candidatos futuros. Esto no niega su existencia."
+    }
   },
   "personajes": [
     {
       "id": "jose-giovanni-manu-borelli",
       "nombre": "Manu Borelli",
       "autor": "jose-giovanni",
-      "ocupacion": "Recluso / aventurero",
-      "ocupacionDetalle": "Recluso / aventurero",
+      "ocupacion": "Sin ocupación relevante",
+      "ocupacionDetalle": "Recluso de La Santé y aventurero",
       "sexo": "Masculino",
       "roles": [
         "Protagonista"
       ],
-      "perfiles": [],
+      "perfiles": [
+        "Antihéroe"
+      ],
       "serie": "jose-giovanni-manu-roland",
       "obras": [
         "jose-giovanni-le-trou",
@@ -97,9 +175,16 @@
       ],
       "articulos": [],
       "descripcion": "La figura con la que Giovanni se identificó en el relato de su fuga. Reaparece como aventurero, ligado a Roland, entre Córcega y Bretaña.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Planificación de la fuga",
+          "descripcion": "Participa en la preparación del escape desde la prisión de La Santé."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://jose-giovanni.fr/francais/livres/aventuriers/resume.html",
         "https://jose-giovanni.fr/francais/films/trou/memoires.html"
@@ -109,13 +194,15 @@
       "id": "jose-giovanni-roland",
       "nombre": "Roland",
       "autor": "jose-giovanni",
-      "ocupacion": "Recluso / aventurero",
-      "ocupacionDetalle": "Recluso / aventurero",
+      "ocupacion": "Sin ocupación relevante",
+      "ocupacionDetalle": "Recluso de La Santé y aventurero",
       "sexo": "Masculino",
       "roles": [
         "Protagonista"
       ],
-      "perfiles": [],
+      "perfiles": [
+        "Antihéroe"
+      ],
       "serie": "jose-giovanni-manu-roland",
       "obras": [
         "jose-giovanni-le-trou",
@@ -123,9 +210,16 @@
       ],
       "articulos": [],
       "descripcion": "Compañero de Manu en la tentativa de fuga. Más adelante se instala en Bretaña y su amistad con Manu enlaza los dos libros.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Compañerismo",
+          "descripcion": "La amistad con Manu enlaza sus dos aventuras literarias."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://www.editionslesdeuxsoeurs.fr/les-aventuriers/"
       ]
@@ -149,9 +243,16 @@
       ],
       "articulos": [],
       "descripcion": "Veterano del hampa. Se aferra al código de lealtad con el que ha vivido, aun cuando el mundo al que regresa ya no lo comparte.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Código de honor",
+          "descripcion": "Su fidelidad a antiguos compañeros guía sus decisiones incluso cuando resulta peligrosa."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://polartnoir.fr/livres/jose-giovanni-le-deuxieme-souffle"
       ]
@@ -175,9 +276,16 @@
       ],
       "articulos": [],
       "descripcion": "Criminal en fuga y padre de dos hijos. El abandono de sus antiguos socios pone en entredicho la solidaridad que esperaba del hampa.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Protección de sus hijos",
+          "descripcion": "Su condición de padre convierte la huida en un conflicto familiar y no solo criminal."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://www.polartnoir.fr/livres/jose-giovanni-classe-tous-risques"
       ]
@@ -201,9 +309,16 @@
       ],
       "articulos": [],
       "descripcion": "Figura del hampa de otra generación. Su reputación y su manera de ejercer la autoridad ya no bastan cuando cambian las reglas de su mundo.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Prestigio criminal",
+          "descripcion": "La reputación que ha construido en el hampa pesa sobre su forma de actuar."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://jose-giovanni.fr/francais/livres/excommunie/resume.html"
       ]
@@ -212,7 +327,7 @@
       "id": "jose-giovanni-holin",
       "nombre": "Holin («Ho»)",
       "autor": "jose-giovanni",
-      "ocupacion": "Conductor",
+      "ocupacion": "Otras ocupaciones",
       "ocupacionDetalle": "Conductor",
       "sexo": "Masculino",
       "roles": [
@@ -227,90 +342,25 @@
       ],
       "articulos": [],
       "descripcion": "Antiguo piloto de carreras que termina al volante para una banda. El apodo nace de su apellido y acaba identificando a su personaje en el hampa.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Pilotaje y conducción",
+          "descripcion": "Su pasado como piloto de competición condiciona su trabajo como conductor para delincuentes."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://jose-giovanni.fr/francais/livres/ho/resume.html"
-      ]
-    },
-    {
-      "id": "jose-giovanni-fred-kramer",
-      "nombre": "Fred Kramer",
-      "autor": "jose-giovanni",
-      "ocupacion": "Policía",
-      "ocupacionDetalle": "Policía",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [],
-      "serie": "",
-      "obras": [
-        "jose-giovanni-le-tueur-du-dimanche"
-      ],
-      "articulos": [],
-      "descripcion": "Investigador encargado de la serie de asesinatos que sobresalta a Ginebra.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://jose-giovanni.fr/francais/livres/tueur/resume.html"
-      ]
-    },
-    {
-      "id": "jose-giovanni-mathias-ruggini",
-      "nombre": "Mathias Ruggini",
-      "autor": "jose-giovanni",
-      "ocupacion": "Policía",
-      "ocupacionDetalle": "Policía",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [],
-      "serie": "",
-      "obras": [
-        "jose-giovanni-tu-boufferas-ta-cocarde"
-      ],
-      "articulos": [],
-      "descripcion": "Comisario próximo a terminar su carrera, obligado a investigar los asesinatos que golpean a su propia brigada.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://jose-giovanni.fr/francais/livres/cocarde/resume.html"
-      ]
-    },
-    {
-      "id": "jose-giovanni-adrien-esteguy",
-      "nombre": "Adrien Estéguy («el Vasco»)",
-      "autor": "jose-giovanni",
-      "ocupacion": "Director de prisión",
-      "ocupacionDetalle": "Director de prisión",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [],
-      "serie": "",
-      "obras": [
-        "jose-giovanni-la-mort-du-poisson-rouge"
-      ],
-      "articulos": [],
-      "descripcion": "Dirige una prisión de alta seguridad en Estrasburgo y debe proteger al arrepentido conocido como Petite Chaussure.",
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
-      "fuentesDocumentales": [
-        "https://jose-giovanni.fr/francais/livres/poisson/resume.html"
       ]
     },
     {
       "id": "jose-giovanni-dede-la-chance",
       "nombre": "Andreï Agbar («Dédé la Chance»)",
       "autor": "jose-giovanni",
-      "ocupacion": "Ladrón",
+      "ocupacion": "Delincuente",
       "ocupacionDetalle": "Ladrón",
       "sexo": "Masculino",
       "roles": [
@@ -325,9 +375,16 @@
       ],
       "articulos": [],
       "descripcion": "Ladrón de origen armenio acogido por una familia judía. Su manera de entender la independencia lo enfrenta al hampa de la Francia ocupada.",
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Independencia",
+          "descripcion": "Se resiste a aceptar las reglas que otros intentan imponerle."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar",
+      "estadoSenas": "propuesta_documentada",
       "fuentesDocumentales": [
         "https://jose-giovanni.fr/francais/livres/prince/resume.html"
       ]
