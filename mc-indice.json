@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-21-david-goodis-v1",
+  "version": "2026-12-31-auditoria-editorial-v1",
   "descripcion": "MAESTROS DEL CRIMEN · índice con señas de identidad verificables, filtro por aficiones, particularidades y criterios de relevancia editorial. La ausencia de etiqueta no descarta un rasgo por documentar.",
   "fichas": {
     "chandler": "fichas/chandler.json",
@@ -2868,7 +2868,6 @@
       ],
       "imagen": "",
       "resumen": "Narrador y actor británico del noir psicológico de entreguerras, autor de El señor Bowling compra el periódico y A Voice Like Velvet. Retrató el crimen desde la perspectiva de asesinos y ladrones mediante ironía y análisis moral.",
-      "alcanceBibliografia": "Cinco novelas criminales verificadas: Murderer at Large (1936), Procession-to Prison (1937), Mr Bowling Buys a Newspaper (1943), The Announcer (1944; reeditada como A Voice Like Velvet en 1946) y Goodbye to Murder (1946). El resto de sus novelas y piezas teatrales se excluyen por no estar acreditadas como literatura negrocriminal. A Voice Like Velvet y The Announcer son títulos de una misma obra. Se respetan títulos españoles solo donde existe traducción acreditada.",
       "articulos": [],
       "personajes": [
         "henderson-erik-farmer",
@@ -2913,7 +2912,6 @@
       ],
       "imagen": "",
       "resumen": "Novelista, traductor, crítico y guionista francés decisivo para la renovación del polar en los años setenta. Autor de Nada, Fatale, Le Petit Bleu de la côte ouest y La Position du tireur couché, exploró la violencia, la alienación y las contradicciones políticas mediante una prosa de observación conductista.",
-      "alcanceBibliografia": "Se registran diez libros narrativos publicados entre 1971 y 1981 dentro de su etapa de novela negra, incluidas las coautorías Laissez bronzer les cadavres ! (Jean-Pierre Bastid) y L'Homme au boulet rouge (Barth Jules Sussman), esta última una novelización fronteriza de un western, no una novela policial estricta. Se añade La Princesse du sang (1996) como proyecto novelístico inacabado publicado póstumamente, identificado expresamente como tal. Total: 11 registros. No se contabilizan como obras independientes reediciones con títulos alternativos (Folle à tuer, Polar, Trois hommes à abattre), ni compilaciones como Romans noirs, traducciones ajenas, piezas teatrales, guiones, cómics, novelas juveniles o textos comerciales bajo seudónimo. Los títulos castellanos se usan solo cuando se documenta edición en español; en otro caso se conserva el título original francés.",
       "articulos": [],
       "personajes": [
         "manchette-henri-butron",
@@ -2962,7 +2960,6 @@
       ],
       "imagen": "",
       "resumen": "Escritor francés, autor de Du rififi chez les hommes, Razzia sur la chnouf y Le Clan des Siciliens; renovó la novela de delincuentes con el argot del hampa parisino y creó las series de Mike Coppolano, el comisario Le Goff y Paul Bontemps.",
-      "alcanceBibliografia": "Selección documentada de 54 novelas criminales: 8 novelas negras independientes, 4 novelas policiales independientes o del ciclo Le Goff (3), 8 aventuras de Mike Coppolano y 34 novelas de Paul Bontemps. La bibliografía no se presenta como exhaustiva: se basa prioritariamente en la clasificación y en el catálogo oficial familiar, que puede omitir ediciones o títulos de otras relaciones bibliográficas. No se contabilizan como obras distintas las reediciones retituladas: Les Racketters/Du rififi à Hambourg, Du rififi à New-York/Pour 20 milliards de diamants, Du rififi au Proche-Orient/Le Pain, le sang et le sel, Du rififi à Barcelone/Toreros et truands, entre otras. Se excluyen relatos sociales autobiográficos (Les Hauts Murs, La Loi des rues, Les Tricards, Fortifs), diccionarios de argot, biografías, memorias, poesía, guiones y aventuras no criminales. Para las novelas Bontemps sin sinopsis editorial verificable, se indica expresamente que falta documentar el argumento particular.",
       "articulos": [],
       "personajes": [
         "le-breton-tony-le-stephanois",
@@ -3054,7 +3051,6 @@
       ],
       "imagen": "",
       "resumen": "Escritor, periodista y guionista francés que renovó la novela de delincuentes con el argot parisino, creador de Max le Menteur y la trilogía del Hotu. Autor de Touchez pas au grisbi ! (1953).",
-      "alcanceBibliografia": "Nueve novelas negras originales documentadas publicadas entre 1953 y 1973: tres del ciclo Max le Menteur (1953-1955), tres de Le Hotu (1968-1971) y tres independientes (Une balle dans le canon, Du mouron pour les petits oiseaux y L'Élégant). Se excluyen ensayos, textos autobiográficos, guiones, diccionarios de argot y recopilaciones. Las reediciones integrales Le Grisbi y Le Hotu, y los títulos cinematográficos como Les Tontons flingueurs, no se computan como novelas adicionales. No se asignan supuestas traducciones castellanas no comprobadas.",
       "articulos": [],
       "personajes": [
         "simonin-max-le-menteur",
@@ -3099,7 +3095,6 @@
       ],
       "imagen": "",
       "resumen": "Narrador francés de intrigas policiales heterodoxas, humor negro y fantasía criminal. Creador de Luj Inferman’ y La Cloducque; autor de Monsieur Cauchemar, Les Morfalous, Aime le maudit, Femmes blafardes y Ferdinaud Céline.",
-      "alcanceBibliografia": "Se registran 49 obras narrativas con publicación original identificada entre 1958 y 2006, incluidas las siete del ciclo Luj Inferman’ y La Cloducque; las tres primeras novelas se publicaron como Pierre Signac. Démago story y L’Utilisation des restes se contabilizan como dos novelas diferentes reunidas en un solo volumen en 1996, según la presentación editorial. La Course du hanneton dans une ville détruite es una novela histórica fronteriza, escrita en 1994 y publicada póstumamente en 2006; figura identificada como tal y no como debut negro. Se excluyen del cómputo los libros de cuentos y relatos (L’Unijambiste de la cote 284, Reflets changeants sur mare de sang, Folies d’infâmes, Viande froide y Les Âmes sensibles), las obras teatrales, guiones y adaptaciones gráficas. Las reediciones con títulos cambiados no se duplican: Aime le maudit = Vampir’s Club; La Nuit des Auverpins = La Nuit du flingueur; L’Or des fous = Sous l’aile noire des rapaces. En las obras menos documentadas se identifica expresamente la ausencia de sinopsis contrastada.",
       "articulos": [],
       "personajes": [
         "siniac-luj-inferman",
@@ -3185,7 +3180,6 @@
       ],
       "imagen": "",
       "resumen": "Escritor, cineasta y guionista francés del néopolar. Autor de À bulletins rouges, Billy-ze-Kick, Bloody Mary, Canicule y Le Roi des ordures, y cocreador con Dan Franck del reportero fotógrafo Boro. Premio Goncourt de 1989 por Un grand pas vers le bon Dieu.",
-      "alcanceBibliografia": "Se registran 18 obras negrocriminales y de aventuras de espionaje: 10 independientes (À bulletins rouges, Billy-ze-Kick, Mister Love, Typhon-gazoline, Bloody Mary, Groom, Canicule, Le Roi des ordures, Un monsieur bien mis y L'Homme qui assassinait sa vie) y ocho novelas del ciclo Boro coescritas con Dan Franck entre 1987 y 2009. Un monsieur bien mis (1997) es un relato policíaco autónomo de extensión breve, incluido como novela corta y señalado expresamente. Boro, Est-Ouest (2022) es la novena entrega de la serie pero solo está acreditada a Dan Franck, por lo que NO se atribuye a Vautrin. Se excluyen colecciones de relatos (Patchwork, Baby boom, Courage, chacun...), libros gráficos, guiones, reportajes y novelas históricas no propiamente criminales (Un grand pas vers le bon Dieu, Le Cri du peuple, Quatre Soldats français), así como la fábula filosófica Symphonie Grabuge. Las reediciones y recopilaciones no generan títulos adicionales.",
       "articulos": [],
       "personajes": [
         "vautrin-boro",
@@ -3241,7 +3235,6 @@
       ],
       "imagen": "",
       "resumen": "Novelista y periodista francés de la Série noire, figura del néopolar de los años setenta y creador del periodista Sergueï «Machin» Djerbitskine y del abogado Pascal Delcroix. Su narrativa mezcla argot, juegos verbales, sátira social y violencia criminal.",
-      "alcanceBibliografia": "Se incluyen 20 novelas criminales publicadas originalmente entre 1971 y 2007: 19 obras de la Série noire o La Noire de Gallimard y una novela póstuma editada por Le Dilettante. Las nueve novelas de Sergueï «Machin» Djerbitskine forman una sola serie, aunque algunas son protagonizadas conjuntamente por el abogado Pascal Delcroix. Les Trois Badours (1972) apareció inicialmente con la firma Alain Camille, no constituye otro autor. La Nuit des grands chiens malades (1972) fue reeditada con el título Quelques messieurs trop tranquilles, que es también el de su adaptación cinematográfica; no se cuenta como segunda novela. Se excluyen del recuento La Nuit myope (1981, relato no propiamente criminal), Le Grand Sud (1987, novela histórica), Les Enquêtes de l'inspecteur Alfred Beaugat (1980, historieta), Papiers gommés (2008, crónicas) y reediciones. J'ai déjà donné… fue escrita a partir de 1984, terminada poco antes de la muerte del escritor en 2004 y publicada póstumamente en mayo de 2007.",
       "articulos": [],
       "personajes": [
         "adg-machin-personaje",
@@ -3294,7 +3287,6 @@
       ],
       "imagen": "",
       "resumen": "Novelista, guionista y director francés de origen corso. Figura de la Série noire, convirtió la cárcel, la huida y la lealtad entre delincuentes en materia literaria. La evasión, Hasta el último aliento y A todo riesgo enlazan su obra con el gran polar francés.",
-      "alcanceBibliografia": "Se incluyen 19 novelas de filiación criminal o fronterizas con la aventura y el drama social. Las memorias Mes grandes gueules y el relato autobiográfico Il avait dans le cœur des jardins introuvables se citan como contexto, no como novelas negras. No se cuentan por separado los guiones, las adaptaciones ni las reediciones retituladas. Quedan fuera Le Musher y Le Pardon du Grand Nord, centradas en la aventura, y Les Gosses d’abord, de enfoque social. Se emplea el año de la primera edición comprobada, no el de la película ni el de la reedición.",
       "articulos": [],
       "personajes": [
         "jose-giovanni-manu-borelli",
@@ -3303,9 +3295,6 @@
         "jose-giovanni-abel-davos",
         "jose-giovanni-roberto-la-rocca",
         "jose-giovanni-holin",
-        "jose-giovanni-fred-kramer",
-        "jose-giovanni-mathias-ruggini",
-        "jose-giovanni-adrien-esteguy",
         "jose-giovanni-dede-la-chance"
       ],
       "series": [
@@ -3353,27 +3342,18 @@
       ],
       "imagen": "https://www.loa.org/wp-content/uploads/2023/08/goodis_david_WD-1.jpg",
       "resumen": "Novelista y guionista estadounidense, maestro del noir de los perdedores. Narró la caída, la culpa y la supervivencia de personajes atrapados en los bajos fondos de Filadelfia. Entre sus novelas más representativas figuran Senda tenebrosa, Rateros, La luna en el arroyo y Disparad al pianista.",
-      "alcanceBibliografia": "Se incluyen 17 novelas publicadas entre 1946 y 1967, criminales o de estética noir, incluida The Blonde on the Street Corner por su enfoque social y fatalista. Su primera novela, Retreat from Oblivion (1939), es un drama ajeno al núcleo criminal y se cita en la biografía. No se contabilizan relatos, guiones, recopilaciones ni reediciones con títulos alternativos. Se emplean las fechas de publicación originales y títulos españoles atestiguados; cuando no se ha localizado edición castellana se conserva el inglés. Se distinguen las variantes de título de las obras independientes.",
       "articulos": [],
       "personajes": [
         "david-goodis-vincent-parry",
         "david-goodis-clara-ervin",
-        "david-goodis-george-ervin",
         "david-goodis-jim-vanning",
-        "david-goodis-paul-ballard",
         "david-goodis-jim-cassidy",
-        "david-goodis-alvin-darby",
         "david-goodis-nat-harbin",
         "david-goodis-william-kerrigan",
         "david-goodis-al-hart",
-        "david-goodis-ralph-creel",
         "david-goodis-eugene-lindell",
-        "david-goodis-james-bevan",
-        "david-goodis-cora-bevan",
         "david-goodis-eddie-lynn",
-        "david-goodis-blazer",
-        "david-goodis-corey-bradford",
-        "david-goodis-calvin-jander"
+        "david-goodis-corey-bradford"
       ],
       "series": [],
       "obras": [
@@ -11465,43 +11445,68 @@
       "id": "jose-giovanni-manu-borelli",
       "nombre": "Manu Borelli",
       "autor": "jose-giovanni",
-      "ocupacion": "Recluso / aventurero",
-      "ocupacionDetalle": "Recluso / aventurero",
+      "ocupacion": "Sin ocupación relevante",
+      "ocupacionDetalle": "Recluso de La Santé y aventurero",
       "sexo": "Masculino",
       "roles": [
         "Protagonista"
       ],
-      "perfiles": [],
+      "perfiles": [
+        "Antihéroe"
+      ],
       "serie": "jose-giovanni-manu-roland",
       "obras": [
         "jose-giovanni-le-trou",
         "jose-giovanni-les-aventuriers"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Planificación de la fuga",
+          "descripcion": "Participa en la preparación del escape desde la prisión de La Santé."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/aventuriers/resume.html",
+        "https://jose-giovanni.fr/francais/films/trou/memoires.html"
+      ]
     },
     {
       "id": "jose-giovanni-roland",
       "nombre": "Roland",
       "autor": "jose-giovanni",
-      "ocupacion": "Recluso / aventurero",
-      "ocupacionDetalle": "Recluso / aventurero",
+      "ocupacion": "Sin ocupación relevante",
+      "ocupacionDetalle": "Recluso de La Santé y aventurero",
       "sexo": "Masculino",
       "roles": [
         "Protagonista"
       ],
-      "perfiles": [],
+      "perfiles": [
+        "Antihéroe"
+      ],
       "serie": "jose-giovanni-manu-roland",
       "obras": [
         "jose-giovanni-le-trou",
         "jose-giovanni-les-aventuriers"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Compañerismo",
+          "descripcion": "La amistad con Manu enlaza sus dos aventuras literarias."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://www.editionslesdeuxsoeurs.fr/les-aventuriers/"
+      ]
     },
     {
       "id": "jose-giovanni-gu-minda",
@@ -11521,9 +11526,19 @@
         "jose-giovanni-le-deuxieme-souffle"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Código de honor",
+          "descripcion": "Su fidelidad a antiguos compañeros guía sus decisiones incluso cuando resulta peligrosa."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://polartnoir.fr/livres/jose-giovanni-le-deuxieme-souffle"
+      ]
     },
     {
       "id": "jose-giovanni-abel-davos",
@@ -11543,9 +11558,19 @@
         "jose-giovanni-classe-tous-risques"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Protección de sus hijos",
+          "descripcion": "Su condición de padre convierte la huida en un conflicto familiar y no solo criminal."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://www.polartnoir.fr/livres/jose-giovanni-classe-tous-risques"
+      ]
     },
     {
       "id": "jose-giovanni-roberto-la-rocca",
@@ -11565,15 +11590,25 @@
         "jose-giovanni-l-excommunie"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Prestigio criminal",
+          "descripcion": "La reputación que ha construido en el hampa pesa sobre su forma de actuar."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/excommunie/resume.html"
+      ]
     },
     {
       "id": "jose-giovanni-holin",
       "nombre": "Holin («Ho»)",
       "autor": "jose-giovanni",
-      "ocupacion": "Conductor",
+      "ocupacion": "Otras ocupaciones",
       "ocupacionDetalle": "Conductor",
       "sexo": "Masculino",
       "roles": [
@@ -11587,75 +11622,25 @@
         "jose-giovanni-ho"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Pilotaje y conducción",
+          "descripcion": "Su pasado como piloto de competición condiciona su trabajo como conductor para delincuentes."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "jose-giovanni-fred-kramer",
-      "nombre": "Fred Kramer",
-      "autor": "jose-giovanni",
-      "ocupacion": "Policía",
-      "ocupacionDetalle": "Policía",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [],
-      "serie": "",
-      "obras": [
-        "jose-giovanni-le-tueur-du-dimanche"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "jose-giovanni-mathias-ruggini",
-      "nombre": "Mathias Ruggini",
-      "autor": "jose-giovanni",
-      "ocupacion": "Policía",
-      "ocupacionDetalle": "Policía",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [],
-      "serie": "",
-      "obras": [
-        "jose-giovanni-tu-boufferas-ta-cocarde"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "jose-giovanni-adrien-esteguy",
-      "nombre": "Adrien Estéguy («el Vasco»)",
-      "autor": "jose-giovanni",
-      "ocupacion": "Director de prisión",
-      "ocupacionDetalle": "Director de prisión",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [],
-      "serie": "",
-      "obras": [
-        "jose-giovanni-la-mort-du-poisson-rouge"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/ho/resume.html"
+      ]
     },
     {
       "id": "jose-giovanni-dede-la-chance",
       "nombre": "Andreï Agbar («Dédé la Chance»)",
       "autor": "jose-giovanni",
-      "ocupacion": "Ladrón",
+      "ocupacion": "Delincuente",
       "ocupacionDetalle": "Ladrón",
       "sexo": "Masculino",
       "roles": [
@@ -11669,9 +11654,19 @@
         "jose-giovanni-le-prince-sans-etoile"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Independencia",
+          "descripcion": "Se resiste a aceptar las reglas que otros intentan imponerle."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://jose-giovanni.fr/francais/livres/prince/resume.html"
+      ]
     },
     {
       "id": "david-goodis-vincent-parry",
@@ -11693,7 +11688,10 @@
       "articulos": [],
       "senasIdentidad": [],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://en.wikipedia.org/wiki/Dark_Passage_(novel)"
+      ]
     },
     {
       "id": "david-goodis-clara-ervin",
@@ -11713,31 +11711,19 @@
         "david-goodis-behold-this-woman"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "habilidades",
+          "tema": "Habilidades singulares",
+          "etiqueta": "Manipulación personal",
+          "descripcion": "Controla y humilla a las personas de su entorno cercano."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "david-goodis-george-ervin",
-      "nombre": "George Ervin",
-      "autor": "david-goodis",
-      "ocupacion": "Otras ocupaciones",
-      "ocupacionDetalle": "Estadístico",
-      "sexo": "Masculino",
-      "roles": [
-        "Coprotagonista"
-      ],
-      "perfiles": [
-        "Sin clasificar"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-behold-this-woman"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://library.buffalo.edu/libraries-collections/lml/collections/kelley/plot-summaries/detail.html?ID=95"
+      ]
     },
     {
       "id": "david-goodis-jim-vanning",
@@ -11759,35 +11745,16 @@
       "articulos": [],
       "senasIdentidad": [],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "david-goodis-paul-ballard",
-      "nombre": "Paul Ballard",
-      "autor": "david-goodis",
-      "ocupacion": "Policía",
-      "ocupacionDetalle": "Policía",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Héroe desencantado"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-of-missing-persons"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://www.loa.org/books/474-nightfall-loa-ebook-classic/"
+      ]
     },
     {
       "id": "david-goodis-jim-cassidy",
       "nombre": "Jim Cassidy",
       "autor": "david-goodis",
-      "ocupacion": "Conductor",
+      "ocupacion": "Otras ocupaciones",
       "ocupacionDetalle": "Conductor de autobús / expiloto",
       "sexo": "Masculino",
       "roles": [
@@ -11801,37 +11768,25 @@
         "david-goodis-cassidys-girl"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Trayectoria personal",
+          "etiqueta": "De piloto a conductor",
+          "descripcion": "Fue piloto de aviación comercial antes de ganarse la vida conduciendo un autobús."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "david-goodis-alvin-darby",
-      "nombre": "Alvin Darby",
-      "autor": "david-goodis",
-      "ocupacion": "Otras ocupaciones",
-      "ocupacionDetalle": "Empleado de seguros",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Moralmente ambiguo"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-of-tender-sin"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://www.criminalelement.com/crime-fiction-hall-of-fame-david-goodis/"
+      ]
     },
     {
       "id": "david-goodis-nat-harbin",
       "nombre": "Nathaniel «Nat» Harbin",
       "autor": "david-goodis",
-      "ocupacion": "Ladrón",
+      "ocupacion": "Delincuente",
       "ocupacionDetalle": "Delincuente",
       "sexo": "Masculino",
       "roles": [
@@ -11845,9 +11800,19 @@
         "david-goodis-the-burglar"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos de personalidad",
+          "etiqueta": "Lealtad al grupo",
+          "descripcion": "Su sentimiento de pertenencia a una familia de ladrones condiciona sus decisiones."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://library.buffalo.edu/libraries-collections/lml/collections/kelley/plot-summaries/detail.html?ID=96"
+      ]
     },
     {
       "id": "david-goodis-william-kerrigan",
@@ -11867,9 +11832,19 @@
         "david-goodis-the-moon-in-the-gutter"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Rasgos psicológicos",
+          "etiqueta": "Obsesión familiar",
+          "descripcion": "La muerte de su hermana domina sus pensamientos y decisiones."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://www.polifemo.com/libros/la-luna-en-el-arroyo/287408/"
+      ]
     },
     {
       "id": "david-goodis-al-hart",
@@ -11891,29 +11866,10 @@
       "articulos": [],
       "senasIdentidad": [],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "david-goodis-ralph-creel",
-      "nombre": "Ralph Creel",
-      "autor": "david-goodis",
-      "ocupacion": "Sin ocupación relevante",
-      "ocupacionDetalle": "Desempleado",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Antihéroe"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-the-blonde-on-the-street-corner"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "pendiente_de_documentar",
+      "fuentesDocumentales": [
+        "https://www.criminalelement.com/crime-fiction-hall-of-fame-david-goodis/"
+      ]
     },
     {
       "id": "david-goodis-eugene-lindell",
@@ -11933,53 +11889,19 @@
         "david-goodis-street-of-no-return"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Trayectoria personal",
+          "etiqueta": "Cantante caído",
+          "descripcion": "Después de una agresión pierde su carrera musical y termina viviendo en la calle."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "david-goodis-james-bevan",
-      "nombre": "James Bevan",
-      "autor": "david-goodis",
-      "ocupacion": "Sin ocupación relevante",
-      "ocupacionDetalle": "Sin determinar",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Antihéroe"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-the-wounded-and-the-slain"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "david-goodis-cora-bevan",
-      "nombre": "Cora Bevan",
-      "autor": "david-goodis",
-      "ocupacion": "Sin ocupación relevante",
-      "ocupacionDetalle": "Sin determinar",
-      "sexo": "Femenino",
-      "roles": [
-        "Coprotagonista"
-      ],
-      "perfiles": [
-        "Moralmente ambiguo"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-the-wounded-and-the-slain"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://library.buffalo.edu/libraries-collections/lml/collections/kelley/plot-summaries/detail.html?ID=102"
+      ]
     },
     {
       "id": "david-goodis-eddie-lynn",
@@ -11999,31 +11921,19 @@
         "david-goodis-down-there"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "aficiones",
+          "tema": "Música",
+          "etiqueta": "El piano",
+          "descripcion": "Se refugia en el trabajo de pianista de bar tras abandonar los conciertos."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "david-goodis-blazer",
-      "nombre": "Blazer",
-      "autor": "david-goodis",
-      "ocupacion": "Sin ocupación relevante",
-      "ocupacionDetalle": "Sin determinar",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Antihéroe"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-fire-in-the-flesh"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://library.buffalo.edu/libraries-collections/lml/collections/kelley/plot-summaries/detail.html?ID=100"
+      ]
     },
     {
       "id": "david-goodis-corey-bradford",
@@ -12043,31 +11953,19 @@
         "david-goodis-night-squad"
       ],
       "articulos": [],
-      "senasIdentidad": [],
+      "senasIdentidad": [
+        {
+          "categoria": "rasgos",
+          "tema": "Trayectoria personal",
+          "etiqueta": "Expulsado por corrupción",
+          "descripcion": "Su pasado como policía expulsado del cuerpo condiciona las oportunidades que recibe."
+        }
+      ],
       "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
-    },
-    {
-      "id": "david-goodis-calvin-jander",
-      "nombre": "Calvin Jander",
-      "autor": "david-goodis",
-      "ocupacion": "Sin ocupación relevante",
-      "ocupacionDetalle": "Sin determinar",
-      "sexo": "Masculino",
-      "roles": [
-        "Protagonista"
-      ],
-      "perfiles": [
-        "Antihéroe"
-      ],
-      "serie": "",
-      "obras": [
-        "david-goodis-somebodys-done-for"
-      ],
-      "articulos": [],
-      "senasIdentidad": [],
-      "nivelArchivo": "principal",
-      "estadoSenas": "pendiente_de_documentar"
+      "estadoSenas": "propuesta_documentada",
+      "fuentesDocumentales": [
+        "https://www.pulp-serenade.com/2009/04/"
+      ]
     }
   ],
   "series": [
@@ -12525,7 +12423,7 @@
       "id": "le-breton-mike-coppolano",
       "nombre": "Rififi · Mike Coppolano",
       "autor": "auguste-le-breton",
-      "descripcion": "Ocho aventuras internacionales del agente especial Mike Coppolano documentadas en la bibliografía oficial, publicadas entre 1962 y 1968. No incluye Du rififi chez les hommes ni Du rififi chez les femmes, novelas independientes anteriores."
+      "descripcion": "Ocho aventuras internacionales del agente Mike Coppolano, publicadas entre 1962 y 1968. Sus misiones lo conducen de Nueva York a Oriente Próximo, México, Barcelona, Hong Kong, Camboya, París y Brasil."
     },
     {
       "id": "le-breton-paul-bontemps",
@@ -12555,13 +12453,13 @@
       "id": "vautrin-boro",
       "nombre": "Las aventuras de Boro, reportero fotógrafo",
       "autor": "jean-vautrin",
-      "descripcion": "Ocho novelas coescritas por Jean Vautrin y Dan Franck entre 1987 y 2009, del ascenso del nazismo a la posguerra. La saga continuó con el noveno volumen Boro, Est-Ouest (2022), publicado después de la muerte de Vautrin y acreditado por la editorial exclusivamente a Dan Franck: no se cuenta como obra de Jean Vautrin."
+      "descripcion": "Ocho aventuras de Boro, reportero fotógrafo, escritas por Jean Vautrin con Dan Franck entre 1987 y 2009, desde el auge del nazismo hasta los conflictos de la posguerra. Dan Franck continuó la saga con Boro, Est-Ouest (2022)."
     },
     {
       "id": "adg-machin",
       "nombre": "Sergueï «Machin» Djerbitskine",
       "autor": "adg",
-      "descripcion": "Nueve novelas con el periodista Machin desde Le Grand Môme (1977) hasta J'ai déjà donné… (2007, póstuma). Incluye Juste un rigolo, Pour venger pépère, Balles nègres, On n'est pas des chiens, Joujoux sur le Caillou, Les Billets nickelés y C'est le bagne !. Pascal Delcroix es otro protagonista recurrente, pero no se crea una segunda serie superpuesta."
+      "descripcion": "Nueve novelas protagonizadas por el periodista Sergueï «Machin» Djerbitskine, desde Le Grand Môme (1977) hasta J'ai déjà donné… (2007, póstuma). El abogado Pascal Delcroix comparte varias de sus investigaciones."
     },
     {
       "id": "jose-giovanni-manu-roland",
@@ -27228,7 +27126,7 @@
   },
   "totales": {
     "autores": 64,
-    "personajes": 276,
+    "personajes": 265,
     "series": 83,
     "obras": 1135
   }
