@@ -22,7 +22,6 @@
     ],
     "imagen": "",
     "resumen": "Narrador francés de intrigas policiales heterodoxas, humor negro y fantasía criminal. Creador de Luj Inferman’ y La Cloducque; autor de Monsieur Cauchemar, Les Morfalous, Aime le maudit, Femmes blafardes y Ferdinaud Céline.",
-    "alcanceBibliografia": "Se registran 49 obras narrativas con publicación original identificada entre 1958 y 2006, incluidas las siete del ciclo Luj Inferman’ y La Cloducque; las tres primeras novelas se publicaron como Pierre Signac. Démago story y L’Utilisation des restes se contabilizan como dos novelas diferentes reunidas en un solo volumen en 1996, según la presentación editorial. La Course du hanneton dans une ville détruite es una novela histórica fronteriza, escrita en 1994 y publicada póstumamente en 2006; figura identificada como tal y no como debut negro. Se excluyen del cómputo los libros de cuentos y relatos (L’Unijambiste de la cote 284, Reflets changeants sur mare de sang, Folies d’infâmes, Viande froide y Les Âmes sensibles), las obras teatrales, guiones y adaptaciones gráficas. Las reediciones con títulos cambiados no se duplican: Aime le maudit = Vampir’s Club; La Nuit des Auverpins = La Nuit du flingueur; L’Or des fous = Sous l’aile noire des rapaces. En las obras menos documentadas se identifica expresamente la ausencia de sinopsis contrastada.",
     "articulos": [],
     "personajes": [
       "siniac-luj-inferman",
@@ -86,7 +85,7 @@
       "siniac-la-course-du-hanneton-dans-une-ville-detruite-ou-la-corvee-de-soupe"
     ],
     "bio": [
-      "Pierre Siniac nació en París el 15 de junio de 1928 y falleció en Aubergenville en 2002. Algunos repertorios bibliográficos identifican su nombre civil como Pierre-Mitso Zakariadis; otras fuentes emplean Pierre Siniac. El seudónimo Pierre Signac está documentado para sus primeros libros.",
+      "Pierre Siniac nació en París el 15 de junio de 1928 y falleció en Aubergenville en 2002. También publicó sus primeros libros con el seudónimo Pierre Signac.",
       "Hijo de un zapatero y de una modista vinculada al vestuario teatral, dejó pronto los estudios y se ganó la vida desempeñando numerosos trabajos: asistente de un genealogista, operario, repartidor, trabajador de matadero, figurante, personal de teatro y astrólogo, entre otros. Su itinerario profesional alimentó una escritura poblada de oficios precarios y personajes marginales.",
       "Sus primeros títulos publicados fueron Illégitime défense (1958), Bonjour cauchemar (1959) y Monsieur Cauchemar (1960), los tres con la firma Pierre Signac. Monsieur Cauchemar es recordada por ofrecer tres desenlaces posibles. En 1968 ingresó en la Série noire de Gallimard con Les Morfalous, novela de atracos ambientada en la Segunda Guerra Mundial y adaptada al cine por Henri Verneuil en 1984.",
       "En 1971 creó por encargo editorial a Luj Inferman’ y La Cloducque, pareja de vagabundos y pícaros de extravagancia casi surrealista. Publicó siete novelas del ciclo hasta Luj Inferman’ ou Macadam-Clodo (1982), con fuertes dosis de humor negro, crítica social y personajes de aspecto caricaturesco.",
@@ -94,7 +93,7 @@
       "En 1981 recibió el Grand Prix de littérature policière por Aime le maudit y dos recopilaciones de relatos: L’Unijambiste de la cote 284 y Reflets changeants sur mare de sang. El premio no debe confundirse con tres novelas: dos de los títulos galardonados son libros de narraciones breves.",
       "Continuó publicando en Engrenage, Le Masque y Rivages/Noir hasta comienzos del siglo XXI. Dejó además La Course du hanneton dans une ville détruite, novela de ambientación bélica redactada en 1994 que se publicó póstumamente en 2006. Su archivo literario fue reunido y preservado en el Institut Mémoires de l’édition contemporaine (IMEC)."
     ],
-    "apunte": "Pierre Siniac cultivó el relato criminal imprevisible, a menudo con humor absurdo, ambientes provincianos opresivos y finales que contravienen las expectativas del policial clásico. Su saga principal es la de Luj Inferman’ y La Cloducque (siete entregas), no una serie de dos ciclos. Luj luce un traje negro raído, calcetines violetas, bufanda morada y sandalias blancas; La Cloducque es una persona de sexo indeterminado, corpulenta y vestida con un gran abrigo y sombrero. No hay que asignarle un sexo que el autor deja deliberadamente abierto. En Aime le maudit, Troppmann es el alias ficticio de Bitchviller en el Vampir's Club, y no corresponde crear una ficha de este personaje como si fuera el asesino histórico. El volumen Démago story de 1996 comprende dos novelas diferentes, Démago story y L’Utilisation des restes. Aime le maudit y Vampir’s Club, La Nuit des Auverpins y La Nuit du flingueur, y L’Or des fous y Sous l’aile noire des rapaces son pares de títulos para obras únicas. Se diferencia el año de composición (1994) de la publicación póstuma (2006) de La Course du hanneton. Fuentes biográficas discrepan sobre la fecha exacta de muerte (marzo o abril de 2002) y el nombre civil: se conserva el año de fallecimiento acreditado y se identifica la variante de nombre sin presentar una solución como indiscutible. Fotografías y enlaces de reseñas permanecen vacíos si no están acreditados.",
+    "apunte": "Siniac hizo de lo grotesco una herramienta de la novela negra. Sus buscavidas Luj Inferman’ y La Cloducque convierten la precariedad y el delito en episodios de humor casi surrealista. En novelas como Monsieur Cauchemar, Aime le maudit o Femmes blafardes, el autor juega con las expectativas del misterio y con la frontera entre el miedo, la farsa y la crueldad.",
     "fuentesDocumentales": [
       "https://imec-archives.com/archives/fonds/216SNC",
       "https://www.cercle-enseignement.com/Contributeurs/Pierre-Siniac",
@@ -111,7 +110,12 @@
       "https://www.mollat.com/livres/247970/pierre-siniac-la-course-du-hanneton-dans-une-ville-detruite-ou-la-corvee-de-la-soupe",
       "https://histoires-litteraires.fr/les-trepas-2002/",
       "https://fr.wikipedia.org/wiki/Pierre_Siniac"
-    ]
+    ],
+    "notasMantenimiento": {
+      "alcanceBibliografico": "Se registran 49 obras narrativas con publicación original identificada entre 1958 y 2006, incluidas las siete del ciclo Luj Inferman’ y La Cloducque; las tres primeras novelas se publicaron como Pierre Signac. Démago story y L’Utilisation des restes se contabilizan como dos novelas diferentes reunidas en un solo volumen en 1996, según la presentación editorial. La Course du hanneton dans une ville détruite es una novela histórica fronteriza, escrita en 1994 y publicada póstumamente en 2006; figura identificada como tal y no como debut negro. Se excluyen del cómputo los libros de cuentos y relatos (L’Unijambiste de la cote 284, Reflets changeants sur mare de sang, Folies d’infâmes, Viande froide y Les Âmes sensibles), las obras teatrales, guiones y adaptaciones gráficas. Las reediciones con títulos cambiados no se duplican: Aime le maudit = Vampir’s Club; La Nuit des Auverpins = La Nuit du flingueur; L’Or des fous = Sous l’aile noire des rapaces. En las obras menos documentadas se identifica expresamente la ausencia de sinopsis contrastada.",
+      "apunteAnterior": "Pierre Siniac cultivó el relato criminal imprevisible, a menudo con humor absurdo, ambientes provincianos opresivos y finales que contravienen las expectativas del policial clásico. Su saga principal es la de Luj Inferman’ y La Cloducque (siete entregas), no una serie de dos ciclos. Luj luce un traje negro raído, calcetines violetas, bufanda morada y sandalias blancas; La Cloducque es una persona de sexo indeterminado, corpulenta y vestida con un gran abrigo y sombrero. No hay que asignarle un sexo que el autor deja deliberadamente abierto. En Aime le maudit, Troppmann es el alias ficticio de Bitchviller en el Vampir's Club, y no corresponde crear una ficha de este personaje como si fuera el asesino histórico. El volumen Démago story de 1996 comprende dos novelas diferentes, Démago story y L’Utilisation des restes. Aime le maudit y Vampir’s Club, La Nuit des Auverpins y La Nuit du flingueur, y L’Or des fous y Sous l’aile noire des rapaces son pares de títulos para obras únicas. Se diferencia el año de composición (1994) de la publicación póstuma (2006) de La Course du hanneton. Fuentes biográficas discrepan sobre la fecha exacta de muerte (marzo o abril de 2002) y el nombre civil: se conserva el año de fallecimiento acreditado y se identifica la variante de nombre sin presentar una solución como indiscutible. Fotografías y enlaces de reseñas permanecen vacíos si no están acreditados.",
+      "politicaEditorial": "Texto reservado para el mantenimiento bibliográfico; nunca mostrar al público."
+    }
   },
   "personajes": [
     {
@@ -314,7 +318,12 @@
       "generos": [
         "whodunit"
       ],
-      "sinopsis": "Primera novela policiaca publicada como Pierre Signac en la colección Crime parfait de L'Arabesque; sinopsis argumental pendiente de documentar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Primera novela policiaca publicada como Pierre Signac en la colección Crime parfait de L'Arabesque; sinopsis argumental pendiente de documentar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Primera novela policiaca publicada como Pierre Signac en la colección Crime parfait de L'Arabesque."
     },
     {
       "id": "siniac-bonjour-cauchemar",
@@ -327,7 +336,12 @@
       "generos": [
         "psychological thriller"
       ],
-      "sinopsis": "Segunda novela policial de la etapa firmada Pierre Signac, publicada en la colección Crime parfait; sinopsis detallada pendiente de verificar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Segunda novela policial de la etapa firmada Pierre Signac, publicada en la colección Crime parfait; sinopsis detallada pendiente de verificar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Segunda novela policial de la etapa firmada Pierre Signac, publicada en la colección Crime parfait."
     },
     {
       "id": "siniac-monsieur-cauchemar",
@@ -379,7 +393,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Novela negra de la Série noire de Gallimard (n.º 1271). El argumento específico queda pendiente de documentación."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela negra de la Série noire de Gallimard (n.º 1271). El argumento específico queda pendiente de documentación.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela negra de la Série noire de Gallimard (n.º 1271)."
     },
     {
       "id": "siniac-lincrevable",
@@ -392,7 +411,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Novela negra publicada en la Série noire n.º 1353; sinopsis individual pendiente de contrastar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela negra publicada en la Série noire n.º 1353; sinopsis individual pendiente de contrastar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela negra publicada en la Série noire n.º 1353."
     },
     {
       "id": "siniac-les-monte-en-lair-sont-la",
@@ -418,7 +442,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Novela de la Série noire n.º 1397, reeditada en 1999. Trama individual pendiente de documentación."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la Série noire n.º 1397, reeditada en 1999. Trama individual pendiente de documentación.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la Série noire n.º 1397, reeditada en 1999."
     },
     {
       "id": "siniac-les-sauveurs-supremes",
@@ -431,7 +460,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Relato negro de la Série noire n.º 1438; sinopsis particular pendiente de una fuente editorial verificable."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Relato negro de la Série noire n.º 1438; sinopsis particular pendiente de una fuente editorial verificable.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Relato negro de la Série noire n.º 1438."
     },
     {
       "id": "siniac-luj-inferman-et-la-cloducque",
@@ -483,7 +517,12 @@
       "generos": [
         "psychological thriller"
       ],
-      "sinopsis": "Novela negra de la Série noire n.º 1682; sinopsis argumental aún no documentada con suficiente precisión."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela negra de la Série noire n.º 1682; sinopsis argumental aún no documentada con suficiente precisión.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela negra de la Série noire n.º 1682."
     },
     {
       "id": "siniac-si-jamais-tu-mentubes",
@@ -496,7 +535,12 @@
       "generos": [
         "crook story"
       ],
-      "sinopsis": "Novela criminal de la Série noire n.º 1666, con título alusivo a la jerga del hampa. Trama específica pendiente de comprobar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela criminal de la Série noire n.º 1666, con título alusivo a la jerga del hampa. Trama específica pendiente de comprobar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela criminal de la Série noire n.º 1666, con título alusivo a la jerga del hampa."
     },
     {
       "id": "siniac-lor-des-fous",
@@ -535,7 +579,12 @@
       "generos": [
         "crook story"
       ],
-      "sinopsis": "Novela negra de la Série noire de Gallimard n.º 1719; sinopsis específica pendiente de documentar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela negra de la Série noire de Gallimard n.º 1719; sinopsis específica pendiente de documentar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela negra de la Série noire de Gallimard n.º 1719."
     },
     {
       "id": "siniac-lorchestre-dacier",
@@ -600,7 +649,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Novela policial de la colección Engrenage n.º 20, publicada en 1980. Sinopsis completa pendiente de documentar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela policial de la colección Engrenage n.º 20, publicada en 1980. Sinopsis completa pendiente de documentar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela policial de la colección Engrenage n.º 20, publicada en 1980."
     },
     {
       "id": "siniac-luj-inferman-chez-les-poulets",
@@ -652,7 +706,12 @@
       "generos": [
         "psychological thriller"
       ],
-      "sinopsis": "Novela negra editada por NéO en 1981, dentro de Le Miroir obscur; sinopsis concreta pendiente de documentar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela negra editada por NéO en 1981, dentro de Le Miroir obscur; sinopsis concreta pendiente de documentar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela negra editada por NéO en 1981, dentro de Le Miroir obscur."
     },
     {
       "id": "siniac-un-assassin-ca-va-ca-vient",
@@ -704,7 +763,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Novela de la colección Engrenage n.º 76, reeditada en 1994; sinopsis individual pendiente de documentar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la colección Engrenage n.º 76, reeditada en 1994; sinopsis individual pendiente de documentar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la colección Engrenage n.º 76, reeditada en 1994."
     },
     {
       "id": "siniac-la-tenue-leopard",
@@ -717,7 +781,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Novela de la colección Engrenage n.º 65; argumento concreto pendiente de comprobar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la colección Engrenage n.º 65; argumento concreto pendiente de comprobar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la colección Engrenage n.º 65."
     },
     {
       "id": "siniac-les-enfants-du-pere-eddy",
@@ -730,7 +799,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Novela negra publicada por NéO en 1984; información argumental individual pendiente de documentación."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela negra publicada por NéO en 1984; información argumental individual pendiente de documentación.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela negra publicada por NéO en 1984."
     },
     {
       "id": "siniac-ras-le-casque",
@@ -743,7 +817,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Novela negra publicada en Engrenage n.º 105 en 1984; sinopsis detallada pendiente de verificar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela negra publicada en Engrenage n.º 105 en 1984; sinopsis detallada pendiente de verificar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela negra publicada en Engrenage n.º 105 en 1984."
     },
     {
       "id": "siniac-carton-bleme",
@@ -782,7 +861,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Novela negra editada por Fleuve noir en 1986; sinopsis específica pendiente de comprobar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela negra editada por Fleuve noir en 1986; sinopsis específica pendiente de comprobar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela negra editada por Fleuve noir en 1986."
     },
     {
       "id": "siniac-des-amis-dans-la-police",
@@ -795,7 +879,12 @@
       "generos": [
         "crime thriller"
       ],
-      "sinopsis": "Novela policiaca publicada por Le Masque en 1989; combina humor oscuro e intriga, con argumento específico todavía pendiente de verificación."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela policiaca publicada por Le Masque en 1989; combina humor oscuro e intriga, con argumento específico todavía pendiente de verificación.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela policiaca publicada por Le Masque en 1989; combina humor oscuro e intriga, con argumento específico todavía pendiente de verificación."
     },
     {
       "id": "siniac-sombres-soirees-chez-madame-glauque",
@@ -821,7 +910,12 @@
       "generos": [
         "whodunit"
       ],
-      "sinopsis": "Novela de intriga de la colección Le Masque n.º 2023; sinopsis detallada pendiente de documentar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de intriga de la colección Le Masque n.º 2023; sinopsis detallada pendiente de documentar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de intriga de la colección Le Masque n.º 2023."
     },
     {
       "id": "siniac-les-mal-lunes",
@@ -834,7 +928,12 @@
       "generos": [
         "psychological thriller"
       ],
-      "sinopsis": "Novela criminal aparecida en Rivages/Noir en 1995; argumento individual pendiente de verificación."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela criminal aparecida en Rivages/Noir en 1995; argumento individual pendiente de verificación.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela criminal aparecida en Rivages/Noir en 1995."
     },
     {
       "id": "siniac-demago-story",
@@ -847,7 +946,11 @@
       "generos": [
         "crook story"
       ],
-      "sinopsis": "Sátira criminal de los comportamientos y las maniobras de la clase política; publicada conjuntamente con otra novela independiente del autor, L'Utilisation des restes."
+      "sinopsis": "Sátira criminal de los comportamientos y las maniobras de la clase política; publicada conjuntamente con otra novela independiente del autor, L'Utilisation des restes.",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Sátira criminal de los comportamientos y las maniobras de la clase política; publicada conjuntamente con otra novela independiente del autor, L'Utilisation des restes.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      }
     },
     {
       "id": "siniac-lutilisation-des-restes",
@@ -912,7 +1015,12 @@
       "generos": [
         "psychological thriller"
       ],
-      "sinopsis": "Novela negra publicada por Rivages/Noir en 2001; argumento concreto pendiente de documentar."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela negra publicada por Rivages/Noir en 2001; argumento concreto pendiente de documentar.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela negra publicada por Rivages/Noir en 2001."
     },
     {
       "id": "siniac-le-crime-du-dernier-metro",
