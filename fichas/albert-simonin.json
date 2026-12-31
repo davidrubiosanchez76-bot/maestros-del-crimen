@@ -20,7 +20,6 @@
     ],
     "imagen": "",
     "resumen": "Escritor, periodista y guionista francés que renovó la novela de delincuentes con el argot parisino, creador de Max le Menteur y la trilogía del Hotu. Autor de Touchez pas au grisbi ! (1953).",
-    "alcanceBibliografia": "Nueve novelas negras originales documentadas publicadas entre 1953 y 1973: tres del ciclo Max le Menteur (1953-1955), tres de Le Hotu (1968-1971) y tres independientes (Une balle dans le canon, Du mouron pour les petits oiseaux y L'Élégant). Se excluyen ensayos, textos autobiográficos, guiones, diccionarios de argot y recopilaciones. Las reediciones integrales Le Grisbi y Le Hotu, y los títulos cinematográficos como Les Tontons flingueurs, no se computan como novelas adicionales. No se asignan supuestas traducciones castellanas no comprobadas.",
     "articulos": [],
     "personajes": [
       "simonin-max-le-menteur",
@@ -46,11 +45,11 @@
       "Albert Simonin nació el 18 de abril de 1905 en el barrio de La Chapelle de París y falleció el 15 de febrero de 1980 en la misma ciudad. Antes de alcanzar reconocimiento literario trabajó en oficios diversos, como vendedor, electricista y conductor de taxi, y ejerció el periodismo.",
       "Durante la ocupación alemana de Francia colaboró con publicaciones vinculadas al régimen de Vichy y con una estructura de propaganda antisemita. Tras la Liberación fue condenado a prisión por sus actividades en la prensa de la Ocupación. Esta parte de su biografía debe constar junto a su obra literaria, sin confundir la documentación histórica con la ficción.",
       "Su irrupción en la novela negra llegó en 1953 con Touchez pas au grisbi !, publicada en la Série noire de Gallimard y ganadora del Premio de los Deux Magots. Con Max le Menteur, delincuente veterano que contempla la transformación del hampa, comenzó un ciclo continuado por Le Cave se rebiffe (1954) y Grisbi or not grisbi (1955).",
-      "En 1958 publicó Une balle dans le canon, intriga ambientada en el mundo de los cabarés y los antiguos combatientes. Du mouron pour les petits oiseaux (1960) combinó una historia de ambiente criminal con una pintura coral de tipos parisinos. Su trabajo con el argot quedó documentado también en Le Petit Simonin illustré (1957), diccionario que no se incorpora al cómputo de novelas.",
+      "En 1958 publicó Une balle dans le canon, intriga ambientada en el mundo de los cabarés y los antiguos combatientes. Du mouron pour les petits oiseaux (1960) combinó una historia de ambiente criminal con una pintura coral de tipos parisinos. Su trabajo con el argot quedó documentado también en Le Petit Simonin illustré (1957), diccionario de argot que recoge esa riqueza lingüística.",
       "Entre 1968 y 1971 escribió la segunda trilogía, Chronique de la vie d'un demi-sel, formada por Le Hotu, Le Hotu s'affranchit y Hotu soit qui mal y pense. A través de Johnny, un joven burgués atraído por la delincuencia, y Paulo, un ratero de Saint-Ouen, reconstruyó el mundo del crimen en el París de entreguerras. Su última novela, L'Élégant, apareció en 1973.",
       "Varias de sus novelas fueron llevadas al cine y Simonin trabajó como guionista o dialoguista. Touchez pas au grisbi (Jacques Becker, 1954) conserva un tono cercano al noir original; Le Cave se rebiffe (Gilles Grangier, 1961) y Les Tontons flingueurs (Georges Lautner, 1963) se alejaron en distintos grados de sus textos, con diálogos cinematográficos de Michel Audiard."
     ],
-    "apunte": "Simonin es una referencia indispensable para la crook story francesa: no centra sus relatos en policías heroicos, sino en ladrones, estafadores y veteranos del hampa, con una visión entre elegíaca, irónica y crítica. En la primera trilogía, Max le Menteur trata de retirarse mientras se resquebraja un antiguo código criminal; en la segunda, Johnny y Paulo encarnan la convivencia conflictiva entre dos mundos sociales. La lengua argótica es esencial en ambos ciclos. Atención a la separación entre obra y adaptación: Les Tontons flingueurs (1963) es la película inspirada en Grisbi or not grisbi (1955), no otra novela. También debe evitarse atribuir automáticamente a las novelas personajes o diálogos de las películas, donde hay cambios sustanciales. Los integrales modernos no alteran las fechas de publicación de los seis volúmenes originales. En su biografía se conserva, con fuentes, la condena por colaboración durante la ocupación nazi, sin omitir ese hecho relevante.",
+    "apunte": "Simonin escribió la novela de delincuentes desde dentro: códigos de lealtad, viejos golpes y el lenguaje propio de los bajos fondos. Max le Menteur, protagonista de la trilogía del Grisbi, contempla cómo cambia un mundo al que ha dedicado su vida. En la trilogía del Hotu, Johnny y Paulo representan dos formas muy distintas de ingresar en ese mismo universo criminal.",
     "fuentesDocumentales": [
       "https://www.bnf.fr/fr/selection-de-dons-faits-la-bnf-en-2008",
       "https://catalogue.bnf.fr/ark:/12148/cb11924866c",
@@ -64,7 +63,12 @@
       "https://www.leparisien.fr/paris-75/les-elus-voulaient-honorer-lancien-ecrivain-collabo-26-03-2010-VO2IBB2QVZBALFWAQGYGQHJ3OU.php",
       "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Folio/L-Elegant",
       "https://www.le-rayon-populaire.com/node/4071"
-    ]
+    ],
+    "notasMantenimiento": {
+      "alcanceBibliografico": "Nueve novelas negras originales documentadas publicadas entre 1953 y 1973: tres del ciclo Max le Menteur (1953-1955), tres de Le Hotu (1968-1971) y tres independientes (Une balle dans le canon, Du mouron pour les petits oiseaux y L'Élégant). Se excluyen ensayos, textos autobiográficos, guiones, diccionarios de argot y recopilaciones. Las reediciones integrales Le Grisbi y Le Hotu, y los títulos cinematográficos como Les Tontons flingueurs, no se computan como novelas adicionales. No se asignan supuestas traducciones castellanas no comprobadas.",
+      "apunteAnterior": "Simonin es una referencia indispensable para la crook story francesa: no centra sus relatos en policías heroicos, sino en ladrones, estafadores y veteranos del hampa, con una visión entre elegíaca, irónica y crítica. En la primera trilogía, Max le Menteur trata de retirarse mientras se resquebraja un antiguo código criminal; en la segunda, Johnny y Paulo encarnan la convivencia conflictiva entre dos mundos sociales. La lengua argótica es esencial en ambos ciclos. Atención a la separación entre obra y adaptación: Les Tontons flingueurs (1963) es la película inspirada en Grisbi or not grisbi (1955), no otra novela. También debe evitarse atribuir automáticamente a las novelas personajes o diálogos de las películas, donde hay cambios sustanciales. Los integrales modernos no alteran las fechas de publicación de los seis volúmenes originales. En su biografía se conserva, con fuentes, la condena por colaboración durante la ocupación nazi, sin omitir ese hecho relevante.",
+      "politicaEditorial": "Texto reservado para el mantenimiento bibliográfico; nunca mostrar al público."
+    }
   },
   "personajes": [
     {
@@ -265,7 +269,12 @@
         "crook story",
         "crime thriller"
       ],
-      "sinopsis": "Relato coral ambientado en un inmueble parisino, entre pequeños conflictos vecinales y un trasfondo criminal; los diálogos y el argot tienen un papel central. Sinopsis completa pendiente de contrastar con el original."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Relato coral ambientado en un inmueble parisino, entre pequeños conflictos vecinales y un trasfondo criminal; los diálogos y el argot tienen un papel central. Sinopsis completa pendiente de contrastar con el original.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Relato coral ambientado en un inmueble parisino, entre pequeños conflictos vecinales y un trasfondo criminal; los diálogos y el argot tienen un papel central."
     },
     {
       "id": "simonin-le-hotu",
