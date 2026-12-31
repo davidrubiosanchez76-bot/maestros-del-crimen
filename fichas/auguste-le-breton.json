@@ -20,7 +20,6 @@
     ],
     "imagen": "",
     "resumen": "Escritor francés, autor de Du rififi chez les hommes, Razzia sur la chnouf y Le Clan des Siciliens; renovó la novela de delincuentes con el argot del hampa parisino y creó las series de Mike Coppolano, el comisario Le Goff y Paul Bontemps.",
-    "alcanceBibliografia": "Selección documentada de 54 novelas criminales: 8 novelas negras independientes, 4 novelas policiales independientes o del ciclo Le Goff (3), 8 aventuras de Mike Coppolano y 34 novelas de Paul Bontemps. La bibliografía no se presenta como exhaustiva: se basa prioritariamente en la clasificación y en el catálogo oficial familiar, que puede omitir ediciones o títulos de otras relaciones bibliográficas. No se contabilizan como obras distintas las reediciones retituladas: Les Racketters/Du rififi à Hambourg, Du rififi à New-York/Pour 20 milliards de diamants, Du rififi au Proche-Orient/Le Pain, le sang et le sel, Du rififi à Barcelone/Toreros et truands, entre otras. Se excluyen relatos sociales autobiográficos (Les Hauts Murs, La Loi des rues, Les Tricards, Fortifs), diccionarios de argot, biografías, memorias, poesía, guiones y aventuras no criminales. Para las novelas Bontemps sin sinopsis editorial verificable, se indica expresamente que falta documentar el argumento particular.",
     "articulos": [],
     "personajes": [
       "le-breton-tony-le-stephanois",
@@ -99,7 +98,7 @@
       "Su escritura incorpora el argot y ciertas inversiones silábicas populares en el ambiente de la calle. Aunque Le Breton defendió su papel en la difusión de la palabra «rififi» y del denominado «verlen», debe diferenciarse esa reivindicación autobiográfica de una atribución histórica concluyente sobre la invención de esas formas lingüísticas.",
       "También publicó literatura testimonial, memorias, relatos de viajes, poesía y diccionarios de argot. Su conocimiento de los ambientes marginales y la fortuna cinematográfica de sus novelas contribuyeron a consolidar el noir francés de la segunda mitad del siglo XX."
     ],
-    "apunte": "Auguste Le Breton es una figura central de la vertiente de novela negra contada desde el lado de los delincuentes. Conviene distinguir las series auténticas de la repetición comercial de la palabra «rififi» en los títulos. Du rififi chez les hommes (1953) no es una aventura del agente Mike Coppolano, cuya serie comienza en 1962. El comisario Le Goff figura en tres novelas según la web oficial. Paul Bontemps protagoniza 34 títulos documentados: ocho de L'As y veintiséis de la serie posterior Bontemps/Brigade anti-gangs. Les Racketters y Du rififi à Hambourg son la misma obra; la bibliografía oficial consultada da 1963, mientras otros catálogos la sitúan en 1960: fecha de primera publicación por comprobar. Asimismo Rafles sur la ville presenta 1957 en el resumen biográfico oficial y 1958 en la bibliografía familiar detallada: se adopta provisionalmente 1958. Se preservan los títulos originales franceses salvo acreditación de traducción española y no se extrapolan las biografías de personajes del cine a los textos literarios cuando no se ha contrastado la novela. El vocabulario coloquial y la mitificación del hampa son elementos históricos y estéticos, no una prueba de autenticidad de todos sus detalles.",
+    "apunte": "El mundo de Le Breton se reconoce por el argot, la camaradería y las rivalidades de los delincuentes. Du rififi chez les hommes sigue a ladrones que entienden el crimen como un oficio, mientras Le Clan des Siciliens sitúa a una familia criminal ante una operación de gran alcance. El éxito de sus adaptaciones cinematográficas contribuyó a fijar la imagen del hampa parisino de posguerra.",
     "fuentesDocumentales": [
       "https://www.auguste-le-breton.com/le-romancier/",
       "https://www.auguste-le-breton.com/wp-content/uploads/2021/01/bibliographie2_auguste_le_breton.pdf",
@@ -110,7 +109,12 @@
       "https://argoul.com/2025/06/06/auguste-le-breton-du-rififi-chez-les-hommes/",
       "https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/150327-cat-livres-web.pdf",
       "https://fr.wikipedia.org/wiki/Auguste_Le_Breton"
-    ]
+    ],
+    "notasMantenimiento": {
+      "alcanceBibliografico": "Selección documentada de 54 novelas criminales: 8 novelas negras independientes, 4 novelas policiales independientes o del ciclo Le Goff (3), 8 aventuras de Mike Coppolano y 34 novelas de Paul Bontemps. La bibliografía no se presenta como exhaustiva: se basa prioritariamente en la clasificación y en el catálogo oficial familiar, que puede omitir ediciones o títulos de otras relaciones bibliográficas. No se contabilizan como obras distintas las reediciones retituladas: Les Racketters/Du rififi à Hambourg, Du rififi à New-York/Pour 20 milliards de diamants, Du rififi au Proche-Orient/Le Pain, le sang et le sel, Du rififi à Barcelone/Toreros et truands, entre otras. Se excluyen relatos sociales autobiográficos (Les Hauts Murs, La Loi des rues, Les Tricards, Fortifs), diccionarios de argot, biografías, memorias, poesía, guiones y aventuras no criminales. Para las novelas Bontemps sin sinopsis editorial verificable, se indica expresamente que falta documentar el argumento particular.",
+      "apunteAnterior": "Auguste Le Breton es una figura central de la vertiente de novela negra contada desde el lado de los delincuentes. Conviene distinguir las series auténticas de la repetición comercial de la palabra «rififi» en los títulos. Du rififi chez les hommes (1953) no es una aventura del agente Mike Coppolano, cuya serie comienza en 1962. El comisario Le Goff figura en tres novelas según la web oficial. Paul Bontemps protagoniza 34 títulos documentados: ocho de L'As y veintiséis de la serie posterior Bontemps/Brigade anti-gangs. Les Racketters y Du rififi à Hambourg son la misma obra; la bibliografía oficial consultada da 1963, mientras otros catálogos la sitúan en 1960: fecha de primera publicación por comprobar. Asimismo Rafles sur la ville presenta 1957 en el resumen biográfico oficial y 1958 en la bibliografía familiar detallada: se adopta provisionalmente 1958. Se preservan los títulos originales franceses salvo acreditación de traducción española y no se extrapolan las biografías de personajes del cine a los textos literarios cuando no se ha contrastado la novela. El vocabulario coloquial y la mitificación del hampa son elementos históricos y estéticos, no una prueba de autenticidad de todos sus detalles.",
+      "politicaEditorial": "Texto reservado para el mantenimiento bibliográfico; nunca mostrar al público."
+    }
   },
   "personajes": [
     {
@@ -320,7 +324,11 @@
       "id": "le-breton-mike-coppolano",
       "nombre": "Rififi · Mike Coppolano",
       "autor": "auguste-le-breton",
-      "descripcion": "Ocho aventuras internacionales del agente especial Mike Coppolano documentadas en la bibliografía oficial, publicadas entre 1962 y 1968. No incluye Du rififi chez les hommes ni Du rififi chez les femmes, novelas independientes anteriores."
+      "descripcion": "Ocho aventuras internacionales del agente Mike Coppolano, publicadas entre 1962 y 1968. Sus misiones lo conducen de Nueva York a Oriente Próximo, México, Barcelona, Hong Kong, Camboya, París y Brasil.",
+      "notasMantenimiento": {
+        "descripcionAnterior": "Ocho aventuras internacionales del agente especial Mike Coppolano documentadas en la bibliografía oficial, publicadas entre 1962 y 1968. No incluye Du rififi chez les hommes ni Du rififi chez les femmes, novelas independientes anteriores.",
+        "motivoRevision": "El texto anterior contenía decisiones de catálogo."
+      }
     },
     {
       "id": "le-breton-paul-bontemps",
@@ -608,7 +616,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-las-et-belles-chaussures",
@@ -622,7 +635,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-las-et-la-marquise",
@@ -636,7 +654,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-las-et-le-casse-du-siecle",
@@ -650,7 +673,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-las-au-senegal",
@@ -664,7 +692,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-las-et-lennemi-public",
@@ -678,7 +711,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-las-et-les-malfrats",
@@ -692,7 +730,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-las-et-les-terroristes",
@@ -706,7 +749,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-aux-bahamas",
@@ -720,7 +768,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-paul-bontemps-et-le-gang-des-postes",
@@ -734,7 +787,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-paul-bontemps-super-flic",
@@ -748,7 +806,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-la-couronne-de-russie",
@@ -762,7 +825,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-le-navajo",
@@ -776,7 +844,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-les-braqueurs-du-louvre",
@@ -790,7 +863,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-les-loubards",
@@ -804,7 +882,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-a-new-york",
@@ -818,7 +901,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-en-amazonie",
@@ -832,7 +920,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-lofficier-perdu",
@@ -846,7 +939,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-le-corrompu",
@@ -860,7 +958,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-a-hong-kong",
@@ -874,7 +977,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-le-jeune-tueur",
@@ -888,7 +996,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-le-sadique",
@@ -902,7 +1015,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-les-caids",
@@ -916,7 +1034,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-contre-les-anti-gangs",
@@ -930,7 +1053,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-la-chienne-rouge",
@@ -944,7 +1072,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-la-mine-del-papayo",
@@ -958,7 +1091,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-le-juif-et-le-criminel-de-guerre",
@@ -972,7 +1110,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-la-balancette",
@@ -986,7 +1129,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-les-holdopeuses",
@@ -1000,7 +1148,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-les-indiens",
@@ -1014,7 +1167,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-les-jacks-pots",
@@ -1028,7 +1186,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-bontemps-et-lhomme-chat",
@@ -1042,7 +1205,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-gentleman-gangster",
@@ -1056,7 +1224,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-le-cogneur",
@@ -1070,7 +1243,12 @@
         "police procedural",
         "crime thriller"
       ],
-      "sinopsis": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial."
+      "sinopsis": "",
+      "notasMantenimiento": {
+        "sinopsisAnterior": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs. Argumento concreto pendiente de documentar a partir del texto o de una sinopsis editorial.",
+        "motivoRevision": "Faltan datos contrastados del argumento; no publicar la incidencia."
+      },
+      "notaPublica": "Novela de la saga policial de Paul Bontemps, vinculada a los casos de la brigada antigangs."
     },
     {
       "id": "le-breton-le-bedeau",
