@@ -21,7 +21,6 @@
     ],
     "imagen": "",
     "resumen": "Narrador y actor británico del noir psicológico de entreguerras, autor de El señor Bowling compra el periódico y A Voice Like Velvet. Retrató el crimen desde la perspectiva de asesinos y ladrones mediante ironía y análisis moral.",
-    "alcanceBibliografia": "Cinco novelas criminales verificadas: Murderer at Large (1936), Procession-to Prison (1937), Mr Bowling Buys a Newspaper (1943), The Announcer (1944; reeditada como A Voice Like Velvet en 1946) y Goodbye to Murder (1946). El resto de sus novelas y piezas teatrales se excluyen por no estar acreditadas como literatura negrocriminal. A Voice Like Velvet y The Announcer son títulos de una misma obra. Se respetan títulos españoles solo donde existe traducción acreditada.",
     "articulos": [],
     "personajes": [
       "henderson-erik-farmer",
@@ -44,7 +43,7 @@
       "Como D. H. Landels publicó The Announcer (1944), historia de un conocido locutor de radio que roba viviendas para experimentar la emoción del peligro. La novela se reeditó en Estados Unidos en 1946 como A Voice Like Velvet bajo el nombre de Donald Henderson. También escribió Goodbye to Murder (1946), con Thelma Winterton como protagonista, publicada en español como Adiós al crimen por Emecé en 1950.",
       "Henderson combinó la ficción con la escritura radiofónica y escénica y adaptó Mr Bowling Buys a Newspaper al teatro en 1946. Tras su muerte se realizaron versiones televisivas de la obra en 1950 y 1957. Las reediciones de Collins Crime Club, con introducciones de Martin Edwards, contribuyeron a recuperar su lugar en la historia del suspense psicológico británico."
     ],
-    "apunte": "Henderson destaca por desplazar la pregunta de quién cometió el crimen a por qué lo hizo y cómo convive con él. En El señor Bowling compra el periódico, el asesino no huye de la justicia: espera que los periódicos anuncien su propia detención. Ernest Bisham, el protagonista de A Voice Like Velvet, combina una reputación intachable de locutor con el robo nocturno por puro desafío. El autor forma parte de una corriente británica de relato criminal invertido, próxima a la tradición de Francis Iles y C. S. Forester. Deben evitarse tres errores bibliográficos: considerar Mr Bowling como su primera novela negra (ya había publicado Murderer at Large en 1936); contar The Announcer y A Voice Like Velvet como obras distintas; y atribuir a D. H. Landels una segunda identidad literaria independiente. No se asignan reseñas propias ni fotografías sin una URL acreditada.",
+    "apunte": "La singularidad de Henderson está en sus criminales, tan preocupados por el peso de sus actos como por la posibilidad de ser descubiertos. El señor Bowling compra el periódico después de cada asesinato, con la esperanza de leer que la policía está tras él. En A Voice Like Velvet, un locutor prestigioso descubre en el robo una forma de buscar peligro. Son dos variantes inquietantes del relato criminal narrado desde dentro.",
     "fuentesDocumentales": [
       "https://litres.com/book/raznoe-6311385/mr-bowling-buys-a-newspaper-42417806/read/",
       "https://www.harperreach.com/authors/donald-henderson-15778-uk/",
@@ -58,7 +57,12 @@
       "https://www.goodreads.com/book/show/38222953-goodbye-to-murder",
       "https://www.casadellibro.com/libro-el-senor-bowling-compra-el-periodico/9788410415638/16825079",
       "https://www.fantasticfiction.com/h/donald-henderson/"
-    ]
+    ],
+    "notasMantenimiento": {
+      "alcanceBibliografico": "Cinco novelas criminales verificadas: Murderer at Large (1936), Procession-to Prison (1937), Mr Bowling Buys a Newspaper (1943), The Announcer (1944; reeditada como A Voice Like Velvet en 1946) y Goodbye to Murder (1946). El resto de sus novelas y piezas teatrales se excluyen por no estar acreditadas como literatura negrocriminal. A Voice Like Velvet y The Announcer son títulos de una misma obra. Se respetan títulos españoles solo donde existe traducción acreditada.",
+      "apunteAnterior": "Henderson destaca por desplazar la pregunta de quién cometió el crimen a por qué lo hizo y cómo convive con él. En El señor Bowling compra el periódico, el asesino no huye de la justicia: espera que los periódicos anuncien su propia detención. Ernest Bisham, el protagonista de A Voice Like Velvet, combina una reputación intachable de locutor con el robo nocturno por puro desafío. El autor forma parte de una corriente británica de relato criminal invertido, próxima a la tradición de Francis Iles y C. S. Forester. Deben evitarse tres errores bibliográficos: considerar Mr Bowling como su primera novela negra (ya había publicado Murderer at Large en 1936); contar The Announcer y A Voice Like Velvet como obras distintas; y atribuir a D. H. Landels una segunda identidad literaria independiente. No se asignan reseñas propias ni fotografías sin una URL acreditada.",
+      "politicaEditorial": "Texto reservado para el mantenimiento bibliográfico; nunca mostrar al público."
+    }
   },
   "personajes": [
     {
